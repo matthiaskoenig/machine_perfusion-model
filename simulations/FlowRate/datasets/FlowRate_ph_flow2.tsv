@@ -1,0 +1,4 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+FlowRateNMP	2ml/min		4	dimensionless	none	pH	sample mean			perfusate		ph_flow2	1	hr		dimensionless	7.1375	0.0419324854180304		dimensionless		dimensionless					dimensionless		dimensionless		sampling site in the workbook: outflow
+FlowRateNMP	2ml/min		4	dimensionless	none	pH	sample mean			perfusate		ph_flow2	3	hr		dimensionless	7.085	0.02380476142847628		dimensionless		dimensionless					dimensionless		dimensionless		sampling site in the workbook: outflow
+FlowRateNMP	2ml/min		4	dimensionless	none	pH	sample mean			perfusate		ph_flow2	5	hr		dimensionless	6.98	0.024494897427831744		dimensionless		dimensionless					dimensionless		dimensionless		sampling site in the workbook: outflow

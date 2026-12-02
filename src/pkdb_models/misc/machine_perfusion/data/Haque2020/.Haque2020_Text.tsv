@@ -1,0 +1,11 @@
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Haque2020	uncontaminated, acellular NMP 24 h	NA	5	NA	AST	NA	NA	AST	perfusate	NA	ast_uncont	6	hr	NA	348	NA	226	NA	NA	NA	NA	NA	NA	NA	U/l	Results, Graft injury: mean (SD) at 6 h; the SD is smaller than the bar of Figure 3a by sqrt(5/4), i.e. divided by n
+Haque2020	uncontaminated, acellular NMP 24 h	NA	5	NA	AST	NA	NA	AST	perfusate	NA	ast_uncont	12	hr	NA	957.2	NA	361	NA	NA	NA	NA	NA	NA	NA	U/l	Results: mean (SD) at 12 h; SD by n (see Fig3)
+Haque2020	uncontaminated, acellular NMP 24 h	NA	5	NA	ALT	NA	NA	ALT	perfusate	NA	alt_uncont	6	hr	NA	302	NA	228	NA	NA	NA	NA	NA	NA	NA	U/l	Results: mean (SD) at 6 h; SD by n
+Haque2020	uncontaminated, acellular NMP 24 h	NA	5	NA	ALT	NA	NA	ALT	perfusate	NA	alt_uncont	12	hr	NA	777	NA	333	NA	NA	NA	NA	NA	NA	NA	U/l	Results: mean (SD) at 12 h; SD by n
+Haque2020	nonviable at 24 h (perfusions 1, 2, 5)	NA	3	NA	AST	NA	NA	AST	perfusate	NA	ast_nonviable	6	hr	NA	523.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	U/l	Results, Histological evaluation: mean AST at 6 h of the livers nonviable by 24 h histology
+Haque2020	viable at 24 h (perfusions 3, 4)	NA	2	NA	AST	NA	NA	AST	perfusate	NA	ast_viable	6	hr	NA	85	NA	NA	NA	NA	NA	NA	NA	NA	NA	U/l	Results: mean AST at 6 h of the viable livers (p = 0.013)
+Haque2020	nonviable at 24 h (perfusions 1, 2, 5)	NA	3	NA	ALT	NA	NA	ALT	perfusate	NA	alt_nonviable	6	hr	NA	452.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	U/l	Results: mean ALT at 6 h, nonviable
+Haque2020	viable at 24 h (perfusions 3, 4)	NA	2	NA	ALT	NA	NA	ALT	perfusate	NA	alt_viable	6	hr	NA	82.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	U/l	Results: mean ALT at 6 h, viable (p = 0.104)
+Haque2020	fresh perfusate	NA	NA	NA	potassium	NA	NA	potassium	perfusate	NA	k_fresh	0	hr	NA	5.86	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	Results: potassium of the perfusate as prepared (physiologic), mean
+Haque2020	fresh perfusate	NA	NA	NA	glucose	NA	NA	glucose	perfusate	NA	glucose_fresh	0	hr	NA	202	NA	10	NA	NA	NA	NA	NA	NA	NA	mmol/l	Results: glucose of the perfusate as prepared, mean (SD); unit as published ('mmol/L'), physiologically mg/dL

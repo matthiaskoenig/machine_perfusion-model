@@ -1,0 +1,2 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+FlowRateNMP	3ml/min+MC		3	dimensionless	MC1	pressure	sample mean			portal vein		pv_flow3_MC	180	min		mmHg	6.107933565333333	0.9932218592744846		mmHg		mmHg					mmHg		dimensionless		

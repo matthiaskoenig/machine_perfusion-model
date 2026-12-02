@@ -1,0 +1,2 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Dondossola2019	DMEM, no oxygen carrier		5	dimensionless		oxygen delivery			oxygen	liver		do2_dmem	60.0	min		mmole/min	0.018063000000000003	0.0018063000000000003	0.015	mmole/min		mmole/min					mmole/min		dimensionless		mean of the normothermic phase, Results; mean and SEM

@@ -1,0 +1,2 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Dondossola2019	DMEM, no oxygen carrier		5	dimensionless		tissue ATP			ATP	liver		atp_dmem	120.0	min		mmole/kg	0.32730000000000004	0.059479408201494416	26.6	mmole/kg		mmole/kg					mmole/kg		dimensionless		end of the perfusion, Table 2 and Results; mean and SEM

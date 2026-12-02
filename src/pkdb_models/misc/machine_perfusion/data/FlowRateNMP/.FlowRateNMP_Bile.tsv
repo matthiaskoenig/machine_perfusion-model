@@ -1,0 +1,241 @@
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+FlowRateNMP	1ml/min	XPC-093	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	1	hr	80	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-094	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	1	hr	60	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-095	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	1	hr	46	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow1	1	hr	NA	62	NA	17.08800749063506	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-089	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	1	hr	140	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-090	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	1	hr	188	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-091	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	1	hr	132	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow2	1	hr	NA	153.33333333333334	NA	30.28751117760146	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-096	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	1	hr	566.6510804376755	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-097	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	1	hr	521.5453472591556	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-098	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	1	hr	280.7062943318437	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow3	1	hr	NA	456.3009073428916	NA	153.73266692628383	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	1	hr	360	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	1	hr	367	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	1	hr	429	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	NA	3	MC1	bile volume	sample mean	NA	NA	bile	NA	bile_flow3_MC	1	hr	NA	385.3333333333333	NA	37.978063843926186	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	1	hr	361	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	1	hr	352	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	1	hr	447	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	bile volume	sample mean	NA	NA	bile	NA	bile_flow3_2MC	1	hr	NA	386.6666666666667	NA	52.44362052083488	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-093	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	2	hr	70	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-094	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	2	hr	60	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-095	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	2	hr	45	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow1	2	hr	NA	58.333333333333336	NA	12.583057392117917	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-089	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	2	hr	137	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-090	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	2	hr	191	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-091	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	2	hr	144	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow2	2	hr	NA	157.33333333333334	NA	29.36551265231604	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-096	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	2	hr	452.4045453783259	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-097	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	2	hr	436.9708535183954	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-098	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	2	hr	194.8570834713236	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow3	2	hr	NA	361.41082745601494	NA	144.44605199726095	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	2	hr	284	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	2	hr	348	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	2	hr	350	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	NA	3	MC1	bile volume	sample mean	NA	NA	bile	NA	bile_flow3_MC	2	hr	NA	327.3333333333333	NA	37.5410886008029	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	2	hr	343	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	2	hr	207	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	2	hr	361	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	bile volume	sample mean	NA	NA	bile	NA	bile_flow3_2MC	2	hr	NA	303.6666666666667	NA	84.19817891934085	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-093	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	3	hr	40	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-094	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	3	hr	52	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-095	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	3	hr	30	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow1	3	hr	NA	40.666666666666664	NA	11.015141094572204	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-089	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	3	hr	111	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-090	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	3	hr	105	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-091	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	3	hr	74	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow2	3	hr	NA	96.66666666666667	NA	19.857828011475306	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-096	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	3	hr	306.397148171078	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-097	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	3	hr	274.5853993527568	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-098	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	3	hr	131.63929306181603	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow3	3	hr	NA	237.54061352855027	NA	93.08229744784155	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	3	hr	204	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	3	hr	328	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	3	hr	285	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	NA	3	MC1	bile volume	sample mean	NA	NA	bile	NA	bile_flow3_MC	3	hr	NA	272.3333333333333	NA	62.96295206971583	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	3	hr	235	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	3	hr	147	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	3	hr	219	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	bile volume	sample mean	NA	NA	bile	NA	bile_flow3_2MC	3	hr	NA	200.33333333333334	NA	46.875722216658524	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-093	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	4	hr	11	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-094	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	4	hr	21	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-095	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	4	hr	10	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow1	4	hr	NA	14	NA	6.082762530298219	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-089	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	4	hr	94	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-090	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	4	hr	51	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-091	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	4	hr	30	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow2	4	hr	NA	58.333333333333336	NA	32.624121954978854	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-096	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	4	hr	243.1761181316598	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-097	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	4	hr	167.89893295066457	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-098	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	4	hr	110.90418341477492	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow3	4	hr	NA	173.99307816569976	NA	66.34621415622308	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	4	hr	219	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	4	hr	238	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	4	hr	240	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	NA	3	MC1	bile volume	sample mean	NA	NA	bile	NA	bile_flow3_MC	4	hr	NA	232.33333333333334	NA	11.590225767142472	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	4	hr	226	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	4	hr	153	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	4	hr	228	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	bile volume	sample mean	NA	NA	bile	NA	bile_flow3_2MC	4	hr	NA	202.33333333333334	NA	42.73562136360408	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-093	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	5	hr	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-094	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	5	hr	10	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-095	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	5	hr	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow1	5	hr	NA	3.3333333333333335	NA	5.773502691896257	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-089	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	5	hr	64	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-090	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	5	hr	49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-091	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	5	hr	14	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow2	5	hr	NA	42.333333333333336	NA	25.658007197234422	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-096	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	5	hr	70.76966983962221	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-097	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	5	hr	93.4597220041195	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-098	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	5	hr	70.84174135430159	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow3	5	hr	NA	78.35704439934777	NA	13.07935211319973	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	5	hr	157	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	5	hr	136	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	5	hr	149	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	NA	3	MC1	bile volume	sample mean	NA	NA	bile	NA	bile_flow3_MC	5	hr	NA	147.33333333333334	NA	10.598742063723098	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	5	hr	135	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	5	hr	93	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	5	hr	196	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	bile volume	sample mean	NA	NA	bile	NA	bile_flow3_2MC	5	hr	NA	141.33333333333334	NA	51.79124765183142	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-093	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	6	hr	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-094	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	6	hr	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-095	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow1	6	hr	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow1	6	hr	NA	0	NA	0	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-089	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	6	hr	29	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-090	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	6	hr	35	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-091	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow2	6	hr	12	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	2ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow2	6	hr	NA	25.333333333333332	NA	11.930353445448853	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-096	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	6	hr	34.62579736747702	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-097	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	6	hr	71.38091059770784	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-098	1	none	bile volume	NA	NA	NA	bile	NA	bile_flow3	6	hr	61.875101224064885	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min	NA	3	none	bile volume	sample mean	NA	NA	bile	NA	bile_flow3	6	hr	NA	55.96060306308325	NA	19.078012305110917	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	6	hr	132	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	6	hr	130	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	bile volume	NA	NA	NA	bile	NA	bile_flow3_MC	6	hr	126	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	NA	3	MC1	bile volume	sample mean	NA	NA	bile	NA	bile_flow3_MC	6	hr	NA	129.33333333333334	NA	3.0550504633038935	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	6	hr	58	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	6	hr	87	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	bile volume	NA	NA	NA	bile	NA	bile_flow3_2MC	6	hr	174	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	bile volume	sample mean	NA	NA	bile	NA	bile_flow3_2MC	6	hr	NA	106.33333333333333	NA	60.36831398451785	NA	NA	NA	NA	NA	NA	NA	µl	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-093	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	1	hr	4.347826086956522	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-094	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	1	hr	4.109589041095891	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-095	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	1	hr	2.288557213930348	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow1	1	hr	NA	3.58199078066092	NA	1.126462168101587	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-089	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	1	hr	9.210526315789474	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-090	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	1	hr	14.029850746268655	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-091	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	1	hr	8.198757763975154	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow2	1	hr	NA	10.47971160867776	NA	3.115852182437587	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-096	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	1	hr	37.77673869584503	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-097	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	1	hr	30.67913807406798	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-098	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	1	hr	28.81994808335151	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3	1	hr	NA	32.42527495108818	NA	4.726813939005893	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	1	hr	36	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	1	hr	36.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	1	hr	42.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	NA	3	MC1	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3_MC	1	hr	NA	38.53333333333333	NA	3.797806384392617	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	1	hr	42.470588235294116	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	1	hr	44	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	1	hr	49.120879120879124	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3_2MC	1	hr	NA	45.19715578539108	NA	3.48302723167581	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-093	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	2	hr	3.804347826086957	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-094	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	2	hr	4.109589041095891	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-095	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	2	hr	2.2388059701492535	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow1	2	hr	NA	3.384247612444034	NA	1.0036535591339548	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-089	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	2	hr	9.013157894736842	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-090	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	2	hr	14.253731343283581	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-091	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	2	hr	8.944099378881987	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow2	2	hr	NA	10.736996205634137	NA	3.045777698870473	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-096	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	2	hr	30.160303025221726	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-097	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	2	hr	25.70416785402326	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-098	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	2	hr	20.00586072600858	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3	2	hr	NA	25.290110535084523	NA	5.089868092547913	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	2	hr	28.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	2	hr	34.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	2	hr	35	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	NA	3	MC1	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3_MC	2	hr	NA	32.73333333333333	NA	3.75410886008029	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	2	hr	40.35294117647059	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	2	hr	25.875	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	2	hr	39.67032967032967	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3_2MC	2	hr	NA	35.299423615600084	NA	8.168923428566915	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-093	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	3	hr	2.173913043478261	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-094	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	3	hr	3.5616438356164384	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-095	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	3	hr	1.4925373134328357	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow1	3	hr	NA	2.409364730842512	NA	1.0544565296149886	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-089	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	3	hr	7.302631578947369	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-090	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	3	hr	7.835820895522388	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-091	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	3	hr	4.596273291925465	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow2	3	hr	NA	6.578241922131741	NA	1.7370153857029416	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-096	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	3	hr	20.426476544738534	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-097	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	3	hr	16.152082314868046	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-098	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	3	hr	13.51532782975524	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3	3	hr	NA	16.697962229787276	NA	3.4877618613213803	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	3	hr	20.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	3	hr	32.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	3	hr	28.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	NA	3	MC1	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3_MC	3	hr	NA	27.23333333333333	NA	6.296295206971583	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	3	hr	27.647058823529413	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	3	hr	18.375	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	3	hr	24.065934065934066	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3_2MC	3	hr	NA	23.362664296487825	NA	4.675864624132112	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-093	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	4	hr	0.5978260869565218	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-094	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	4	hr	1.4383561643835616	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-095	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	4	hr	0.49751243781094523	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow1	4	hr	NA	0.8445648963836763	NA	0.5166785843403123	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-089	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	4	hr	6.184210526315789	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-090	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	4	hr	3.8059701492537314	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-091	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	4	hr	1.8633540372670805	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow2	4	hr	NA	3.9511782376122007	NA	2.1640850818376167	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-096	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	4	hr	16.21174120877732	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-097	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	4	hr	9.876407820627328	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-098	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	4	hr	11.386466469689417	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3	4	hr	NA	12.491538499698022	NA	3.30907848628323	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	4	hr	21.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	4	hr	23.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	4	hr	24	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	NA	3	MC1	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3_MC	4	hr	NA	23.233333333333334	NA	1.1590225767142484	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	4	hr	26.58823529411765	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	4	hr	19.125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	4	hr	25.054945054945055	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3_2MC	4	hr	NA	23.589393449687567	NA	3.9415544388724904	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-093	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	5	hr	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-094	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	5	hr	0.684931506849315	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-095	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	5	hr	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow1	5	hr	NA	0.228310502283105	NA	0.39544538985590805	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-089	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	5	hr	4.2105263157894735	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-090	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	5	hr	3.656716417910448	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-091	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	5	hr	0.8695652173913043	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow2	5	hr	NA	2.912269317030409	NA	1.7905743156202696	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-096	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	5	hr	4.717977989308148	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-097	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	5	hr	5.497630706124676	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-098	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	5	hr	7.273279399825625	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3	5	hr	NA	5.8296293650861495	NA	1.3096024804543989	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	5	hr	15.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	5	hr	13.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	5	hr	14.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	NA	3	MC1	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3_MC	5	hr	NA	14.733333333333334	NA	1.0598742063723097	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	5	hr	15.882352941176471	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	5	hr	11.625	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	5	hr	21.53846153846154	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3_2MC	5	hr	NA	16.348604826546005	NA	4.97315021229975	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-093	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	6	hr	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-094	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	6	hr	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	XPC-095	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow1	6	hr	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	1ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow1	6	hr	NA	0	NA	0	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-089	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	6	hr	1.9078947368421053	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-090	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	6	hr	2.6119402985074625	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	XPC-091	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow2	6	hr	0.7453416149068323	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	2ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow2	6	hr	NA	1.7550588834188001	NA	0.9426381914465507	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-096	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	6	hr	2.308386491165135	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-097	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	6	hr	4.198877093982814	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	XPC-098	1	none	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3	6	hr	6.352679797131918	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min	NA	3	none	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3	6	hr	NA	4.286647794093288	NA	2.0235747720359494	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	6	hr	13.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	6	hr	13	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_MC	6	hr	12.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+MC	NA	3	MC1	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3_MC	6	hr	NA	12.933333333333332	NA	0.3055050463303892	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	6	hr	6.823529411764706	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	6	hr	10.875	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	bile volume per liver weight	NA	NA	NA	bile	NA	bile_per_g_flow3_2MC	6	hr	19.12087912087912	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	bile volume per liver weight	sample mean	NA	NA	bile	NA	bile_per_g_flow3_2MC	6	hr	NA	12.273136177547942	NA	6.266760809644036	NA	NA	NA	NA	NA	NA	NA	µl/g	bile produced in the hour before the time

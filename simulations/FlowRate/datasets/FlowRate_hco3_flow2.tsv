@@ -1,0 +1,5 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+FlowRateNMP	2ml/min		1	dimensionless	none	concentration	sample mean		bicarbonate	perfusate		hco3_flow2	0	hr		mmol/l	18.4			mmol/l		mmol/l					mmol/l		dimensionless		sampling site in the workbook: outflow
+FlowRateNMP	2ml/min		5	dimensionless	none	concentration	sample mean		bicarbonate	perfusate		hco3_flow2	1	hr		mmol/l	15.14	0.5366563145999494		mmol/l		mmol/l					mmol/l		dimensionless		sampling site in the workbook: outflow
+FlowRateNMP	2ml/min		5	dimensionless	none	concentration	sample mean		bicarbonate	perfusate		hco3_flow2	3	hr		mmol/l	11.959999999999999	0.4393176527297756		mmol/l		mmol/l					mmol/l		dimensionless		sampling site in the workbook: outflow
+FlowRateNMP	2ml/min		5	dimensionless	none	concentration	sample mean		bicarbonate	perfusate		hco3_flow2	5	hr		mmol/l	9.540000000000001	0.5128352561983235		mmol/l		mmol/l					mmol/l		dimensionless		sampling site in the workbook: outflow

@@ -1,0 +1,55 @@
+study	name	group	measurement_type	count	substance	choice	value	unit	comments
+FlowRateNMP	XPC-093	1ml/min	body weight	1	NA	NA	525	g	NA
+FlowRateNMP	XPC-093	1ml/min	liver weight	1	NA	NA	18.4	g	liver weight after NMP
+FlowRateNMP	XPC-093	1ml/min	warm ischemia time	1	NA	NA	35	min	NA
+FlowRateNMP	XPC-094	1ml/min	body weight	1	NA	NA	405	g	NA
+FlowRateNMP	XPC-094	1ml/min	liver weight	1	NA	NA	14.6	g	liver weight after NMP
+FlowRateNMP	XPC-094	1ml/min	warm ischemia time	1	NA	NA	30	min	NA
+FlowRateNMP	XPC-095	1ml/min	body weight	1	NA	NA	456	g	NA
+FlowRateNMP	XPC-095	1ml/min	liver weight	1	NA	NA	20.1	g	liver weight after NMP
+FlowRateNMP	XPC-095	1ml/min	warm ischemia time	1	NA	NA	30	min	NA
+FlowRateNMP	XPC-089	2ml/min	body weight	1	NA	NA	506	g	NA
+FlowRateNMP	XPC-089	2ml/min	liver weight	1	NA	NA	15.2	g	liver weight after NMP
+FlowRateNMP	XPC-089	2ml/min	warm ischemia time	1	NA	NA	32	min	NA
+FlowRateNMP	XPC-090	2ml/min	body weight	1	NA	NA	479	g	NA
+FlowRateNMP	XPC-090	2ml/min	liver weight	1	NA	NA	13.4	g	liver weight after NMP
+FlowRateNMP	XPC-090	2ml/min	warm ischemia time	1	NA	NA	46	min	NA
+FlowRateNMP	XPC-091	2ml/min	body weight	1	NA	NA	536	g	NA
+FlowRateNMP	XPC-091	2ml/min	liver weight	1	NA	NA	16.1	g	liver weight after NMP
+FlowRateNMP	XPC-091	2ml/min	warm ischemia time	1	NA	NA	31	min	NA
+FlowRateNMP	XPC-096	3ml/min	body weight	1	NA	NA	557	g	NA
+FlowRateNMP	XPC-096	3ml/min	liver weight	1	NA	NA	15	g	liver weight after NMP
+FlowRateNMP	XPC-096	3ml/min	warm ischemia time	1	NA	NA	35	min	NA
+FlowRateNMP	XPC-097	3ml/min	body weight	1	NA	NA	652	g	NA
+FlowRateNMP	XPC-097	3ml/min	liver weight	1	NA	NA	17	g	liver weight after NMP
+FlowRateNMP	XPC-097	3ml/min	warm ischemia time	1	NA	NA	32	min	NA
+FlowRateNMP	XPC-098	3ml/min	body weight	1	NA	NA	510	g	NA
+FlowRateNMP	XPC-098	3ml/min	liver weight	1	NA	NA	9.74	g	liver weight after NMP
+FlowRateNMP	XPC-098	3ml/min	warm ischemia time	1	NA	NA	32	min	NA
+FlowRateNMP	XPC-103	3ml/min+MC	body weight	1	NA	NA	321	g	NA
+FlowRateNMP	XPC-103	3ml/min+MC	liver weight	1	NA	NA	10	g	liver weight after NMP
+FlowRateNMP	XPC-103	3ml/min+MC	warm ischemia time	1	NA	NA	33	min	NA
+FlowRateNMP	XPC-105	3ml/min+MC	body weight	1	NA	NA	368	g	NA
+FlowRateNMP	XPC-105	3ml/min+MC	liver weight	1	NA	NA	10	g	liver weight after NMP
+FlowRateNMP	XPC-105	3ml/min+MC	warm ischemia time	1	NA	NA	30	min	NA
+FlowRateNMP	XPC-106	3ml/min+MC	body weight	1	NA	NA	368	g	NA
+FlowRateNMP	XPC-106	3ml/min+MC	liver weight	1	NA	NA	10	g	liver weight after NMP
+FlowRateNMP	XPC-106	3ml/min+MC	warm ischemia time	1	NA	NA	30	min	NA
+FlowRateNMP	XPC-100	3ml/min+2MC	body weight	1	NA	NA	270	g	NA
+FlowRateNMP	XPC-100	3ml/min+2MC	liver weight	1	NA	NA	8.5	g	liver weight after NMP
+FlowRateNMP	XPC-100	3ml/min+2MC	warm ischemia time	1	NA	NA	32	min	NA
+FlowRateNMP	XPC-101	3ml/min+2MC	body weight	1	NA	NA	286	g	NA
+FlowRateNMP	XPC-101	3ml/min+2MC	liver weight	1	NA	NA	8	g	liver weight after NMP
+FlowRateNMP	XPC-101	3ml/min+2MC	warm ischemia time	1	NA	NA	37	min	NA
+FlowRateNMP	XPC-102	3ml/min+2MC	body weight	1	NA	NA	297	g	NA
+FlowRateNMP	XPC-102	3ml/min+2MC	liver weight	1	NA	NA	9.1	g	liver weight after NMP
+FlowRateNMP	XPC-102	3ml/min+2MC	warm ischemia time	1	NA	NA	37	min	NA
+FlowRateNMP	XPC-088	2ml/min	body weight	1	NA	NA	NA	g	not in the workbook of the bile and the weights
+FlowRateNMP	XPC-088	2ml/min	liver weight	1	NA	NA	NA	g	not in the workbook of the bile and the weights
+FlowRateNMP	XPC-088	2ml/min	warm ischemia time	1	NA	NA	NA	min	not in the workbook of the bile and the weights
+FlowRateNMP	XPC-092	2ml/min	body weight	1	NA	NA	NA	g	not in the workbook of the bile and the weights
+FlowRateNMP	XPC-092	2ml/min	liver weight	1	NA	NA	NA	g	not in the workbook of the bile and the weights
+FlowRateNMP	XPC-092	2ml/min	warm ischemia time	1	NA	NA	NA	min	not in the workbook of the bile and the weights
+FlowRateNMP	XPC-099	3ml/min+MC	body weight	1	NA	NA	NA	g	not in the workbook of the bile and the weights
+FlowRateNMP	XPC-099	3ml/min+MC	liver weight	1	NA	NA	NA	g	not in the workbook of the bile and the weights
+FlowRateNMP	XPC-099	3ml/min+MC	warm ischemia time	1	NA	NA	NA	min	not in the workbook of the bile and the weights

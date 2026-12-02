@@ -1,0 +1,4418 @@
+{
+  "experiment_id": "OxygenUptake",
+  "engine": "core",
+  "base_path": "/home/mkoenig/git/machine_perfusion-model-release-0.1.0/repository/src/pkdb_models/misc/machine_perfusion",
+  "data_path": [
+    "/home/mkoenig/git/machine_perfusion-model-release-0.1.0/repository/src/pkdb_models/misc/machine_perfusion/data"
+  ],
+  "models": {
+    "model": {
+      "sid": null,
+      "name": null,
+      "language": "SBML",
+      "language_type": "SBML",
+      "source": {
+        "source": "/home/mkoenig/git/machine_perfusion-model-release-0.1.0/repository/src/pkdb_models/misc/machine_perfusion/models/output/models/machine_perfusion_liver_flat.xml",
+        "path": "/home/mkoenig/git/machine_perfusion-model-release-0.1.0/repository/src/pkdb_models/misc/machine_perfusion/models/output/models/machine_perfusion_liver_flat.xml",
+        "content": null
+      },
+      "base_path": null,
+      "changes": {},
+      "selections": [
+        "ATP_per_mass",
+        "DO2",
+        "VO2",
+        "VO2_per_mass",
+        "bile",
+        "bile_per_mass",
+        "bile_rate_per_mass",
+        "pO2_out",
+        "time"
+      ],
+      "parameters": {}
+    }
+  },
+  "tasks": {
+    "task_izamis_fresh": {
+      "sid": "model__izamis_fresh",
+      "name": null,
+      "model": "model",
+      "simulation": "izamis_fresh",
+      "observables": []
+    },
+    "task_izamis_wi": {
+      "sid": "model__izamis_wi",
+      "name": null,
+      "model": "model",
+      "simulation": "izamis_wi",
+      "observables": []
+    },
+    "task_claussen": {
+      "sid": "model__claussen",
+      "name": null,
+      "model": "model",
+      "simulation": "claussen",
+      "observables": []
+    },
+    "task_dondossola_dmem": {
+      "sid": "model__dondossola_dmem",
+      "name": null,
+      "model": "model",
+      "simulation": "dondossola_dmem",
+      "observables": []
+    },
+    "task_dondossola_blood": {
+      "sid": "model__dondossola_blood",
+      "name": null,
+      "model": "model",
+      "simulation": "dondossola_blood",
+      "observables": []
+    },
+    "task_dondossola24_4h": {
+      "sid": "model__dondossola24_4h",
+      "name": null,
+      "model": "model",
+      "simulation": "dondossola24_4h",
+      "observables": []
+    },
+    "task_tolboom_control": {
+      "sid": "model__tolboom_control",
+      "name": null,
+      "model": "model",
+      "simulation": "tolboom_control",
+      "observables": []
+    },
+    "task_tolboom_wi": {
+      "sid": "model__tolboom_wi",
+      "name": null,
+      "model": "model",
+      "simulation": "tolboom_wi",
+      "observables": []
+    },
+    "task_nosser_b1": {
+      "sid": "model__nosser_b1",
+      "name": null,
+      "model": "model",
+      "simulation": "nosser_b1",
+      "observables": []
+    },
+    "task_nosser_b2": {
+      "sid": "model__nosser_b2",
+      "name": null,
+      "model": "model",
+      "simulation": "nosser_b2",
+      "observables": []
+    },
+    "task_nosser_c1": {
+      "sid": "model__nosser_c1",
+      "name": null,
+      "model": "model",
+      "simulation": "nosser_c1",
+      "observables": []
+    },
+    "task_nosser_c2": {
+      "sid": "model__nosser_c2",
+      "name": null,
+      "model": "model",
+      "simulation": "nosser_c2",
+      "observables": []
+    }
+  },
+  "observables": {},
+  "simulations": {
+    "izamis_fresh": {
+      "type": "Simulation",
+      "time_unit": "hr",
+      "start": 0.0,
+      "end": 5.0,
+      "preinit_changes": {
+        "Q_pump": {
+          "value": 0.018000000000000002,
+          "unit": "liter / minute"
+        },
+        "M_li": {
+          "value": 0.01,
+          "unit": "kilogram"
+        },
+        "T": 37.5,
+        "WIT": {
+          "value": 0.0,
+          "unit": "minute"
+        },
+        "V_res": {
+          "value": 0.48,
+          "unit": "liter"
+        },
+        "Hb_T": {
+          "value": 2.8376400888888886,
+          "unit": "millimolar"
+        },
+        "pO2_target": {
+          "value": 66.7,
+          "unit": "kilopascal"
+        },
+        "tca_fresh": {
+          "value": 0.005,
+          "unit": "millimolar"
+        }
+      },
+      "changes": [],
+      "presimulation": null,
+      "times": null,
+      "steps": null,
+      "time_shift": 0.0
+    },
+    "izamis_wi": {
+      "type": "Simulation",
+      "time_unit": "hr",
+      "start": 0.0,
+      "end": 5.0,
+      "preinit_changes": {
+        "Q_pump": {
+          "value": 0.018000000000000002,
+          "unit": "liter / minute"
+        },
+        "M_li": {
+          "value": 0.01,
+          "unit": "kilogram"
+        },
+        "T": 37.5,
+        "WIT": {
+          "value": 60.0,
+          "unit": "minute"
+        },
+        "V_res": {
+          "value": 0.48,
+          "unit": "liter"
+        },
+        "Hb_T": {
+          "value": 2.8376400888888886,
+          "unit": "millimolar"
+        },
+        "pO2_target": {
+          "value": 66.7,
+          "unit": "kilopascal"
+        },
+        "tca_fresh": {
+          "value": 0.005,
+          "unit": "millimolar"
+        }
+      },
+      "changes": [],
+      "presimulation": null,
+      "times": null,
+      "steps": null,
+      "time_shift": 0.0
+    },
+    "claussen": {
+      "type": "Simulation",
+      "time_unit": "hr",
+      "start": 0.0,
+      "end": 6.0,
+      "preinit_changes": {
+        "Q_pump": {
+          "value": 0.01,
+          "unit": "liter / minute"
+        },
+        "M_li": {
+          "value": 0.01,
+          "unit": "kilogram"
+        },
+        "T": 37.0,
+        "WIT": {
+          "value": 0.0,
+          "unit": "minute"
+        },
+        "V_res": {
+          "value": 0.48,
+          "unit": "liter"
+        },
+        "Hb_T": {
+          "value": 2.8376400888888886,
+          "unit": "millimolar"
+        },
+        "pO2_target": {
+          "value": 66.7,
+          "unit": "kilopascal"
+        },
+        "tca_fresh": {
+          "value": 0.002,
+          "unit": "millimolar"
+        }
+      },
+      "changes": [],
+      "presimulation": null,
+      "times": null,
+      "steps": null,
+      "time_shift": 0.0
+    },
+    "dondossola_dmem": {
+      "type": "Simulation",
+      "time_unit": "hr",
+      "start": 0.0,
+      "end": 2.0,
+      "preinit_changes": {
+        "Q_pump": {
+          "value": 0.03,
+          "unit": "liter / minute"
+        },
+        "M_li": {
+          "value": 0.0105,
+          "unit": "kilogram"
+        },
+        "T": 37.0,
+        "WIT": {
+          "value": 16.0,
+          "unit": "minute"
+        },
+        "V_res": {
+          "value": 0.08,
+          "unit": "liter"
+        },
+        "Hb_T": {
+          "value": 0.0,
+          "unit": "millimolar"
+        },
+        "pO2_target": {
+          "value": 72.0,
+          "unit": "kilopascal"
+        },
+        "tca_fresh": {
+          "value": 0.0,
+          "unit": "millimolar"
+        }
+      },
+      "changes": [],
+      "presimulation": null,
+      "times": null,
+      "steps": null,
+      "time_shift": 0.0
+    },
+    "dondossola_blood": {
+      "type": "Simulation",
+      "time_unit": "hr",
+      "start": 0.0,
+      "end": 2.0,
+      "preinit_changes": {
+        "Q_pump": {
+          "value": 0.03,
+          "unit": "liter / minute"
+        },
+        "M_li": {
+          "value": 0.0105,
+          "unit": "kilogram"
+        },
+        "T": 37.0,
+        "WIT": {
+          "value": 16.0,
+          "unit": "minute"
+        },
+        "V_res": {
+          "value": 0.08,
+          "unit": "liter"
+        },
+        "Hb_T": {
+          "value": 2.7286821705426356,
+          "unit": "millimolar"
+        },
+        "pO2_target": {
+          "value": 59.5,
+          "unit": "kilopascal"
+        },
+        "tca_fresh": {
+          "value": 0.0,
+          "unit": "millimolar"
+        },
+        "HB_P50": {
+          "value": 3.55,
+          "unit": "kilopascal"
+        }
+      },
+      "changes": [],
+      "presimulation": null,
+      "times": null,
+      "steps": null,
+      "time_shift": 0.0
+    },
+    "dondossola24_4h": {
+      "type": "Simulation",
+      "time_unit": "hr",
+      "start": 0.0,
+      "end": 4.0,
+      "preinit_changes": {
+        "Q_pump": {
+          "value": 0.03,
+          "unit": "liter / minute"
+        },
+        "M_li": {
+          "value": 0.0151,
+          "unit": "kilogram"
+        },
+        "T": 37.0,
+        "WIT": {
+          "value": 0.0,
+          "unit": "minute"
+        },
+        "V_res": {
+          "value": 0.08,
+          "unit": "liter"
+        },
+        "Hb_T": {
+          "value": 2.66046511627907,
+          "unit": "millimolar"
+        },
+        "pO2_target": {
+          "value": 37.0,
+          "unit": "kilopascal"
+        },
+        "tca_fresh": {
+          "value": 0.3719546215361726,
+          "unit": "millimolar"
+        },
+        "HB_P50": {
+          "value": 4.53,
+          "unit": "kilopascal"
+        }
+      },
+      "changes": [
+        {
+          "times": [
+            {
+              "value": 1.0,
+              "unit": "hour"
+            }
+          ],
+          "values": {
+            "[glc_res]": "(1 - 0.2)*[glc_res] + 0.2*glc_fresh",
+            "[o2_res]": "(1 - 0.2)*[o2_res] + 0.2*o2_fresh",
+            "[lac_res]": "(1 - 0.2)*[lac_res] + 0.2*lac_fresh",
+            "[co2_res]": "(1 - 0.2)*[co2_res] + 0.2*co2_fresh",
+            "[hco3_res]": "(1 - 0.2)*[hco3_res] + 0.2*hco3_fresh",
+            "[h_res]": "(1 - 0.2)*[h_res] + 0.2*h_fresh",
+            "[k_res]": "(1 - 0.2)*[k_res] + 0.2*k_fresh",
+            "[alt_res]": "(1 - 0.2)*[alt_res] + 0.2*alt_fresh",
+            "[ast_res]": "(1 - 0.2)*[ast_res] + 0.2*ast_fresh",
+            "[ldh_res]": "(1 - 0.2)*[ldh_res] + 0.2*ldh_fresh",
+            "[damp_res]": "(1 - 0.2)*[damp_res] + 0.2*damp_fresh",
+            "[hbo2_res]": "(1 - 0.2)*[hbo2_res] + 0.2*hbo2_fresh",
+            "[tca_res]": "(1 - 0.2)*[tca_res] + 0.2*tca_fresh"
+          }
+        },
+        {
+          "times": [
+            {
+              "value": 2.0,
+              "unit": "hour"
+            }
+          ],
+          "values": {
+            "[glc_res]": "(1 - 0.2)*[glc_res] + 0.2*glc_fresh",
+            "[o2_res]": "(1 - 0.2)*[o2_res] + 0.2*o2_fresh",
+            "[lac_res]": "(1 - 0.2)*[lac_res] + 0.2*lac_fresh",
+            "[co2_res]": "(1 - 0.2)*[co2_res] + 0.2*co2_fresh",
+            "[hco3_res]": "(1 - 0.2)*[hco3_res] + 0.2*hco3_fresh",
+            "[h_res]": "(1 - 0.2)*[h_res] + 0.2*h_fresh",
+            "[k_res]": "(1 - 0.2)*[k_res] + 0.2*k_fresh",
+            "[alt_res]": "(1 - 0.2)*[alt_res] + 0.2*alt_fresh",
+            "[ast_res]": "(1 - 0.2)*[ast_res] + 0.2*ast_fresh",
+            "[ldh_res]": "(1 - 0.2)*[ldh_res] + 0.2*ldh_fresh",
+            "[damp_res]": "(1 - 0.2)*[damp_res] + 0.2*damp_fresh",
+            "[hbo2_res]": "(1 - 0.2)*[hbo2_res] + 0.2*hbo2_fresh",
+            "[tca_res]": "(1 - 0.2)*[tca_res] + 0.2*tca_fresh"
+          }
+        },
+        {
+          "times": [
+            {
+              "value": 3.0,
+              "unit": "hour"
+            }
+          ],
+          "values": {
+            "[glc_res]": "(1 - 0.2)*[glc_res] + 0.2*glc_fresh",
+            "[o2_res]": "(1 - 0.2)*[o2_res] + 0.2*o2_fresh",
+            "[lac_res]": "(1 - 0.2)*[lac_res] + 0.2*lac_fresh",
+            "[co2_res]": "(1 - 0.2)*[co2_res] + 0.2*co2_fresh",
+            "[hco3_res]": "(1 - 0.2)*[hco3_res] + 0.2*hco3_fresh",
+            "[h_res]": "(1 - 0.2)*[h_res] + 0.2*h_fresh",
+            "[k_res]": "(1 - 0.2)*[k_res] + 0.2*k_fresh",
+            "[alt_res]": "(1 - 0.2)*[alt_res] + 0.2*alt_fresh",
+            "[ast_res]": "(1 - 0.2)*[ast_res] + 0.2*ast_fresh",
+            "[ldh_res]": "(1 - 0.2)*[ldh_res] + 0.2*ldh_fresh",
+            "[damp_res]": "(1 - 0.2)*[damp_res] + 0.2*damp_fresh",
+            "[hbo2_res]": "(1 - 0.2)*[hbo2_res] + 0.2*hbo2_fresh",
+            "[tca_res]": "(1 - 0.2)*[tca_res] + 0.2*tca_fresh"
+          }
+        }
+      ],
+      "presimulation": null,
+      "times": null,
+      "steps": null,
+      "time_shift": 0.0
+    },
+    "tolboom_control": {
+      "type": "Simulation",
+      "time_unit": "hr",
+      "start": 0.0,
+      "end": 6.0,
+      "preinit_changes": {
+        "Q_pump": {
+          "value": 0.018400000000000003,
+          "unit": "liter / minute"
+        },
+        "M_li": {
+          "value": 0.01,
+          "unit": "kilogram"
+        },
+        "T": 37.5,
+        "WIT": {
+          "value": 0.0,
+          "unit": "minute"
+        },
+        "V_res": {
+          "value": 0.48,
+          "unit": "liter"
+        },
+        "Hb_T": {
+          "value": 3.6427906976744193,
+          "unit": "millimolar"
+        },
+        "pO2_target": {
+          "value": 17.1,
+          "unit": "kilopascal"
+        },
+        "tca_fresh": {
+          "value": 0.005,
+          "unit": "millimolar"
+        }
+      },
+      "changes": [],
+      "presimulation": null,
+      "times": null,
+      "steps": null,
+      "time_shift": 0.0
+    },
+    "tolboom_wi": {
+      "type": "Simulation",
+      "time_unit": "hr",
+      "start": 0.0,
+      "end": 5.0,
+      "preinit_changes": {
+        "Q_pump": {
+          "value": 0.018400000000000003,
+          "unit": "liter / minute"
+        },
+        "M_li": {
+          "value": 0.01,
+          "unit": "kilogram"
+        },
+        "T": 37.5,
+        "WIT": {
+          "value": 60.0,
+          "unit": "minute"
+        },
+        "V_res": {
+          "value": 0.48,
+          "unit": "liter"
+        },
+        "Hb_T": {
+          "value": 3.6427906976744193,
+          "unit": "millimolar"
+        },
+        "pO2_target": {
+          "value": 17.1,
+          "unit": "kilopascal"
+        },
+        "tca_fresh": {
+          "value": 0.005,
+          "unit": "millimolar"
+        }
+      },
+      "changes": [],
+      "presimulation": null,
+      "times": null,
+      "steps": null,
+      "time_shift": 0.0
+    },
+    "nosser_b1": {
+      "type": "Simulation",
+      "time_unit": "hr",
+      "start": 0.0,
+      "end": 6.0,
+      "preinit_changes": {
+        "Q_pump": {
+          "value": 0.014150000000000001,
+          "unit": "liter / minute"
+        },
+        "M_li": {
+          "value": 0.014150000000000001,
+          "unit": "kilogram"
+        },
+        "T": 21.0,
+        "WIT": {
+          "value": 0.0,
+          "unit": "minute"
+        },
+        "V_res": {
+          "value": 0.06,
+          "unit": "liter"
+        },
+        "Hb_T": {
+          "value": 1.3711627906976747,
+          "unit": "millimolar"
+        },
+        "pO2_target": {
+          "value": 58.8,
+          "unit": "kilopascal"
+        },
+        "tca_fresh": {
+          "value": 0.0,
+          "unit": "millimolar"
+        }
+      },
+      "changes": [],
+      "presimulation": null,
+      "times": null,
+      "steps": null,
+      "time_shift": 0.0
+    },
+    "nosser_b2": {
+      "type": "Simulation",
+      "time_unit": "hr",
+      "start": 0.0,
+      "end": 6.0,
+      "preinit_changes": {
+        "Q_pump": {
+          "value": 0.014150000000000001,
+          "unit": "liter / minute"
+        },
+        "M_li": {
+          "value": 0.014150000000000001,
+          "unit": "kilogram"
+        },
+        "T": 37.0,
+        "WIT": {
+          "value": 0.0,
+          "unit": "minute"
+        },
+        "V_res": {
+          "value": 0.06,
+          "unit": "liter"
+        },
+        "Hb_T": {
+          "value": 1.3711627906976747,
+          "unit": "millimolar"
+        },
+        "pO2_target": {
+          "value": 58.8,
+          "unit": "kilopascal"
+        },
+        "tca_fresh": {
+          "value": 0.0,
+          "unit": "millimolar"
+        }
+      },
+      "changes": [],
+      "presimulation": null,
+      "times": null,
+      "steps": null,
+      "time_shift": 0.0
+    },
+    "nosser_c1": {
+      "type": "Simulation",
+      "time_unit": "hr",
+      "start": 0.0,
+      "end": 6.0,
+      "preinit_changes": {
+        "Q_pump": {
+          "value": 0.014150000000000001,
+          "unit": "liter / minute"
+        },
+        "M_li": {
+          "value": 0.014150000000000001,
+          "unit": "kilogram"
+        },
+        "T": 21.0,
+        "WIT": {
+          "value": 0.0,
+          "unit": "minute"
+        },
+        "V_res": {
+          "value": 0.08,
+          "unit": "liter"
+        },
+        "Hb_T": {
+          "value": 2.7832558139534886,
+          "unit": "millimolar"
+        },
+        "pO2_target": {
+          "value": 58.8,
+          "unit": "kilopascal"
+        },
+        "tca_fresh": {
+          "value": 0.0,
+          "unit": "millimolar"
+        }
+      },
+      "changes": [],
+      "presimulation": null,
+      "times": null,
+      "steps": null,
+      "time_shift": 0.0
+    },
+    "nosser_c2": {
+      "type": "Simulation",
+      "time_unit": "hr",
+      "start": 0.0,
+      "end": 6.0,
+      "preinit_changes": {
+        "Q_pump": {
+          "value": 0.014150000000000001,
+          "unit": "liter / minute"
+        },
+        "M_li": {
+          "value": 0.014150000000000001,
+          "unit": "kilogram"
+        },
+        "T": 37.0,
+        "WIT": {
+          "value": 0.0,
+          "unit": "minute"
+        },
+        "V_res": {
+          "value": 0.08,
+          "unit": "liter"
+        },
+        "Hb_T": {
+          "value": 2.7832558139534886,
+          "unit": "millimolar"
+        },
+        "pO2_target": {
+          "value": 58.8,
+          "unit": "kilopascal"
+        },
+        "tca_fresh": {
+          "value": 0.0,
+          "unit": "millimolar"
+        }
+      },
+      "changes": [],
+      "presimulation": null,
+      "times": null,
+      "steps": null,
+      "time_shift": 0.0
+    }
+  },
+  "data": {
+    "task_izamis_fresh__time": {
+      "type": "TASK",
+      "sid": "task_izamis_fresh__time",
+      "index": "time",
+      "selection": "time",
+      "unit": null,
+      "task": "task_izamis_fresh",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_fresh__VO2_per_mass": {
+      "type": "TASK",
+      "sid": "task_izamis_fresh__VO2_per_mass",
+      "index": "VO2_per_mass",
+      "selection": "VO2_per_mass",
+      "unit": null,
+      "task": "task_izamis_fresh",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_fresh__VO2": {
+      "type": "TASK",
+      "sid": "task_izamis_fresh__VO2",
+      "index": "VO2",
+      "selection": "VO2",
+      "unit": null,
+      "task": "task_izamis_fresh",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_fresh__DO2": {
+      "type": "TASK",
+      "sid": "task_izamis_fresh__DO2",
+      "index": "DO2",
+      "selection": "DO2",
+      "unit": null,
+      "task": "task_izamis_fresh",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_fresh__ATP_per_mass": {
+      "type": "TASK",
+      "sid": "task_izamis_fresh__ATP_per_mass",
+      "index": "ATP_per_mass",
+      "selection": "ATP_per_mass",
+      "unit": null,
+      "task": "task_izamis_fresh",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_fresh__bile": {
+      "type": "TASK",
+      "sid": "task_izamis_fresh__bile",
+      "index": "bile",
+      "selection": "bile",
+      "unit": null,
+      "task": "task_izamis_fresh",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_fresh__pO2_out": {
+      "type": "TASK",
+      "sid": "task_izamis_fresh__pO2_out",
+      "index": "pO2_out",
+      "selection": "pO2_out",
+      "unit": null,
+      "task": "task_izamis_fresh",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_fresh__bile_per_mass": {
+      "type": "TASK",
+      "sid": "task_izamis_fresh__bile_per_mass",
+      "index": "bile_per_mass",
+      "selection": "bile_per_mass",
+      "unit": null,
+      "task": "task_izamis_fresh",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_fresh__bile_rate_per_mass": {
+      "type": "TASK",
+      "sid": "task_izamis_fresh__bile_rate_per_mass",
+      "index": "bile_rate_per_mass",
+      "selection": "bile_rate_per_mass",
+      "unit": null,
+      "task": "task_izamis_fresh",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_wi__time": {
+      "type": "TASK",
+      "sid": "task_izamis_wi__time",
+      "index": "time",
+      "selection": "time",
+      "unit": null,
+      "task": "task_izamis_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_wi__VO2_per_mass": {
+      "type": "TASK",
+      "sid": "task_izamis_wi__VO2_per_mass",
+      "index": "VO2_per_mass",
+      "selection": "VO2_per_mass",
+      "unit": null,
+      "task": "task_izamis_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_wi__VO2": {
+      "type": "TASK",
+      "sid": "task_izamis_wi__VO2",
+      "index": "VO2",
+      "selection": "VO2",
+      "unit": null,
+      "task": "task_izamis_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_wi__DO2": {
+      "type": "TASK",
+      "sid": "task_izamis_wi__DO2",
+      "index": "DO2",
+      "selection": "DO2",
+      "unit": null,
+      "task": "task_izamis_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_wi__ATP_per_mass": {
+      "type": "TASK",
+      "sid": "task_izamis_wi__ATP_per_mass",
+      "index": "ATP_per_mass",
+      "selection": "ATP_per_mass",
+      "unit": null,
+      "task": "task_izamis_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_wi__bile": {
+      "type": "TASK",
+      "sid": "task_izamis_wi__bile",
+      "index": "bile",
+      "selection": "bile",
+      "unit": null,
+      "task": "task_izamis_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_wi__pO2_out": {
+      "type": "TASK",
+      "sid": "task_izamis_wi__pO2_out",
+      "index": "pO2_out",
+      "selection": "pO2_out",
+      "unit": null,
+      "task": "task_izamis_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_wi__bile_per_mass": {
+      "type": "TASK",
+      "sid": "task_izamis_wi__bile_per_mass",
+      "index": "bile_per_mass",
+      "selection": "bile_per_mass",
+      "unit": null,
+      "task": "task_izamis_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_izamis_wi__bile_rate_per_mass": {
+      "type": "TASK",
+      "sid": "task_izamis_wi__bile_rate_per_mass",
+      "index": "bile_rate_per_mass",
+      "selection": "bile_rate_per_mass",
+      "unit": null,
+      "task": "task_izamis_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_claussen__time": {
+      "type": "TASK",
+      "sid": "task_claussen__time",
+      "index": "time",
+      "selection": "time",
+      "unit": null,
+      "task": "task_claussen",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_claussen__VO2_per_mass": {
+      "type": "TASK",
+      "sid": "task_claussen__VO2_per_mass",
+      "index": "VO2_per_mass",
+      "selection": "VO2_per_mass",
+      "unit": null,
+      "task": "task_claussen",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_claussen__VO2": {
+      "type": "TASK",
+      "sid": "task_claussen__VO2",
+      "index": "VO2",
+      "selection": "VO2",
+      "unit": null,
+      "task": "task_claussen",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_claussen__DO2": {
+      "type": "TASK",
+      "sid": "task_claussen__DO2",
+      "index": "DO2",
+      "selection": "DO2",
+      "unit": null,
+      "task": "task_claussen",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_claussen__ATP_per_mass": {
+      "type": "TASK",
+      "sid": "task_claussen__ATP_per_mass",
+      "index": "ATP_per_mass",
+      "selection": "ATP_per_mass",
+      "unit": null,
+      "task": "task_claussen",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_claussen__bile": {
+      "type": "TASK",
+      "sid": "task_claussen__bile",
+      "index": "bile",
+      "selection": "bile",
+      "unit": null,
+      "task": "task_claussen",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_claussen__pO2_out": {
+      "type": "TASK",
+      "sid": "task_claussen__pO2_out",
+      "index": "pO2_out",
+      "selection": "pO2_out",
+      "unit": null,
+      "task": "task_claussen",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_claussen__bile_per_mass": {
+      "type": "TASK",
+      "sid": "task_claussen__bile_per_mass",
+      "index": "bile_per_mass",
+      "selection": "bile_per_mass",
+      "unit": null,
+      "task": "task_claussen",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_claussen__bile_rate_per_mass": {
+      "type": "TASK",
+      "sid": "task_claussen__bile_rate_per_mass",
+      "index": "bile_rate_per_mass",
+      "selection": "bile_rate_per_mass",
+      "unit": null,
+      "task": "task_claussen",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_dmem__time": {
+      "type": "TASK",
+      "sid": "task_dondossola_dmem__time",
+      "index": "time",
+      "selection": "time",
+      "unit": null,
+      "task": "task_dondossola_dmem",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_dmem__VO2_per_mass": {
+      "type": "TASK",
+      "sid": "task_dondossola_dmem__VO2_per_mass",
+      "index": "VO2_per_mass",
+      "selection": "VO2_per_mass",
+      "unit": null,
+      "task": "task_dondossola_dmem",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_dmem__VO2": {
+      "type": "TASK",
+      "sid": "task_dondossola_dmem__VO2",
+      "index": "VO2",
+      "selection": "VO2",
+      "unit": null,
+      "task": "task_dondossola_dmem",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_dmem__DO2": {
+      "type": "TASK",
+      "sid": "task_dondossola_dmem__DO2",
+      "index": "DO2",
+      "selection": "DO2",
+      "unit": null,
+      "task": "task_dondossola_dmem",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_dmem__ATP_per_mass": {
+      "type": "TASK",
+      "sid": "task_dondossola_dmem__ATP_per_mass",
+      "index": "ATP_per_mass",
+      "selection": "ATP_per_mass",
+      "unit": null,
+      "task": "task_dondossola_dmem",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_dmem__bile": {
+      "type": "TASK",
+      "sid": "task_dondossola_dmem__bile",
+      "index": "bile",
+      "selection": "bile",
+      "unit": null,
+      "task": "task_dondossola_dmem",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_dmem__pO2_out": {
+      "type": "TASK",
+      "sid": "task_dondossola_dmem__pO2_out",
+      "index": "pO2_out",
+      "selection": "pO2_out",
+      "unit": null,
+      "task": "task_dondossola_dmem",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_dmem__bile_per_mass": {
+      "type": "TASK",
+      "sid": "task_dondossola_dmem__bile_per_mass",
+      "index": "bile_per_mass",
+      "selection": "bile_per_mass",
+      "unit": null,
+      "task": "task_dondossola_dmem",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_dmem__bile_rate_per_mass": {
+      "type": "TASK",
+      "sid": "task_dondossola_dmem__bile_rate_per_mass",
+      "index": "bile_rate_per_mass",
+      "selection": "bile_rate_per_mass",
+      "unit": null,
+      "task": "task_dondossola_dmem",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_blood__time": {
+      "type": "TASK",
+      "sid": "task_dondossola_blood__time",
+      "index": "time",
+      "selection": "time",
+      "unit": null,
+      "task": "task_dondossola_blood",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_blood__VO2_per_mass": {
+      "type": "TASK",
+      "sid": "task_dondossola_blood__VO2_per_mass",
+      "index": "VO2_per_mass",
+      "selection": "VO2_per_mass",
+      "unit": null,
+      "task": "task_dondossola_blood",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_blood__VO2": {
+      "type": "TASK",
+      "sid": "task_dondossola_blood__VO2",
+      "index": "VO2",
+      "selection": "VO2",
+      "unit": null,
+      "task": "task_dondossola_blood",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_blood__DO2": {
+      "type": "TASK",
+      "sid": "task_dondossola_blood__DO2",
+      "index": "DO2",
+      "selection": "DO2",
+      "unit": null,
+      "task": "task_dondossola_blood",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_blood__ATP_per_mass": {
+      "type": "TASK",
+      "sid": "task_dondossola_blood__ATP_per_mass",
+      "index": "ATP_per_mass",
+      "selection": "ATP_per_mass",
+      "unit": null,
+      "task": "task_dondossola_blood",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_blood__bile": {
+      "type": "TASK",
+      "sid": "task_dondossola_blood__bile",
+      "index": "bile",
+      "selection": "bile",
+      "unit": null,
+      "task": "task_dondossola_blood",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_blood__pO2_out": {
+      "type": "TASK",
+      "sid": "task_dondossola_blood__pO2_out",
+      "index": "pO2_out",
+      "selection": "pO2_out",
+      "unit": null,
+      "task": "task_dondossola_blood",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_blood__bile_per_mass": {
+      "type": "TASK",
+      "sid": "task_dondossola_blood__bile_per_mass",
+      "index": "bile_per_mass",
+      "selection": "bile_per_mass",
+      "unit": null,
+      "task": "task_dondossola_blood",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola_blood__bile_rate_per_mass": {
+      "type": "TASK",
+      "sid": "task_dondossola_blood__bile_rate_per_mass",
+      "index": "bile_rate_per_mass",
+      "selection": "bile_rate_per_mass",
+      "unit": null,
+      "task": "task_dondossola_blood",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola24_4h__time": {
+      "type": "TASK",
+      "sid": "task_dondossola24_4h__time",
+      "index": "time",
+      "selection": "time",
+      "unit": null,
+      "task": "task_dondossola24_4h",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola24_4h__VO2_per_mass": {
+      "type": "TASK",
+      "sid": "task_dondossola24_4h__VO2_per_mass",
+      "index": "VO2_per_mass",
+      "selection": "VO2_per_mass",
+      "unit": null,
+      "task": "task_dondossola24_4h",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola24_4h__VO2": {
+      "type": "TASK",
+      "sid": "task_dondossola24_4h__VO2",
+      "index": "VO2",
+      "selection": "VO2",
+      "unit": null,
+      "task": "task_dondossola24_4h",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola24_4h__DO2": {
+      "type": "TASK",
+      "sid": "task_dondossola24_4h__DO2",
+      "index": "DO2",
+      "selection": "DO2",
+      "unit": null,
+      "task": "task_dondossola24_4h",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola24_4h__ATP_per_mass": {
+      "type": "TASK",
+      "sid": "task_dondossola24_4h__ATP_per_mass",
+      "index": "ATP_per_mass",
+      "selection": "ATP_per_mass",
+      "unit": null,
+      "task": "task_dondossola24_4h",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola24_4h__bile": {
+      "type": "TASK",
+      "sid": "task_dondossola24_4h__bile",
+      "index": "bile",
+      "selection": "bile",
+      "unit": null,
+      "task": "task_dondossola24_4h",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola24_4h__pO2_out": {
+      "type": "TASK",
+      "sid": "task_dondossola24_4h__pO2_out",
+      "index": "pO2_out",
+      "selection": "pO2_out",
+      "unit": null,
+      "task": "task_dondossola24_4h",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola24_4h__bile_per_mass": {
+      "type": "TASK",
+      "sid": "task_dondossola24_4h__bile_per_mass",
+      "index": "bile_per_mass",
+      "selection": "bile_per_mass",
+      "unit": null,
+      "task": "task_dondossola24_4h",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_dondossola24_4h__bile_rate_per_mass": {
+      "type": "TASK",
+      "sid": "task_dondossola24_4h__bile_rate_per_mass",
+      "index": "bile_rate_per_mass",
+      "selection": "bile_rate_per_mass",
+      "unit": null,
+      "task": "task_dondossola24_4h",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_control__time": {
+      "type": "TASK",
+      "sid": "task_tolboom_control__time",
+      "index": "time",
+      "selection": "time",
+      "unit": null,
+      "task": "task_tolboom_control",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_control__VO2_per_mass": {
+      "type": "TASK",
+      "sid": "task_tolboom_control__VO2_per_mass",
+      "index": "VO2_per_mass",
+      "selection": "VO2_per_mass",
+      "unit": null,
+      "task": "task_tolboom_control",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_control__VO2": {
+      "type": "TASK",
+      "sid": "task_tolboom_control__VO2",
+      "index": "VO2",
+      "selection": "VO2",
+      "unit": null,
+      "task": "task_tolboom_control",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_control__DO2": {
+      "type": "TASK",
+      "sid": "task_tolboom_control__DO2",
+      "index": "DO2",
+      "selection": "DO2",
+      "unit": null,
+      "task": "task_tolboom_control",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_control__ATP_per_mass": {
+      "type": "TASK",
+      "sid": "task_tolboom_control__ATP_per_mass",
+      "index": "ATP_per_mass",
+      "selection": "ATP_per_mass",
+      "unit": null,
+      "task": "task_tolboom_control",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_control__bile": {
+      "type": "TASK",
+      "sid": "task_tolboom_control__bile",
+      "index": "bile",
+      "selection": "bile",
+      "unit": null,
+      "task": "task_tolboom_control",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_control__pO2_out": {
+      "type": "TASK",
+      "sid": "task_tolboom_control__pO2_out",
+      "index": "pO2_out",
+      "selection": "pO2_out",
+      "unit": null,
+      "task": "task_tolboom_control",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_control__bile_per_mass": {
+      "type": "TASK",
+      "sid": "task_tolboom_control__bile_per_mass",
+      "index": "bile_per_mass",
+      "selection": "bile_per_mass",
+      "unit": null,
+      "task": "task_tolboom_control",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_control__bile_rate_per_mass": {
+      "type": "TASK",
+      "sid": "task_tolboom_control__bile_rate_per_mass",
+      "index": "bile_rate_per_mass",
+      "selection": "bile_rate_per_mass",
+      "unit": null,
+      "task": "task_tolboom_control",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_wi__time": {
+      "type": "TASK",
+      "sid": "task_tolboom_wi__time",
+      "index": "time",
+      "selection": "time",
+      "unit": null,
+      "task": "task_tolboom_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_wi__VO2_per_mass": {
+      "type": "TASK",
+      "sid": "task_tolboom_wi__VO2_per_mass",
+      "index": "VO2_per_mass",
+      "selection": "VO2_per_mass",
+      "unit": null,
+      "task": "task_tolboom_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_wi__VO2": {
+      "type": "TASK",
+      "sid": "task_tolboom_wi__VO2",
+      "index": "VO2",
+      "selection": "VO2",
+      "unit": null,
+      "task": "task_tolboom_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_wi__DO2": {
+      "type": "TASK",
+      "sid": "task_tolboom_wi__DO2",
+      "index": "DO2",
+      "selection": "DO2",
+      "unit": null,
+      "task": "task_tolboom_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_wi__ATP_per_mass": {
+      "type": "TASK",
+      "sid": "task_tolboom_wi__ATP_per_mass",
+      "index": "ATP_per_mass",
+      "selection": "ATP_per_mass",
+      "unit": null,
+      "task": "task_tolboom_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_wi__bile": {
+      "type": "TASK",
+      "sid": "task_tolboom_wi__bile",
+      "index": "bile",
+      "selection": "bile",
+      "unit": null,
+      "task": "task_tolboom_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_wi__pO2_out": {
+      "type": "TASK",
+      "sid": "task_tolboom_wi__pO2_out",
+      "index": "pO2_out",
+      "selection": "pO2_out",
+      "unit": null,
+      "task": "task_tolboom_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_wi__bile_per_mass": {
+      "type": "TASK",
+      "sid": "task_tolboom_wi__bile_per_mass",
+      "index": "bile_per_mass",
+      "selection": "bile_per_mass",
+      "unit": null,
+      "task": "task_tolboom_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_tolboom_wi__bile_rate_per_mass": {
+      "type": "TASK",
+      "sid": "task_tolboom_wi__bile_rate_per_mass",
+      "index": "bile_rate_per_mass",
+      "selection": "bile_rate_per_mass",
+      "unit": null,
+      "task": "task_tolboom_wi",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b1__time": {
+      "type": "TASK",
+      "sid": "task_nosser_b1__time",
+      "index": "time",
+      "selection": "time",
+      "unit": null,
+      "task": "task_nosser_b1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b1__VO2_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_b1__VO2_per_mass",
+      "index": "VO2_per_mass",
+      "selection": "VO2_per_mass",
+      "unit": null,
+      "task": "task_nosser_b1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b1__VO2": {
+      "type": "TASK",
+      "sid": "task_nosser_b1__VO2",
+      "index": "VO2",
+      "selection": "VO2",
+      "unit": null,
+      "task": "task_nosser_b1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b1__DO2": {
+      "type": "TASK",
+      "sid": "task_nosser_b1__DO2",
+      "index": "DO2",
+      "selection": "DO2",
+      "unit": null,
+      "task": "task_nosser_b1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b1__ATP_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_b1__ATP_per_mass",
+      "index": "ATP_per_mass",
+      "selection": "ATP_per_mass",
+      "unit": null,
+      "task": "task_nosser_b1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b1__bile": {
+      "type": "TASK",
+      "sid": "task_nosser_b1__bile",
+      "index": "bile",
+      "selection": "bile",
+      "unit": null,
+      "task": "task_nosser_b1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b1__pO2_out": {
+      "type": "TASK",
+      "sid": "task_nosser_b1__pO2_out",
+      "index": "pO2_out",
+      "selection": "pO2_out",
+      "unit": null,
+      "task": "task_nosser_b1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b1__bile_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_b1__bile_per_mass",
+      "index": "bile_per_mass",
+      "selection": "bile_per_mass",
+      "unit": null,
+      "task": "task_nosser_b1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b1__bile_rate_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_b1__bile_rate_per_mass",
+      "index": "bile_rate_per_mass",
+      "selection": "bile_rate_per_mass",
+      "unit": null,
+      "task": "task_nosser_b1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b2__time": {
+      "type": "TASK",
+      "sid": "task_nosser_b2__time",
+      "index": "time",
+      "selection": "time",
+      "unit": null,
+      "task": "task_nosser_b2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b2__VO2_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_b2__VO2_per_mass",
+      "index": "VO2_per_mass",
+      "selection": "VO2_per_mass",
+      "unit": null,
+      "task": "task_nosser_b2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b2__VO2": {
+      "type": "TASK",
+      "sid": "task_nosser_b2__VO2",
+      "index": "VO2",
+      "selection": "VO2",
+      "unit": null,
+      "task": "task_nosser_b2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b2__DO2": {
+      "type": "TASK",
+      "sid": "task_nosser_b2__DO2",
+      "index": "DO2",
+      "selection": "DO2",
+      "unit": null,
+      "task": "task_nosser_b2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b2__ATP_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_b2__ATP_per_mass",
+      "index": "ATP_per_mass",
+      "selection": "ATP_per_mass",
+      "unit": null,
+      "task": "task_nosser_b2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b2__bile": {
+      "type": "TASK",
+      "sid": "task_nosser_b2__bile",
+      "index": "bile",
+      "selection": "bile",
+      "unit": null,
+      "task": "task_nosser_b2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b2__pO2_out": {
+      "type": "TASK",
+      "sid": "task_nosser_b2__pO2_out",
+      "index": "pO2_out",
+      "selection": "pO2_out",
+      "unit": null,
+      "task": "task_nosser_b2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b2__bile_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_b2__bile_per_mass",
+      "index": "bile_per_mass",
+      "selection": "bile_per_mass",
+      "unit": null,
+      "task": "task_nosser_b2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_b2__bile_rate_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_b2__bile_rate_per_mass",
+      "index": "bile_rate_per_mass",
+      "selection": "bile_rate_per_mass",
+      "unit": null,
+      "task": "task_nosser_b2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c1__time": {
+      "type": "TASK",
+      "sid": "task_nosser_c1__time",
+      "index": "time",
+      "selection": "time",
+      "unit": null,
+      "task": "task_nosser_c1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c1__VO2_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_c1__VO2_per_mass",
+      "index": "VO2_per_mass",
+      "selection": "VO2_per_mass",
+      "unit": null,
+      "task": "task_nosser_c1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c1__VO2": {
+      "type": "TASK",
+      "sid": "task_nosser_c1__VO2",
+      "index": "VO2",
+      "selection": "VO2",
+      "unit": null,
+      "task": "task_nosser_c1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c1__DO2": {
+      "type": "TASK",
+      "sid": "task_nosser_c1__DO2",
+      "index": "DO2",
+      "selection": "DO2",
+      "unit": null,
+      "task": "task_nosser_c1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c1__ATP_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_c1__ATP_per_mass",
+      "index": "ATP_per_mass",
+      "selection": "ATP_per_mass",
+      "unit": null,
+      "task": "task_nosser_c1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c1__bile": {
+      "type": "TASK",
+      "sid": "task_nosser_c1__bile",
+      "index": "bile",
+      "selection": "bile",
+      "unit": null,
+      "task": "task_nosser_c1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c1__pO2_out": {
+      "type": "TASK",
+      "sid": "task_nosser_c1__pO2_out",
+      "index": "pO2_out",
+      "selection": "pO2_out",
+      "unit": null,
+      "task": "task_nosser_c1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c1__bile_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_c1__bile_per_mass",
+      "index": "bile_per_mass",
+      "selection": "bile_per_mass",
+      "unit": null,
+      "task": "task_nosser_c1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c1__bile_rate_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_c1__bile_rate_per_mass",
+      "index": "bile_rate_per_mass",
+      "selection": "bile_rate_per_mass",
+      "unit": null,
+      "task": "task_nosser_c1",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c2__time": {
+      "type": "TASK",
+      "sid": "task_nosser_c2__time",
+      "index": "time",
+      "selection": "time",
+      "unit": null,
+      "task": "task_nosser_c2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c2__VO2_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_c2__VO2_per_mass",
+      "index": "VO2_per_mass",
+      "selection": "VO2_per_mass",
+      "unit": null,
+      "task": "task_nosser_c2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c2__VO2": {
+      "type": "TASK",
+      "sid": "task_nosser_c2__VO2",
+      "index": "VO2",
+      "selection": "VO2",
+      "unit": null,
+      "task": "task_nosser_c2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c2__DO2": {
+      "type": "TASK",
+      "sid": "task_nosser_c2__DO2",
+      "index": "DO2",
+      "selection": "DO2",
+      "unit": null,
+      "task": "task_nosser_c2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c2__ATP_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_c2__ATP_per_mass",
+      "index": "ATP_per_mass",
+      "selection": "ATP_per_mass",
+      "unit": null,
+      "task": "task_nosser_c2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c2__bile": {
+      "type": "TASK",
+      "sid": "task_nosser_c2__bile",
+      "index": "bile",
+      "selection": "bile",
+      "unit": null,
+      "task": "task_nosser_c2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c2__pO2_out": {
+      "type": "TASK",
+      "sid": "task_nosser_c2__pO2_out",
+      "index": "pO2_out",
+      "selection": "pO2_out",
+      "unit": null,
+      "task": "task_nosser_c2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c2__bile_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_c2__bile_per_mass",
+      "index": "bile_per_mass",
+      "selection": "bile_per_mass",
+      "unit": null,
+      "task": "task_nosser_c2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_nosser_c2__bile_rate_per_mass": {
+      "type": "TASK",
+      "sid": "task_nosser_c2__bile_rate_per_mass",
+      "index": "bile_rate_per_mass",
+      "selection": "bile_rate_per_mass",
+      "unit": null,
+      "task": "task_nosser_c2",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    }
+  },
+  "figures": {
+    "oxygen_uptake": {
+      "sid": "oxygen_uptake",
+      "name": "Oxygen uptake of perfused rat livers with a carrier",
+      "num_rows": 1,
+      "num_cols": 1,
+      "width": null,
+      "height": null,
+      "settings": {
+        "legend_position": "outside"
+      },
+      "subplots": [
+        {
+          "sid": null,
+          "name": null,
+          "plot": {
+            "sid": "oxygen_uptake__plot0",
+            "name": null,
+            "xaxis": {
+              "sid": "oxygen_uptake__plot0_xaxis",
+              "name": "time [h]",
+              "label": "time",
+              "unit": "hr",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis": {
+              "sid": "oxygen_uptake__plot0_yaxis",
+              "name": "O\u2082 uptake [mmol/kg/min]",
+              "label": "O\u2082 uptake",
+              "unit": "mmole/min/kg",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis_right": null,
+            "legend": true,
+            "facecolor": "#ffffffff",
+            "title_visible": true,
+            "curves": [
+              {
+                "sid": "oxygen_uptake__plot0_curve0",
+                "name": "fresh (Izamis 2013) \u00b1 SD",
+                "x": "our_izamis_fresh__time",
+                "y": "our_izamis_fresh__mean",
+                "xerr": null,
+                "yerr": "our_izamis_fresh__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#000000ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 0
+              },
+              {
+                "sid": "oxygen_uptake__plot0_curve1",
+                "name": "sim: fresh (Izamis 2013)",
+                "x": "task_izamis_fresh__time",
+                "y": "task_izamis_fresh__VO2_per_mass",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#000000ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 1
+              },
+              {
+                "sid": "oxygen_uptake__plot0_curve2",
+                "name": "1 h warm ischemia (Izamis 2013) \u00b1 SD",
+                "x": "our_izamis_wi__time",
+                "y": "our_izamis_wi__mean",
+                "xerr": null,
+                "yerr": "our_izamis_wi__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#d62728ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 2
+              },
+              {
+                "sid": "oxygen_uptake__plot0_curve3",
+                "name": "sim: 1 h warm ischemia (Izamis 2013)",
+                "x": "task_izamis_wi__time",
+                "y": "task_izamis_wi__VO2_per_mass",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#d62728ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 3
+              },
+              {
+                "sid": "oxygen_uptake__plot0_curve4",
+                "name": "cold stored (Claussen 2020) \u00b1 SD",
+                "x": "our_claussen__time",
+                "y": "our_claussen__mean",
+                "xerr": null,
+                "yerr": "our_claussen__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#1f77b4ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#1f77b4ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#1f77b4ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 4
+              },
+              {
+                "sid": "oxygen_uptake__plot0_curve5",
+                "name": "sim: cold stored (Claussen 2020)",
+                "x": "task_claussen__time",
+                "y": "task_claussen__VO2_per_mass",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#1f77b4ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#1f77b4ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#1f77b4ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 5
+              }
+            ],
+            "areas": [],
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
+          },
+          "row": 1,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1
+        }
+      ],
+      "rules": []
+    },
+    "carrier": {
+      "sid": "carrier",
+      "name": "Perfusion with and without erythrocytes (Dondossola 2019)",
+      "num_rows": 2,
+      "num_cols": 2,
+      "width": null,
+      "height": null,
+      "settings": {
+        "legend_position": "outside",
+        "legend_scope": "row"
+      },
+      "subplots": [
+        {
+          "sid": null,
+          "name": null,
+          "plot": {
+            "sid": "carrier__plot0",
+            "name": null,
+            "xaxis": {
+              "sid": "carrier__plot0_xaxis",
+              "name": "time [h]",
+              "label": "time",
+              "unit": "hr",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis": {
+              "sid": "carrier__plot0_yaxis",
+              "name": "Oxygen delivery [mmol/min]",
+              "label": "Oxygen delivery",
+              "unit": "mmole/min",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis_right": null,
+            "legend": true,
+            "facecolor": "#ffffffff",
+            "title_visible": true,
+            "curves": [
+              {
+                "sid": "carrier__plot0_curve0",
+                "name": "no carrier (DMEM) \u00b1 SD",
+                "x": "do2_dondossola_dmem__time",
+                "y": "do2_dondossola_dmem__mean",
+                "xerr": null,
+                "yerr": "do2_dondossola_dmem__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#1f77b4ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#1f77b4ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#1f77b4ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 0
+              },
+              {
+                "sid": "carrier__plot0_curve1",
+                "name": "sim: no carrier (DMEM)",
+                "x": "task_dondossola_dmem__time",
+                "y": "task_dondossola_dmem__DO2",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#1f77b4ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#1f77b4ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#1f77b4ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 1
+              },
+              {
+                "sid": "carrier__plot0_curve2",
+                "name": "human erythrocytes \u00b1 SD",
+                "x": "do2_dondossola_blood__time",
+                "y": "do2_dondossola_blood__mean",
+                "xerr": null,
+                "yerr": "do2_dondossola_blood__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#d62728ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 2
+              },
+              {
+                "sid": "carrier__plot0_curve3",
+                "name": "sim: human erythrocytes",
+                "x": "task_dondossola_blood__time",
+                "y": "task_dondossola_blood__DO2",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#d62728ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 3
+              }
+            ],
+            "areas": [],
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
+          },
+          "row": 1,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "sid": null,
+          "name": null,
+          "plot": {
+            "sid": "carrier__plot1",
+            "name": null,
+            "xaxis": {
+              "sid": "carrier__plot1_xaxis",
+              "name": "time [h]",
+              "label": "time",
+              "unit": "hr",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis": {
+              "sid": "carrier__plot1_yaxis",
+              "name": "Cumulative bile [\u03bcl]",
+              "label": "Cumulative bile",
+              "unit": "\u03bcl",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis_right": null,
+            "legend": true,
+            "facecolor": "#ffffffff",
+            "title_visible": true,
+            "curves": [
+              {
+                "sid": "carrier__plot1_curve0",
+                "name": "no carrier (DMEM) \u00b1 SD",
+                "x": "bile_dondossola_dmem__time",
+                "y": "bile_dondossola_dmem__mean",
+                "xerr": null,
+                "yerr": "bile_dondossola_dmem__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#1f77b4ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#1f77b4ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#1f77b4ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 0
+              },
+              {
+                "sid": "carrier__plot1_curve1",
+                "name": "sim: no carrier (DMEM)",
+                "x": "task_dondossola_dmem__time",
+                "y": "task_dondossola_dmem__bile",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#1f77b4ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#1f77b4ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#1f77b4ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 1
+              },
+              {
+                "sid": "carrier__plot1_curve2",
+                "name": "human erythrocytes \u00b1 SD",
+                "x": "bile_dondossola_blood__time",
+                "y": "bile_dondossola_blood__mean",
+                "xerr": null,
+                "yerr": "bile_dondossola_blood__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#d62728ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 2
+              },
+              {
+                "sid": "carrier__plot1_curve3",
+                "name": "sim: human erythrocytes",
+                "x": "task_dondossola_blood__time",
+                "y": "task_dondossola_blood__bile",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#d62728ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 3
+              }
+            ],
+            "areas": [],
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
+          },
+          "row": 1,
+          "col": 2,
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "sid": null,
+          "name": null,
+          "plot": {
+            "sid": "carrier__plot2",
+            "name": null,
+            "xaxis": {
+              "sid": "carrier__plot2_xaxis",
+              "name": "time [h]",
+              "label": "time",
+              "unit": "hr",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis": {
+              "sid": "carrier__plot2_yaxis",
+              "name": "ATP of the tissue [mmol/kg]",
+              "label": "ATP of the tissue",
+              "unit": "mmole/kg",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis_right": null,
+            "legend": true,
+            "facecolor": "#ffffffff",
+            "title_visible": true,
+            "curves": [
+              {
+                "sid": "carrier__plot2_curve0",
+                "name": "no carrier (DMEM) \u00b1 SD",
+                "x": "atp_dondossola_dmem__time",
+                "y": "atp_dondossola_dmem__mean",
+                "xerr": null,
+                "yerr": "atp_dondossola_dmem__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#1f77b4ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#1f77b4ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#1f77b4ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 0
+              },
+              {
+                "sid": "carrier__plot2_curve1",
+                "name": "sim: no carrier (DMEM)",
+                "x": "task_dondossola_dmem__time",
+                "y": "task_dondossola_dmem__ATP_per_mass",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#1f77b4ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#1f77b4ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#1f77b4ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 1
+              },
+              {
+                "sid": "carrier__plot2_curve2",
+                "name": "human erythrocytes \u00b1 SD",
+                "x": "atp_dondossola_blood__time",
+                "y": "atp_dondossola_blood__mean",
+                "xerr": null,
+                "yerr": "atp_dondossola_blood__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#d62728ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 2
+              },
+              {
+                "sid": "carrier__plot2_curve3",
+                "name": "sim: human erythrocytes",
+                "x": "task_dondossola_blood__time",
+                "y": "task_dondossola_blood__ATP_per_mass",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#d62728ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 3
+              }
+            ],
+            "areas": [],
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
+          },
+          "row": 2,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "sid": null,
+          "name": null,
+          "plot": {
+            "sid": "carrier__plot3",
+            "name": null,
+            "xaxis": {
+              "sid": "carrier__plot3_xaxis",
+              "name": "time [h]",
+              "label": "time",
+              "unit": "hr",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis": {
+              "sid": "carrier__plot3_yaxis",
+              "name": "Oxygen uptake [mmol/min]",
+              "label": "Oxygen uptake",
+              "unit": "mmole/min",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis_right": null,
+            "legend": true,
+            "facecolor": "#ffffffff",
+            "title_visible": true,
+            "curves": [
+              {
+                "sid": "carrier__plot3_curve0",
+                "name": "no carrier (DMEM) \u00b1 SD",
+                "x": "vo2_dondossola_dmem__time",
+                "y": "vo2_dondossola_dmem__mean",
+                "xerr": null,
+                "yerr": "vo2_dondossola_dmem__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#1f77b4ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#1f77b4ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#1f77b4ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 0
+              },
+              {
+                "sid": "carrier__plot3_curve1",
+                "name": "sim: no carrier (DMEM)",
+                "x": "task_dondossola_dmem__time",
+                "y": "task_dondossola_dmem__VO2",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#1f77b4ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#1f77b4ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#1f77b4ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 1
+              },
+              {
+                "sid": "carrier__plot3_curve2",
+                "name": "human erythrocytes \u00b1 SD",
+                "x": "vo2_dondossola_blood__time",
+                "y": "vo2_dondossola_blood__mean",
+                "xerr": null,
+                "yerr": "vo2_dondossola_blood__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#d62728ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 2
+              },
+              {
+                "sid": "carrier__plot3_curve3",
+                "name": "sim: human erythrocytes",
+                "x": "task_dondossola_blood__time",
+                "y": "task_dondossola_blood__VO2",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#d62728ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 3
+              }
+            ],
+            "areas": [],
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
+          },
+          "row": 2,
+          "col": 2,
+          "row_span": 1,
+          "col_span": 1
+        }
+      ],
+      "rules": []
+    },
+    "oxyglobin": {
+      "sid": "oxyglobin",
+      "name": "Perfusion with Oxyglobin for 4 h (Dondossola 2024)",
+      "num_rows": 3,
+      "num_cols": 2,
+      "width": null,
+      "height": null,
+      "settings": {
+        "legend_position": "outside",
+        "legend_scope": "row"
+      },
+      "subplots": [
+        {
+          "sid": null,
+          "name": null,
+          "plot": {
+            "sid": "oxyglobin__plot0",
+            "name": null,
+            "xaxis": {
+              "sid": "oxyglobin__plot0_xaxis",
+              "name": "time [h]",
+              "label": "time",
+              "unit": "hr",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis": {
+              "sid": "oxyglobin__plot0_yaxis",
+              "name": "Oxygen delivery [mmol/min]",
+              "label": "Oxygen delivery",
+              "unit": "mmole/min",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis_right": null,
+            "legend": true,
+            "facecolor": "#ffffffff",
+            "title_visible": true,
+            "curves": [
+              {
+                "sid": "oxyglobin__plot0_curve0",
+                "name": "Oxyglobin, 4 h \u00b1 SD",
+                "x": "do2_dondossola24_4h__time",
+                "y": "do2_dondossola24_4h__mean",
+                "xerr": null,
+                "yerr": "do2_dondossola24_4h__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#000000ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 0
+              },
+              {
+                "sid": "oxyglobin__plot0_curve1",
+                "name": "sim: Oxyglobin, 4 h",
+                "x": "task_dondossola24_4h__time",
+                "y": "task_dondossola24_4h__DO2",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#000000ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 1
+              }
+            ],
+            "areas": [],
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
+          },
+          "row": 1,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "sid": null,
+          "name": null,
+          "plot": {
+            "sid": "oxyglobin__plot1",
+            "name": null,
+            "xaxis": {
+              "sid": "oxyglobin__plot1_xaxis",
+              "name": "time [h]",
+              "label": "time",
+              "unit": "hr",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis": {
+              "sid": "oxyglobin__plot1_yaxis",
+              "name": "Cumulative bile [\u03bcl]",
+              "label": "Cumulative bile",
+              "unit": "\u03bcl",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis_right": null,
+            "legend": true,
+            "facecolor": "#ffffffff",
+            "title_visible": true,
+            "curves": [
+              {
+                "sid": "oxyglobin__plot1_curve0",
+                "name": "Oxyglobin, 4 h \u00b1 SD",
+                "x": "bile_dondossola24_4h__time",
+                "y": "bile_dondossola24_4h__mean",
+                "xerr": null,
+                "yerr": "bile_dondossola24_4h__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#000000ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 0
+              },
+              {
+                "sid": "oxyglobin__plot1_curve1",
+                "name": "sim: Oxyglobin, 4 h",
+                "x": "task_dondossola24_4h__time",
+                "y": "task_dondossola24_4h__bile",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#000000ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 1
+              }
+            ],
+            "areas": [],
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
+          },
+          "row": 1,
+          "col": 2,
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "sid": null,
+          "name": null,
+          "plot": {
+            "sid": "oxyglobin__plot2",
+            "name": null,
+            "xaxis": {
+              "sid": "oxyglobin__plot2_xaxis",
+              "name": "time [h]",
+              "label": "time",
+              "unit": "hr",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis": {
+              "sid": "oxyglobin__plot2_yaxis",
+              "name": "ATP of the tissue [mmol/kg]",
+              "label": "ATP of the tissue",
+              "unit": "mmole/kg",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis_right": null,
+            "legend": true,
+            "facecolor": "#ffffffff",
+            "title_visible": true,
+            "curves": [
+              {
+                "sid": "oxyglobin__plot2_curve0",
+                "name": "Oxyglobin, 4 h \u00b1 SD",
+                "x": "atp_dondossola24_4h__time",
+                "y": "atp_dondossola24_4h__mean",
+                "xerr": null,
+                "yerr": "atp_dondossola24_4h__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#000000ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 0
+              },
+              {
+                "sid": "oxyglobin__plot2_curve1",
+                "name": "sim: Oxyglobin, 4 h",
+                "x": "task_dondossola24_4h__time",
+                "y": "task_dondossola24_4h__ATP_per_mass",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#000000ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 1
+              }
+            ],
+            "areas": [],
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
+          },
+          "row": 2,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "sid": null,
+          "name": null,
+          "plot": {
+            "sid": "oxyglobin__plot3",
+            "name": null,
+            "xaxis": {
+              "sid": "oxyglobin__plot3_xaxis",
+              "name": "time [h]",
+              "label": "time",
+              "unit": "hr",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis": {
+              "sid": "oxyglobin__plot3_yaxis",
+              "name": "Oxygen uptake [mmol/min]",
+              "label": "Oxygen uptake",
+              "unit": "mmole/min",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis_right": null,
+            "legend": true,
+            "facecolor": "#ffffffff",
+            "title_visible": true,
+            "curves": [
+              {
+                "sid": "oxyglobin__plot3_curve0",
+                "name": "Oxyglobin, 4 h \u00b1 SD",
+                "x": "vo2_dondossola24_4h__time",
+                "y": "vo2_dondossola24_4h__mean",
+                "xerr": null,
+                "yerr": "vo2_dondossola24_4h__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#000000ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 0
+              },
+              {
+                "sid": "oxyglobin__plot3_curve1",
+                "name": "sim: Oxyglobin, 4 h",
+                "x": "task_dondossola24_4h__time",
+                "y": "task_dondossola24_4h__VO2",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#000000ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 1
+              }
+            ],
+            "areas": [],
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
+          },
+          "row": 2,
+          "col": 2,
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "sid": null,
+          "name": null,
+          "plot": {
+            "sid": "oxyglobin__plot4",
+            "name": null,
+            "xaxis": {
+              "sid": "oxyglobin__plot4_xaxis",
+              "name": "time [h]",
+              "label": "time",
+              "unit": "hr",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis": {
+              "sid": "oxyglobin__plot4_yaxis",
+              "name": "Outflow pO\u2082 [kPa]",
+              "label": "Outflow pO\u2082",
+              "unit": "kPa",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis_right": null,
+            "legend": true,
+            "facecolor": "#ffffffff",
+            "title_visible": true,
+            "curves": [
+              {
+                "sid": "oxyglobin__plot4_curve0",
+                "name": "Oxyglobin, 4 h \u00b1 SD",
+                "x": "po2_out_dondossola24_4h__time",
+                "y": "po2_out_dondossola24_4h__mean",
+                "xerr": null,
+                "yerr": "po2_out_dondossola24_4h__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#000000ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 0
+              },
+              {
+                "sid": "oxyglobin__plot4_curve1",
+                "name": "sim: Oxyglobin, 4 h",
+                "x": "task_dondossola24_4h__time",
+                "y": "task_dondossola24_4h__pO2_out",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#000000ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 1
+              }
+            ],
+            "areas": [],
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
+          },
+          "row": 3,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1
+        }
+      ],
+      "rules": []
+    },
+    "warm_ischemia": {
+      "sid": "warm_ischemia",
+      "name": "Fresh and warm ischemic livers with erythrocytes (Tolboom 2009)",
+      "num_rows": 1,
+      "num_cols": 2,
+      "width": null,
+      "height": null,
+      "settings": {
+        "legend_position": "outside",
+        "legend_scope": "row"
+      },
+      "subplots": [
+        {
+          "sid": null,
+          "name": null,
+          "plot": {
+            "sid": "warm_ischemia__plot0",
+            "name": null,
+            "xaxis": {
+              "sid": "warm_ischemia__plot0_xaxis",
+              "name": "time [h]",
+              "label": "time",
+              "unit": "hr",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis": {
+              "sid": "warm_ischemia__plot0_yaxis",
+              "name": "O\u2082 uptake per g [mmol/kg/min]",
+              "label": "O\u2082 uptake per g",
+              "unit": "mmole/min/kg",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis_right": null,
+            "legend": true,
+            "facecolor": "#ffffffff",
+            "title_visible": true,
+            "curves": [
+              {
+                "sid": "warm_ischemia__plot0_curve0",
+                "name": "fresh (Tolboom 2009) \u00b1 SD",
+                "x": "vo2_mass_tolboom_control__time",
+                "y": "vo2_mass_tolboom_control__mean",
+                "xerr": null,
+                "yerr": "vo2_mass_tolboom_control__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#000000ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 0
+              },
+              {
+                "sid": "warm_ischemia__plot0_curve1",
+                "name": "sim: fresh (Tolboom 2009)",
+                "x": "task_tolboom_control__time",
+                "y": "task_tolboom_control__VO2_per_mass",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#000000ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 1
+              },
+              {
+                "sid": "warm_ischemia__plot0_curve2",
+                "name": "1 h warm ischemia (Tolboom 2009) \u00b1 SD",
+                "x": "vo2_mass_tolboom_wi__time",
+                "y": "vo2_mass_tolboom_wi__mean",
+                "xerr": null,
+                "yerr": "vo2_mass_tolboom_wi__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#d62728ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 2
+              },
+              {
+                "sid": "warm_ischemia__plot0_curve3",
+                "name": "sim: 1 h warm ischemia (Tolboom 2009)",
+                "x": "task_tolboom_wi__time",
+                "y": "task_tolboom_wi__VO2_per_mass",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#d62728ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 3
+              }
+            ],
+            "areas": [],
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
+          },
+          "row": 1,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "sid": null,
+          "name": null,
+          "plot": {
+            "sid": "warm_ischemia__plot1",
+            "name": null,
+            "xaxis": {
+              "sid": "warm_ischemia__plot1_xaxis",
+              "name": "time [h]",
+              "label": "time",
+              "unit": "hr",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis": {
+              "sid": "warm_ischemia__plot1_yaxis",
+              "name": "Cumulative bile per g [\u03bcl/g]",
+              "label": "Cumulative bile per g",
+              "unit": "\u03bcl/g",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis_right": null,
+            "legend": true,
+            "facecolor": "#ffffffff",
+            "title_visible": true,
+            "curves": [
+              {
+                "sid": "warm_ischemia__plot1_curve0",
+                "name": "fresh (Tolboom 2009) \u00b1 SD",
+                "x": "bile_mass_tolboom_control__time",
+                "y": "bile_mass_tolboom_control__mean",
+                "xerr": null,
+                "yerr": "bile_mass_tolboom_control__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#000000ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 0
+              },
+              {
+                "sid": "warm_ischemia__plot1_curve1",
+                "name": "sim: fresh (Tolboom 2009)",
+                "x": "task_tolboom_control__time",
+                "y": "task_tolboom_control__bile_per_mass",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#000000ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 1
+              },
+              {
+                "sid": "warm_ischemia__plot1_curve2",
+                "name": "1 h warm ischemia (Tolboom 2009) \u00b1 SD",
+                "x": "bile_mass_tolboom_wi__time",
+                "y": "bile_mass_tolboom_wi__mean",
+                "xerr": null,
+                "yerr": "bile_mass_tolboom_wi__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#d62728ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 2
+              },
+              {
+                "sid": "warm_ischemia__plot1_curve3",
+                "name": "sim: 1 h warm ischemia (Tolboom 2009)",
+                "x": "task_tolboom_wi__time",
+                "y": "task_tolboom_wi__bile_per_mass",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#d62728ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 3
+              }
+            ],
+            "areas": [],
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
+          },
+          "row": 1,
+          "col": 2,
+          "row_span": 1,
+          "col_span": 1
+        }
+      ],
+      "rules": []
+    },
+    "temperature": {
+      "sid": "temperature",
+      "name": "Bile at 21 and 37 \u00b0C with erythrocytes (N\u00f6sser 2020)",
+      "num_rows": 1,
+      "num_cols": 1,
+      "width": null,
+      "height": null,
+      "settings": {
+        "legend_position": "outside",
+        "legend_scope": "row"
+      },
+      "subplots": [
+        {
+          "sid": null,
+          "name": null,
+          "plot": {
+            "sid": "temperature__plot0",
+            "name": null,
+            "xaxis": {
+              "sid": "temperature__plot0_xaxis",
+              "name": "time [h]",
+              "label": "time",
+              "unit": "hr",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis": {
+              "sid": "temperature__plot0_yaxis",
+              "name": "Cumulative bile per g [\u03bcl/g]",
+              "label": "Cumulative bile per g",
+              "unit": "\u03bcl/g",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis_right": null,
+            "legend": true,
+            "facecolor": "#ffffffff",
+            "title_visible": true,
+            "curves": [
+              {
+                "sid": "temperature__plot0_curve0",
+                "name": "21 \u00b0C, Hct 6.7 % (B1) \u00b1 SD",
+                "x": "bile_mass_nosser_b1__time",
+                "y": "bile_mass_nosser_b1__mean",
+                "xerr": null,
+                "yerr": "bile_mass_nosser_b1__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#1f77b4ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#1f77b4ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#1f77b4ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 0
+              },
+              {
+                "sid": "temperature__plot0_curve1",
+                "name": "sim: 21 \u00b0C, Hct 6.7 % (B1)",
+                "x": "task_nosser_b1__time",
+                "y": "task_nosser_b1__bile_per_mass",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#1f77b4ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#1f77b4ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#1f77b4ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 1
+              },
+              {
+                "sid": "temperature__plot0_curve2",
+                "name": "37 \u00b0C, Hct 6.7 % (B2) \u00b1 SD",
+                "x": "bile_mass_nosser_b2__time",
+                "y": "bile_mass_nosser_b2__mean",
+                "xerr": null,
+                "yerr": "bile_mass_nosser_b2__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#d62728ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 2
+              },
+              {
+                "sid": "temperature__plot0_curve3",
+                "name": "sim: 37 \u00b0C, Hct 6.7 % (B2)",
+                "x": "task_nosser_b2__time",
+                "y": "task_nosser_b2__bile_per_mass",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#d62728ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 3
+              },
+              {
+                "sid": "temperature__plot0_curve4",
+                "name": "21 \u00b0C, Hct 13.6 % (C1) \u00b1 SD",
+                "x": "bile_mass_nosser_c1__time",
+                "y": "bile_mass_nosser_c1__mean",
+                "xerr": null,
+                "yerr": "bile_mass_nosser_c1__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#000000ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 4
+              },
+              {
+                "sid": "temperature__plot0_curve5",
+                "name": "sim: 21 \u00b0C, Hct 13.6 % (C1)",
+                "x": "task_nosser_c1__time",
+                "y": "task_nosser_c1__bile_per_mass",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#000000ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 5
+              },
+              {
+                "sid": "temperature__plot0_curve6",
+                "name": "37 \u00b0C, Hct 13.6 % (C2) \u00b1 SD",
+                "x": "bile_mass_nosser_c2__time",
+                "y": "bile_mass_nosser_c2__mean",
+                "xerr": null,
+                "yerr": "bile_mass_nosser_c2__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#d62728ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "CIRCLE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 6
+              },
+              {
+                "sid": "temperature__plot0_curve7",
+                "name": "sim: 37 \u00b0C, Hct 13.6 % (C2)",
+                "x": "task_nosser_c2__time",
+                "y": "task_nosser_c2__bile_per_mass",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#d62728ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 7
+              }
+            ],
+            "areas": [],
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
+          },
+          "row": 1,
+          "col": 1,
+          "row_span": 1,
+          "col_span": 1
+        }
+      ],
+      "rules": []
+    }
+  }
+}

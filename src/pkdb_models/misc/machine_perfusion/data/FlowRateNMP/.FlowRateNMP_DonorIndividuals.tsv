@@ -1,0 +1,93 @@
+study	name	group	measurement_type	count	substance	choice	value	unit	comments
+FlowRateNMP	XPC-103	young females, WIT about 30 min	body weight	NA	NA	NA	321	g	NA
+FlowRateNMP	XPC-103	young females, WIT about 30 min	liver weight	NA	NA	NA	10	g	liver weight before the perfusion
+FlowRateNMP	XPC-103	young females, WIT about 30 min	warm ischemia time	NA	NA	NA	33	min	NA
+FlowRateNMP	XPC-103	young females, WIT about 30 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-105	young females, WIT about 30 min	body weight	NA	NA	NA	368	g	NA
+FlowRateNMP	XPC-105	young females, WIT about 30 min	liver weight	NA	NA	NA	10	g	liver weight before the perfusion
+FlowRateNMP	XPC-105	young females, WIT about 30 min	warm ischemia time	NA	NA	NA	30	min	NA
+FlowRateNMP	XPC-105	young females, WIT about 30 min	contamination at 6 h	NA	NA	yes	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-106	young females, WIT about 30 min	body weight	NA	NA	NA	368	g	NA
+FlowRateNMP	XPC-106	young females, WIT about 30 min	liver weight	NA	NA	NA	10	g	liver weight before the perfusion
+FlowRateNMP	XPC-106	young females, WIT about 30 min	warm ischemia time	NA	NA	NA	30	min	NA
+FlowRateNMP	XPC-106	young females, WIT about 30 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-134	young females, WIT about 30 min	body weight	NA	NA	NA	278	g	NA
+FlowRateNMP	XPC-134	young females, WIT about 30 min	liver weight	NA	NA	NA	6	g	liver weight before the perfusion
+FlowRateNMP	XPC-134	young females, WIT about 30 min	warm ischemia time	NA	NA	NA	33	min	NA
+FlowRateNMP	XPC-134	young females, WIT about 30 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-135	young females, WIT about 30 min	body weight	NA	NA	NA	199	g	NA
+FlowRateNMP	XPC-135	young females, WIT about 30 min	liver weight	NA	NA	NA	5.6	g	liver weight before the perfusion
+FlowRateNMP	XPC-135	young females, WIT about 30 min	warm ischemia time	NA	NA	NA	32	min	NA
+FlowRateNMP	XPC-135	young females, WIT about 30 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-136	young females, WIT about 30 min	body weight	NA	NA	NA	250	g	NA
+FlowRateNMP	XPC-136	young females, WIT about 30 min	liver weight	NA	NA	NA	7	g	liver weight before the perfusion
+FlowRateNMP	XPC-136	young females, WIT about 30 min	warm ischemia time	NA	NA	NA	31	min	NA
+FlowRateNMP	XPC-136	young females, WIT about 30 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-108	old males, WIT about 30 min	body weight	NA	NA	NA	657	g	NA
+FlowRateNMP	XPC-108	old males, WIT about 30 min	liver weight	NA	NA	NA	20	g	liver weight before the perfusion
+FlowRateNMP	XPC-108	old males, WIT about 30 min	warm ischemia time	NA	NA	NA	30	min	NA
+FlowRateNMP	XPC-108	old males, WIT about 30 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-109	old males, WIT about 30 min	body weight	NA	NA	NA	636	g	NA
+FlowRateNMP	XPC-109	old males, WIT about 30 min	liver weight	NA	NA	NA	19	g	liver weight before the perfusion
+FlowRateNMP	XPC-109	old males, WIT about 30 min	warm ischemia time	NA	NA	NA	32	min	NA
+FlowRateNMP	XPC-109	old males, WIT about 30 min	contamination at 6 h	NA	NA	yes	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-110	old males, WIT about 30 min	body weight	NA	NA	NA	536	g	NA
+FlowRateNMP	XPC-110	old males, WIT about 30 min	liver weight	NA	NA	NA	16.8	g	liver weight before the perfusion
+FlowRateNMP	XPC-110	old males, WIT about 30 min	warm ischemia time	NA	NA	NA	33	min	NA
+FlowRateNMP	XPC-110	old males, WIT about 30 min	contamination at 6 h	NA	NA	yes	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-132	old males, WIT about 30 min	body weight	NA	NA	NA	671	g	NA
+FlowRateNMP	XPC-132	old males, WIT about 30 min	liver weight	NA	NA	NA	25	g	liver weight before the perfusion
+FlowRateNMP	XPC-132	old males, WIT about 30 min	warm ischemia time	NA	NA	NA	33	min	NA
+FlowRateNMP	XPC-132	old males, WIT about 30 min	contamination at 6 h	NA	NA	yes	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-133	old males, WIT about 30 min	body weight	NA	NA	NA	751	g	NA
+FlowRateNMP	XPC-133	old males, WIT about 30 min	liver weight	NA	NA	NA	23	g	liver weight before the perfusion
+FlowRateNMP	XPC-133	old males, WIT about 30 min	warm ischemia time	NA	NA	NA	34	min	NA
+FlowRateNMP	XPC-133	old males, WIT about 30 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-114	control, young males, WIT about 30 min	body weight	NA	NA	NA	401	g	NA
+FlowRateNMP	XPC-114	control, young males, WIT about 30 min	liver weight	NA	NA	NA	10.1	g	liver weight before the perfusion
+FlowRateNMP	XPC-114	control, young males, WIT about 30 min	warm ischemia time	NA	NA	NA	31	min	NA
+FlowRateNMP	XPC-114	control, young males, WIT about 30 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-115	control, young males, WIT about 30 min	body weight	NA	NA	NA	389	g	NA
+FlowRateNMP	XPC-115	control, young males, WIT about 30 min	liver weight	NA	NA	NA	10	g	liver weight before the perfusion
+FlowRateNMP	XPC-115	control, young males, WIT about 30 min	warm ischemia time	NA	NA	NA	30	min	NA
+FlowRateNMP	XPC-115	control, young males, WIT about 30 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-116	control, young males, WIT about 30 min	body weight	NA	NA	NA	401	g	NA
+FlowRateNMP	XPC-116	control, young males, WIT about 30 min	liver weight	NA	NA	NA	10.4	g	liver weight before the perfusion
+FlowRateNMP	XPC-116	control, young males, WIT about 30 min	warm ischemia time	NA	NA	NA	31	min	NA
+FlowRateNMP	XPC-116	control, young males, WIT about 30 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-117	control, young males, WIT about 30 min	body weight	NA	NA	NA	450	g	NA
+FlowRateNMP	XPC-117	control, young males, WIT about 30 min	liver weight	NA	NA	NA	10	g	liver weight before the perfusion
+FlowRateNMP	XPC-117	control, young males, WIT about 30 min	warm ischemia time	NA	NA	NA	33	min	NA
+FlowRateNMP	XPC-117	control, young males, WIT about 30 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-118	control, young males, WIT about 30 min	body weight	NA	NA	NA	375	g	NA
+FlowRateNMP	XPC-118	control, young males, WIT about 30 min	liver weight	NA	NA	NA	10.1	g	liver weight before the perfusion
+FlowRateNMP	XPC-118	control, young males, WIT about 30 min	warm ischemia time	NA	NA	NA	32	min	NA
+FlowRateNMP	XPC-118	control, young males, WIT about 30 min	contamination at 6 h	NA	NA	yes	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-131	control, young males, WIT about 30 min	body weight	NA	NA	NA	314	g	NA
+FlowRateNMP	XPC-131	control, young males, WIT about 30 min	liver weight	NA	NA	NA	10	g	liver weight before the perfusion
+FlowRateNMP	XPC-131	control, young males, WIT about 30 min	warm ischemia time	NA	NA	NA	20	min	NA
+FlowRateNMP	XPC-131	control, young males, WIT about 30 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-119	short warm ischemia (sWIT), young males, WIT about 20 min	body weight	NA	NA	NA	412	g	NA
+FlowRateNMP	XPC-119	short warm ischemia (sWIT), young males, WIT about 20 min	liver weight	NA	NA	NA	11	g	liver weight before the perfusion
+FlowRateNMP	XPC-119	short warm ischemia (sWIT), young males, WIT about 20 min	warm ischemia time	NA	NA	NA	25	min	NA
+FlowRateNMP	XPC-119	short warm ischemia (sWIT), young males, WIT about 20 min	contamination at 6 h	NA	NA	yes	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-120	short warm ischemia (sWIT), young males, WIT about 20 min	body weight	NA	NA	NA	375	g	NA
+FlowRateNMP	XPC-120	short warm ischemia (sWIT), young males, WIT about 20 min	liver weight	NA	NA	NA	10	g	liver weight before the perfusion
+FlowRateNMP	XPC-120	short warm ischemia (sWIT), young males, WIT about 20 min	warm ischemia time	NA	NA	NA	20	min	NA
+FlowRateNMP	XPC-120	short warm ischemia (sWIT), young males, WIT about 20 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-121	short warm ischemia (sWIT), young males, WIT about 20 min	body weight	NA	NA	NA	360	g	NA
+FlowRateNMP	XPC-121	short warm ischemia (sWIT), young males, WIT about 20 min	liver weight	NA	NA	NA	9	g	liver weight before the perfusion
+FlowRateNMP	XPC-121	short warm ischemia (sWIT), young males, WIT about 20 min	warm ischemia time	NA	NA	NA	22	min	NA
+FlowRateNMP	XPC-121	short warm ischemia (sWIT), young males, WIT about 20 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-128	short warm ischemia (sWIT), young males, WIT about 20 min	body weight	NA	NA	NA	450	g	NA
+FlowRateNMP	XPC-128	short warm ischemia (sWIT), young males, WIT about 20 min	liver weight	NA	NA	NA	12	g	liver weight before the perfusion
+FlowRateNMP	XPC-128	short warm ischemia (sWIT), young males, WIT about 20 min	warm ischemia time	NA	NA	NA	20	min	NA
+FlowRateNMP	XPC-128	short warm ischemia (sWIT), young males, WIT about 20 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-129	short warm ischemia (sWIT), young males, WIT about 20 min	body weight	NA	NA	NA	390	g	NA
+FlowRateNMP	XPC-129	short warm ischemia (sWIT), young males, WIT about 20 min	liver weight	NA	NA	NA	10	g	liver weight before the perfusion
+FlowRateNMP	XPC-129	short warm ischemia (sWIT), young males, WIT about 20 min	warm ischemia time	NA	NA	NA	20	min	NA
+FlowRateNMP	XPC-129	short warm ischemia (sWIT), young males, WIT about 20 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)
+FlowRateNMP	XPC-130	short warm ischemia (sWIT), young males, WIT about 20 min	body weight	NA	NA	NA	286	g	NA
+FlowRateNMP	XPC-130	short warm ischemia (sWIT), young males, WIT about 20 min	liver weight	NA	NA	NA	9	g	liver weight before the perfusion
+FlowRateNMP	XPC-130	short warm ischemia (sWIT), young males, WIT about 20 min	warm ischemia time	NA	NA	NA	20	min	NA
+FlowRateNMP	XPC-130	short warm ischemia (sWIT), young males, WIT about 20 min	contamination at 6 h	NA	NA	no	NA	NA	bacterial contamination of the 6 h biopsy (Y/N/NM)

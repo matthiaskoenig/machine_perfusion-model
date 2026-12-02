@@ -1,0 +1,2 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Dondossola2024	NMP4h, Oxyglobin perfusate, 4 h NMP		5	dimensionless		pO2			oxygen	perfusate		po2_out_nmp4h	4.0	hr		kPa	7.066066	1.199898		kPa		kPa					kPa		dimensionless		Supplementary Table 1, column NMP4H 4h_out; mean +- SD; post-liver (outflow, inferior vena cava)

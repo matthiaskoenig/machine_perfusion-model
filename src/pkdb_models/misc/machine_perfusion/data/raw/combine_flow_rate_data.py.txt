@@ -1,0 +1,388 @@
+"""
+Combine raw data from data/flow_rate/raw/*.xlsx into a single Excel workbook.
+
+One sheet per original source file, animals in rows (sorted by group, then
+animal id) and one column per raw measurement (no units in column names).
+Pre-computed Mean/SD/N summary blocks present in the source files are
+intentionally skipped. A separate "variable_descriptions" sheet documents
+the unit and meaning of every column.
+"""
+import re
+from pathlib import Path
+
+import openpyxl
+import pandas as pd
+
+RAW_DIR = Path("data/flow_rate/raw")
+OUT_PATH = Path("data/flow_rate/flow_rate_raw_data_combined.xlsx")
+
+ANIMAL_GROUP = {
+    93: "1ml/min", 94: "1ml/min", 95: "1ml/min",
+    88: "2ml/min", 89: "2ml/min", 90: "2ml/min", 91: "2ml/min", 92: "2ml/min",
+    96: "3ml/min", 97: "3ml/min", 98: "3ml/min",
+    99: "3ml/min+MC", 103: "3ml/min+MC", 104: "3ml/min+MC", 105: "3ml/min+MC", 106: "3ml/min+MC",
+    100: "3ml/min+2MC", 101: "3ml/min+2MC", 102: "3ml/min+2MC",
+}
+GROUP_ORDER = ["1ml/min", "2ml/min", "3ml/min", "3ml/min+MC", "3ml/min+2MC"]
+
+
+def normalize_id(s):
+    m = re.match(r"(?i)^(?:xpc-?\s*)?(\d+)$", str(s).strip())
+    if not m:
+        return None
+    return f"XPC-{int(m.group(1)):03d}"
+
+
+def to_value(v):
+    if v is None:
+        return None
+    if isinstance(v, (int, float)):
+        return v
+    s = str(v).strip()
+    if s == "":
+        return None
+    try:
+        return float(s)
+    except ValueError:
+        return s  # keep raw markers like '*', '>17.27' as text
+
+
+def clean_token(s):
+    return re.sub(r"[^A-Za-z0-9]+", "_", str(s).strip()).strip("_")
+
+
+# ---------------------------------------------------------------------------
+# records: (source_file, animal_id, family, suffix, value)
+# family_info: family -> dict(unit, description, source_file)
+# ---------------------------------------------------------------------------
+records = []
+family_info = {}
+
+
+def register(family, unit, description, source_file):
+    if family not in family_info:
+        family_info[family] = dict(unit=unit, description=description, source_file=source_file)
+
+
+def add(source_file, animal_id, family, suffix, value):
+    if animal_id is None:
+        return
+    v = to_value(value)
+    if v is None:
+        return
+    column = family if not suffix else f"{family}{suffix}"
+    records.append((source_file, animal_id, column, v))
+
+
+# ---------------------------------------------------------------------------
+# 01_bile_WIT.xlsx : animals in columns, one block of raw rows then Mean/SD
+# ---------------------------------------------------------------------------
+BILE_WIT_FILE = "01_bile_WIT"
+BILE_WIT_VARS = {
+    "body weight": ("body_weight", None, "g", "Body weight of the donor animal"),
+    "liver weigh after NMP": ("liver_weight_after_NMP", None, "g", "Liver weight after normothermic machine perfusion (NMP)"),
+    "WIT(min)": ("WIT", None, "min", "Warm ischemia time"),
+    **{
+        f"{h}h bile(ul)": ("bile", f"_{h}h", "µl", "Bile production per hourly interval")
+        for h in range(1, 7)
+    },
+    "Total Bile (before calibration of liver weight) ": (
+        "bile_total_before_liver_calibration", None, "µl", "Total bile production (0-6h), not normalized to liver weight",
+    ),
+    **{
+        f"{h}h bile(ul/g liver)": (
+            "bile_per_g_liver", f"_{h}h", "µl/g liver",
+            "Bile production per hourly interval, normalized to liver weight",
+        )
+        for h in range(1, 7)
+    },
+    "Total Bile(after calibration)": (
+        "bile_total_per_g_liver", None, "µl/g liver", "Total bile production (0-6h), normalized to liver weight",
+    ),
+}
+
+
+def parse_bile_wit(path):
+    wb = openpyxl.load_workbook(path, data_only=True)
+    ws = wb["bile and WIT"]
+    rows = list(ws.iter_rows(values_only=True))
+
+    header_idx = next(i for i, row in enumerate(rows) if row and row[0] == "EXP-id")
+    header = rows[header_idx]
+    col_animal = {j: normalize_id(c) for j, c in enumerate(header) if j > 0 and c}
+
+    for row in rows[header_idx + 1:]:
+        if row is None or all(c is None for c in row):
+            break
+        label = row[0]
+        if label not in BILE_WIT_VARS:
+            continue
+        family, suffix, unit, desc = BILE_WIT_VARS[label]
+        register(family, unit, desc, BILE_WIT_FILE)
+        for j, animal in col_animal.items():
+            if j < len(row):
+                add(BILE_WIT_FILE, animal, family, suffix, row[j])
+
+
+# ---------------------------------------------------------------------------
+# 02_ALT_AST_glucose_LDH.xlsx and 05_PV.pressure.xlsx :
+# times/minutes down the rows, animals across columns
+# ---------------------------------------------------------------------------
+def parse_transposed_timeseries(ws, source_file, family, unit, description, time_prefix):
+    register(family, unit, description, source_file)
+    rows = list(ws.iter_rows(values_only=True))
+
+    header_idx = None
+    for i, row in enumerate(rows):
+        xpc_cells = [c for c in row if isinstance(c, str) and c.strip().upper().startswith("XPC-")]
+        if len(xpc_cells) >= 2 and len(xpc_cells) == len(set(xpc_cells)):
+            header_idx = i
+            break
+    if header_idx is None:
+        return
+    header = rows[header_idx]
+    col_animal = {
+        j: normalize_id(c)
+        for j, c in enumerate(header)
+        if isinstance(c, str) and c.strip().upper().startswith("XPC-")
+    }
+
+    for row in rows[header_idx + 1:]:
+        if not row or row[0] is None or not isinstance(row[0], (int, float)):
+            break
+        t = row[0]
+        suffix = f"_{time_prefix}{t:g}"
+        for j, animal in col_animal.items():
+            if j < len(row):
+                add(source_file, animal, family, suffix, row[j])
+
+
+ALT_AST_GLUCOSE_LDH_FILE = "02_ALT_AST_glucose_LDH"
+
+
+def parse_alt_ast_glucose_ldh(path):
+    wb = openpyxl.load_workbook(path, data_only=True)
+    sheet_meta = {
+        "ALT": ("umol/l*s", "Alanine aminotransferase in perfusate"),
+        "AST": ("umol/l*s", "Aspartate aminotransferase in perfusate"),
+        "Glucose": ("mmol/l", "Glucose concentration in perfusate"),
+        "LDH": ("umol/l*s", "Lactate dehydrogenase in perfusate"),
+    }
+    for sheet in wb.sheetnames:
+        unit, desc = sheet_meta[sheet]
+        parse_transposed_timeseries(wb[sheet], ALT_AST_GLUCOSE_LDH_FILE, sheet, unit, desc, "h")
+
+
+PV_PRESSURE_FILE = "05_PV_pressure"
+
+
+def parse_pv_pressure(path):
+    wb = openpyxl.load_workbook(path, data_only=True)
+    ws = wb["PV pressure(mmHg)"]
+    parse_transposed_timeseries(
+        ws, PV_PRESSURE_FILE, "PV_pressure", "mmHg", "Portal vein pressure during perfusion", "min"
+    )
+
+
+# ---------------------------------------------------------------------------
+# 03_HCO3_K_PH_PO2.xlsx : blocks per perfusion group, animals down rows,
+# timepoints across columns (0h/1h/3h/5h).
+#
+# Note: the "PO2(mmHg)" sheet is a unit conversion of the "pO2(kPA)" sheet
+# (values match exactly after *7.50062 kPa->mmHg), i.e. it is derived, not
+# independently raw, so it is skipped here to avoid a duplicate column.
+# ---------------------------------------------------------------------------
+BLOOD_GAS_FILE = "03_HCO3_K_PH_PO2"
+BLOOD_GAS_SHEETS = {
+    "HCO3": ("HCO3", "mmol/l", "Bicarbonate concentration in perfusate outflow"),
+    "K+": ("K", "mmol/l", "Potassium concentration in perfusate outflow"),
+    "PH": ("PH", None, "pH of perfusate outflow"),
+    "pO2(kPA)": ("pO2", "kPa", "Partial pressure of oxygen in perfusate"),
+}
+
+
+def parse_blood_gas(path):
+    wb = openpyxl.load_workbook(path, data_only=True)
+
+    for sheet, (family, unit, desc) in BLOOD_GAS_SHEETS.items():
+        register(family, unit, desc, BLOOD_GAS_FILE)
+        ws = wb[sheet]
+        rows = list(ws.iter_rows(values_only=True))
+
+        header = None
+        for row in rows:
+            if row is None or all(c is None for c in row):
+                header = None
+                continue
+            c0 = row[0]
+            if (
+                isinstance(c0, str)
+                and len(row) > 1
+                and isinstance(row[1], str)
+                and row[1].strip().endswith("h")
+            ):
+                header = row
+                continue
+            if isinstance(c0, str) and c0.strip().upper().startswith("XPC-") and header:
+                animal = normalize_id(c0)
+                for j, timelabel in enumerate(header[1:], start=1):
+                    if timelabel is None or j >= len(row):
+                        continue
+                    suffix = f"_{clean_token(timelabel)}"
+                    add(BLOOD_GAS_FILE, animal, family, suffix, row[j])
+
+
+# ---------------------------------------------------------------------------
+# 04_HMGB1.xlsx : image filenames encode region/time/animal/replicate,
+# value is the cell immediately to the right
+# ---------------------------------------------------------------------------
+HMGB1_FILE = "04_HMGB1"
+FNAME_RE = re.compile(r"^([CP])-(\d+h)-[\w+]+-(\d{2,3})-(\d)\.jpg", re.IGNORECASE)
+
+
+def parse_hmgb1(path):
+    wb = openpyxl.load_workbook(path, data_only=True)
+    register(
+        "HMGB1_pericentral", "%",
+        "HMGB1 immunostaining positive-area rate, pericentral zone (per image replicate)", HMGB1_FILE,
+    )
+    register(
+        "HMGB1_periportal", "%",
+        "HMGB1 immunostaining positive-area rate, periportal zone (per image replicate)", HMGB1_FILE,
+    )
+    for sheet in wb.sheetnames:
+        ws = wb[sheet]
+        for row in ws.iter_rows(values_only=True):
+            for j, cell in enumerate(row):
+                if not isinstance(cell, str):
+                    continue
+                m = FNAME_RE.match(cell.strip())
+                if not m:
+                    continue
+                region_letter, time, animal_num, rep = m.groups()
+                family = "HMGB1_pericentral" if region_letter.upper() == "C" else "HMGB1_periportal"
+                animal = normalize_id(animal_num)
+                value = row[j + 1] if j + 1 < len(row) else None
+                suffix = f"_{time}_rep{rep}"
+                add(HMGB1_FILE, animal, family, suffix, value)
+
+
+# ---------------------------------------------------------------------------
+# 06_HE_SUZUKI.xlsx : "Individual" sheet only (Score sheets are group-level
+# aggregates without animal ids, redundant with Individual)
+# ---------------------------------------------------------------------------
+HE_SUZUKI_FILE = "06_HE_SUZUKI"
+FEATURE_DESCRIPTIONS = {
+    "vacuolization": "Hepatocyte vacuolization score",
+    "pyknosis": "Pyknosis (nuclear condensation) score",
+    "single_cell_necrosis": "Single cell necrosis score",
+    "erythrocytes_in_vessels": "Erythrocytes in vessels/sinusoids score",
+    "congestion_sinusoidal_dilatation": "Congestion / sinusoidal dilatation score",
+    "hepatocyte_detachment": "Hepatocyte detachment score",
+    "vessel_detachment": "Vessel detachment score",
+}
+SCORE_UNIT = "grade 0-3"
+
+
+def parse_he_suzuki(path):
+    wb = openpyxl.load_workbook(path, data_only=True)
+    ws = wb["Individual"]
+    rows = list(ws.iter_rows(values_only=True))
+
+    col_map = {}
+    idx = 6
+    for feat in FEATURE_DESCRIPTIONS:
+        col_map[idx] = (feat, "central")
+        col_map[idx + 1] = (feat, "portal")
+        idx += 2
+    total_cols = {21: "pericentral_total", 22: "periportal_total"}
+
+    for feat, desc in FEATURE_DESCRIPTIONS.items():
+        for side in ("central", "portal"):
+            register(f"HE_{feat}_{side}", SCORE_UNIT, f"{desc} ({side} zone), scored per tissue section", HE_SUZUKI_FILE)
+    register("HE_pericentral_total", SCORE_UNIT, "Sum of the 7 Suzuki-style sub-scores, pericentral zone", HE_SUZUKI_FILE)
+    register("HE_periportal_total", SCORE_UNIT, "Sum of the 7 Suzuki-style sub-scores, periportal zone", HE_SUZUKI_FILE)
+
+    cur_animal = None
+    cur_time = None
+    rep_counter = {}
+
+    for row in rows[2:]:
+        if row is None or all(c is None for c in row):
+            continue
+        a, t = row[1], row[2]
+        if a:
+            cur_animal = normalize_id(a)
+        if t:
+            cur_time = t
+
+        val6 = row[6] if len(row) > 6 else None
+        if not isinstance(val6, (int, float)) or cur_animal is None or cur_time is None:
+            continue
+
+        time_token = clean_token(cur_time)
+        key = (cur_animal, time_token)
+        rep_counter[key] = rep_counter.get(key, 0) + 1
+        rep = rep_counter[key]
+        suffix = f"_{time_token}_rep{rep}"
+
+        for idx, (feat, side) in col_map.items():
+            v = row[idx] if idx < len(row) else None
+            add(HE_SUZUKI_FILE, cur_animal, f"HE_{feat}_{side}", suffix, v)
+        for idx, name in total_cols.items():
+            v = row[idx] if idx < len(row) else None
+            add(HE_SUZUKI_FILE, cur_animal, f"HE_{name}", suffix, v)
+
+
+# ---------------------------------------------------------------------------
+parse_bile_wit(RAW_DIR / "01_bile_WIT.xlsx")
+parse_alt_ast_glucose_ldh(RAW_DIR / "02_ALT_AST_glucose_LDH.xlsx")
+parse_blood_gas(RAW_DIR / "03_HCO3_K_PH_PO2.xlsx")
+parse_hmgb1(RAW_DIR / "04_HMGB1.xlsx")
+parse_pv_pressure(RAW_DIR / "05_PV.pressure.xlsx")
+parse_he_suzuki(RAW_DIR / "06_HE_SUZUKI.xlsx")
+
+df_long = pd.DataFrame(records, columns=["source_file", "animal_id", "variable", "value"])
+before = len(df_long)
+df_long = df_long.drop_duplicates(subset=["source_file", "animal_id", "variable"], keep="first")
+dupes = before - len(df_long)
+if dupes:
+    print(f"Dropped {dupes} duplicate (source_file, animal_id, variable) rows (identical data listed in >1 sheet)")
+
+
+def sort_key(animal_ids):
+    def key(a):
+        num = int(a.split("-")[1])
+        group = ANIMAL_GROUP.get(num, "")
+        group_rank = GROUP_ORDER.index(group) if group in GROUP_ORDER else len(GROUP_ORDER)
+        return (group_rank, num)
+    return [key(a) for a in animal_ids]
+
+
+sheet_order = [
+    BILE_WIT_FILE,
+    ALT_AST_GLUCOSE_LDH_FILE,
+    BLOOD_GAS_FILE,
+    HMGB1_FILE,
+    PV_PRESSURE_FILE,
+    HE_SUZUKI_FILE,
+]
+
+with pd.ExcelWriter(OUT_PATH, engine="openpyxl") as writer:
+    for source_file in sheet_order:
+        sub = df_long[df_long.source_file == source_file]
+        wide = sub.pivot(index="animal_id", columns="variable", values="value")
+        wide.insert(0, "group", [ANIMAL_GROUP.get(int(a.split("-")[1])) for a in wide.index])
+        wide = wide.loc[sorted(wide.index, key=lambda a: sort_key([a])[0])]
+        wide.index.name = "animal_id"
+        wide.reset_index().to_excel(writer, sheet_name=source_file, index=False)
+        print(f"{source_file}: {wide.shape[0]} animals x {wide.shape[1]} columns")
+
+    desc_rows = [
+        dict(variable=family, unit=info["unit"], description=info["description"], source_file=info["source_file"])
+        for family, info in family_info.items()
+    ]
+    desc_df = pd.DataFrame(desc_rows).sort_values(["source_file", "variable"])
+    desc_df.to_excel(writer, sheet_name="variable_descriptions", index=False)
+
+print(f"\nWrote {OUT_PATH}")

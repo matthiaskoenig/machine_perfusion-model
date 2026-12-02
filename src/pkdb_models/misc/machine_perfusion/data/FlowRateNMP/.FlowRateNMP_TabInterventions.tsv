@@ -1,0 +1,4 @@
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+FlowRateNMP	none	NA	NA	NA	NA	NA	NA	NA	medium change	NA	NA	NA	NA	no change of the perfusion medium
+FlowRateNMP	MC1	NA	NA	NA	NA	NA	NA	NA	medium change	NA	NA	NA	NA	half of the perfusate (250 of 500 ml) changed once, at 3 h, the protocol (data/README.md); the workbooks record only the number of the changes
+FlowRateNMP	MC2	NA	NA	NA	NA	NA	NA	NA	medium change	NA	NA	NA	NA	half of the perfusate (250 of 500 ml) changed twice, at 2 h and 4 h, the protocol (data/README.md); the workbooks record only the number of the changes

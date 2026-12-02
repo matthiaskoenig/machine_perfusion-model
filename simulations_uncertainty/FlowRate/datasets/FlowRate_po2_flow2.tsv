@@ -1,0 +1,5 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+FlowRateNMP	2ml/min		1	dimensionless	none	partial pressure	sample mean		oxygen	perfusate		po2_flow2	0	hr		kPa	32.51			kPa		kPa					kPa		dimensionless		sampling site in the workbook: inflow
+FlowRateNMP	2ml/min		5	dimensionless	none	partial pressure	sample mean		oxygen	perfusate		po2_flow2	1	hr		kPa	56.739999999999995	8.660138567020738		kPa		kPa					kPa		dimensionless		sampling site in the workbook: inflow
+FlowRateNMP	2ml/min		5	dimensionless	none	partial pressure	sample mean		oxygen	perfusate		po2_flow2	3	hr		kPa	62.32000000000001	11.639029169136059		kPa		kPa					kPa		dimensionless		sampling site in the workbook: inflow
+FlowRateNMP	2ml/min		4	dimensionless	none	partial pressure	sample mean		oxygen	perfusate		po2_flow2	5	hr		kPa	57.949999999999996	10.466613587975814		kPa		kPa					kPa		dimensionless		sampling site in the workbook: inflow

@@ -1,0 +1,80 @@
+{
+  "format": "pkpdsim-setup/1",
+  "svg": "machine_perfusion_liver_setup.svg",
+  "regions": [
+    "reservoir",
+    "pump",
+    "oxygenator",
+    "heat_exchanger",
+    "inflow",
+    "liver",
+    "outflow",
+    "bile"
+  ],
+  "weight": "liver_weight",
+  "knobs": {
+    "pump": [
+      {
+        "id": "flow_per_g",
+        "label": "flow per g",
+        "unit": "ml/min/g",
+        "min": 0.0,
+        "max": 5.0,
+        "default": 0.41499515839
+      }
+    ],
+    "heat_exchanger": [
+      {
+        "id": "temperature",
+        "label": "temperature",
+        "target": "T",
+        "unit": "°C",
+        "min": 4.0,
+        "max": 40.0,
+        "default": 37.0
+      }
+    ],
+    "reservoir": [
+      {
+        "id": "perfusate_volume",
+        "label": "perfusate volume",
+        "target": "V_res",
+        "unit": "ml",
+        "min": 40.0,
+        "max": 1000.0,
+        "default": 480.0
+      }
+    ],
+    "oxygenator": [
+      {
+        "id": "inflow_po2",
+        "label": "inflow pO₂",
+        "target": "pO2_target",
+        "unit": "kPa",
+        "min": 0.0,
+        "max": 95.0,
+        "default": 50.0
+      }
+    ],
+    "liver": [
+      {
+        "id": "liver_weight",
+        "label": "liver weight",
+        "target": "M_li",
+        "unit": "g",
+        "min": 3.0,
+        "max": 20.0,
+        "default": 7.229
+      }
+    ]
+  },
+  "derived": {
+    "Q_pump": "flow_per_g * liver_weight * 0.001"
+  },
+  "values": {
+    "pump": "flow_per_g",
+    "heat_exchanger": "temperature",
+    "reservoir": "perfusate_volume",
+    "oxygenator": "inflow_po2"
+  }
+}

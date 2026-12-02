@@ -1,0 +1,8 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+FlowRateNMP	1ml/min		3	dimensionless	none	activity concentration	sample mean		LDH	perfusate		ldh_flow1	0	hr		µmol/l/s	0.3933333333333333	0.09073771725877468		µmol/l/s		µmol/l/s					µmol/l/s		dimensionless		
+FlowRateNMP	1ml/min		3	dimensionless	none	activity concentration	sample mean		LDH	perfusate		ldh_flow1	1	hr		µmol/l/s	4.84	3.7983022523227397		µmol/l/s		µmol/l/s					µmol/l/s		dimensionless		
+FlowRateNMP	1ml/min		3	dimensionless	none	activity concentration	sample mean		LDH	perfusate		ldh_flow1	2	hr		µmol/l/s	9.049999999999999	7.85063054792416		µmol/l/s		µmol/l/s					µmol/l/s		dimensionless		
+FlowRateNMP	1ml/min		3	dimensionless	none	activity concentration	sample mean		LDH	perfusate		ldh_flow1	3	hr		µmol/l/s	19.936666666666667	11.694299180939973		µmol/l/s		µmol/l/s					µmol/l/s		dimensionless		
+FlowRateNMP	1ml/min		3	dimensionless	none	activity concentration	sample mean		LDH	perfusate		ldh_flow1	4	hr		µmol/l/s	31.400000000000002	8.464791787161689		µmol/l/s		µmol/l/s					µmol/l/s		dimensionless		
+FlowRateNMP	1ml/min		3	dimensionless	none	activity concentration	sample mean		LDH	perfusate		ldh_flow1	5	hr		µmol/l/s	47.56333333333333	13.688974882486027		µmol/l/s		µmol/l/s					µmol/l/s		dimensionless		
+FlowRateNMP	1ml/min		3	dimensionless	none	activity concentration	sample mean		LDH	perfusate		ldh_flow1	6	hr		µmol/l/s	71.56	17.181944011083267		µmol/l/s		µmol/l/s					µmol/l/s		dimensionless		

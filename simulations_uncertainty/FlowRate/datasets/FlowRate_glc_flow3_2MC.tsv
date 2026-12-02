@@ -1,0 +1,8 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+FlowRateNMP	3ml/min+2MC		3	dimensionless	MC2	concentration	sample mean		glucose	perfusate		glc_flow3_2MC	0	hr		mmol/l	5.833333333333333	0.9237604307034015		mmol/l		mmol/l					mmol/l		dimensionless		
+FlowRateNMP	3ml/min+2MC		3	dimensionless	MC2	concentration	sample mean		glucose	perfusate		glc_flow3_2MC	1	hr		mmol/l	7.6000000000000005	1.345362404707371		mmol/l		mmol/l					mmol/l		dimensionless		
+FlowRateNMP	3ml/min+2MC		3	dimensionless	MC2	concentration	sample mean		glucose	perfusate		glc_flow3_2MC	2	hr		mmol/l	8.266666666666667	0.9451631252505215		mmol/l		mmol/l					mmol/l		dimensionless		
+FlowRateNMP	3ml/min+2MC		3	dimensionless	MC2	concentration	sample mean		glucose	perfusate		glc_flow3_2MC	3	hr		mmol/l	8.166666666666666	0.7094598884597589		mmol/l		mmol/l					mmol/l		dimensionless		
+FlowRateNMP	3ml/min+2MC		3	dimensionless	MC2	concentration	sample mean		glucose	perfusate		glc_flow3_2MC	4	hr		mmol/l	7.833333333333333	1.021436896402971		mmol/l		mmol/l					mmol/l		dimensionless		
+FlowRateNMP	3ml/min+2MC		3	dimensionless	MC2	concentration	sample mean		glucose	perfusate		glc_flow3_2MC	5	hr		mmol/l	7.233333333333334	1.1547005383792515		mmol/l		mmol/l					mmol/l		dimensionless		
+FlowRateNMP	3ml/min+2MC		3	dimensionless	MC2	concentration	sample mean		glucose	perfusate		glc_flow3_2MC	6	hr		mmol/l	7.766666666666667	0.6110100926607792		mmol/l		mmol/l					mmol/l		dimensionless		

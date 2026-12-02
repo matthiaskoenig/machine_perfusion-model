@@ -1,0 +1,4 @@
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Claussen2020	sNEVLP	NA	4	NA	oxygen uptake rate	NA	NA	oxygen	liver	inlet minus outlet O2 content times flow	our_snevlp	0	hr	NA	0.02	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/g	stated in the Results, without a dispersion and rounded to 0.01
+Claussen2020	sNEVLP	NA	4	NA	oxygen uptake rate	NA	NA	oxygen	liver	inlet minus outlet O2 content times flow	our_snevlp	3	hr	NA	0.04	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/g	stated in the Results, without a dispersion and rounded to 0.01
+Claussen2020	sNEVLP	NA	4	NA	oxygen uptake rate	NA	NA	oxygen	liver	inlet minus outlet O2 content times flow	our_snevlp	6	hr	NA	0.03	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/g	stated in the Results, without a dispersion and rounded to 0.01

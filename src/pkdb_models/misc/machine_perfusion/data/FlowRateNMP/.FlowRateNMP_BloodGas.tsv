@@ -1,0 +1,332 @@
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+FlowRateNMP	1ml/min	XPC-093	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow1	0	hr	18.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-094	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow1	0	hr	18.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-095	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow1	0	hr	17.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	NA	3	none	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow1	0	hr	NA	18.133333333333333	NA	0.8020806277010633	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-093	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow1	1	hr	14.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-094	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow1	1	hr	15.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-095	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow1	1	hr	16.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	NA	3	none	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow1	1	hr	NA	15.399999999999999	NA	1.178982612255159	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-093	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow1	3	hr	10.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-094	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow1	3	hr	12.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-095	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow1	3	hr	12.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	NA	3	none	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow1	3	hr	NA	12.033333333333333	NA	0.986576572463249	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-093	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow1	5	hr	9.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-094	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow1	5	hr	8.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-095	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow1	5	hr	8.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	NA	3	none	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow1	5	hr	NA	8.733333333333333	NA	0.3214550253664317	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-088	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	1	hr	15.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-089	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	1	hr	14.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-090	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	1	hr	14.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-091	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	1	hr	15.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-092	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	1	hr	16	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	NA	5	none	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow2	1	hr	NA	15.14	NA	0.5366563145999494	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-088	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	3	hr	11.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-089	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	3	hr	11.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-090	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	3	hr	11.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-091	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	3	hr	12.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-092	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	3	hr	12.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	NA	5	none	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow2	3	hr	NA	11.959999999999999	NA	0.4393176527297756	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-088	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	5	hr	9.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-089	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	5	hr	8.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-090	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	5	hr	9.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-091	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	5	hr	9.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-092	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	5	hr	10.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	NA	5	none	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow2	5	hr	NA	9.540000000000001	NA	0.5128352561983235	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-092	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow2	0	hr	18.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	NA	1	none	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow2	0	hr	NA	18.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-096	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3	0	hr	17	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-097	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3	0	hr	19.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-098	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3	0	hr	17.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	NA	3	none	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow3	0	hr	NA	17.900000000000002	NA	1.3892443989449805	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-096	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3	1	hr	15	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-097	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3	1	hr	14.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-098	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3	1	hr	16.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	NA	3	none	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow3	1	hr	NA	15.4	NA	0.8717797887081337	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-096	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3	3	hr	11.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-097	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3	3	hr	12.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-098	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3	3	hr	13.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	NA	3	none	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow3	3	hr	NA	12.533333333333333	NA	1.2220201853215575	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-096	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3	5	hr	10.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-097	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3	5	hr	11.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-098	1	none	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3	5	hr	11.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	NA	3	none	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow3	5	hr	NA	11.233333333333334	NA	0.7023769168568494	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	0	hr	17.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	0	hr	17.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	0	hr	16.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	NA	3	MC1	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	0	hr	NA	17.099999999999998	NA	0.3464101615137763	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	1	hr	12.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	1	hr	12.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	1	hr	13.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	NA	3	MC1	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	1	hr	NA	12.833333333333334	NA	0.7505553499465129	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	3	hr	12.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	3	hr	12.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	3	hr	11.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	NA	3	MC1	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	3	hr	NA	11.766666666666666	NA	0.5773502691896257	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	5	hr	13.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	5	hr	13.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	5	hr	12	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	NA	3	MC1	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow3_MC	5	hr	NA	12.933333333333332	NA	0.8082903768654762	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	0	hr	17.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	0	hr	16.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	0	hr	17.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	0	hr	NA	17.266666666666666	NA	0.4163331998932265	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	1	hr	14	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	1	hr	13	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	1	hr	13.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	1	hr	NA	13.633333333333333	NA	0.5507570547286103	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	3	hr	13.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	3	hr	12.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	3	hr	12.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	3	hr	NA	12.799999999999999	NA	0.5567764362830029	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	5	hr	14.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	5	hr	13	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	concentration	NA	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	5	hr	12.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	concentration	sample mean	NA	bicarbonate	perfusate	NA	hco3_flow3_2MC	5	hr	NA	13.233333333333334	NA	0.7767453465154028	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-093	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow1	0	hr	6.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	1ml/min	XPC-094	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow1	0	hr	5.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	1ml/min	XPC-095	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow1	0	hr	5.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	1ml/min	NA	3	none	concentration	sample mean	NA	potassium	perfusate	NA	k_flow1	0	hr	NA	5.933333333333334	NA	0.4041451884327381	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	1ml/min	XPC-093	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow1	1	hr	7.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	1ml/min	XPC-094	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow1	1	hr	7.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	1ml/min	XPC-095	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow1	1	hr	7.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	1ml/min	NA	3	none	concentration	sample mean	NA	potassium	perfusate	NA	k_flow1	1	hr	NA	7.366666666666667	NA	0.1527525231651946	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	1ml/min	XPC-093	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow1	3	hr	7.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	1ml/min	XPC-094	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow1	3	hr	7.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	1ml/min	XPC-095	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow1	3	hr	7.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	1ml/min	NA	3	none	concentration	sample mean	NA	potassium	perfusate	NA	k_flow1	3	hr	NA	7.6000000000000005	NA	0.17320508075688762	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	1ml/min	XPC-093	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow1	5	hr	8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	1ml/min	XPC-094	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow1	5	hr	8.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	1ml/min	XPC-095	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow1	5	hr	8.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	1ml/min	NA	3	none	concentration	sample mean	NA	potassium	perfusate	NA	k_flow1	5	hr	NA	8.166666666666666	NA	0.1527525231651949	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-088	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	1	hr	7.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-089	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	1	hr	7.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-090	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	1	hr	7.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-091	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	1	hr	7.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-092	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	1	hr	7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	NA	5	none	concentration	sample mean	NA	potassium	perfusate	NA	k_flow2	1	hr	NA	7.2	NA	0.1870828693386971	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-088	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	3	hr	7.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-089	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	3	hr	7.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-090	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	3	hr	7.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-091	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	3	hr	7.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-092	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	3	hr	7.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	NA	5	none	concentration	sample mean	NA	potassium	perfusate	NA	k_flow2	3	hr	NA	7.5	NA	0.2549509756796392	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-088	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	5	hr	8.03	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-089	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	5	hr	7.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-090	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	5	hr	8.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-091	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	5	hr	8.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-092	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	5	hr	7.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	NA	5	none	concentration	sample mean	NA	potassium	perfusate	NA	k_flow2	5	hr	NA	8.026	NA	0.19204166214652507	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	XPC-092	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow2	0	hr	5.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	2ml/min	NA	1	none	concentration	sample mean	NA	potassium	perfusate	NA	k_flow2	0	hr	NA	5.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: inflow and outflow named above one value per time, the site of the value is not stated
+FlowRateNMP	3ml/min	XPC-096	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow3	0	hr	5.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-097	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow3	0	hr	5.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-098	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow3	0	hr	6.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	NA	3	none	concentration	sample mean	NA	potassium	perfusate	NA	k_flow3	0	hr	NA	6.133333333333333	NA	0.5859465277082313	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-096	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow3	1	hr	6.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-097	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow3	1	hr	7.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-098	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow3	1	hr	6.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	NA	3	none	concentration	sample mean	NA	potassium	perfusate	NA	k_flow3	1	hr	NA	6.966666666666666	NA	0.20816659994661338	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-096	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow3	3	hr	7.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-097	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow3	3	hr	7.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-098	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow3	3	hr	7.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	NA	3	none	concentration	sample mean	NA	potassium	perfusate	NA	k_flow3	3	hr	NA	7.333333333333333	NA	0.20816659994661352	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-096	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow3	5	hr	7.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-097	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow3	5	hr	7.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-098	1	none	concentration	NA	NA	potassium	perfusate	NA	k_flow3	5	hr	7.74	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	NA	3	none	concentration	sample mean	NA	potassium	perfusate	NA	k_flow3	5	hr	NA	7.613333333333333	NA	0.1858314648635513	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	concentration	NA	NA	potassium	perfusate	NA	k_flow3_MC	0	hr	6.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	concentration	NA	NA	potassium	perfusate	NA	k_flow3_MC	0	hr	6.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	concentration	NA	NA	potassium	perfusate	NA	k_flow3_MC	0	hr	7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	NA	3	MC1	concentration	sample mean	NA	potassium	perfusate	NA	k_flow3_MC	0	hr	NA	6.633333333333333	NA	0.3511884584284247	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	concentration	NA	NA	potassium	perfusate	NA	k_flow3_MC	1	hr	6.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	concentration	NA	NA	potassium	perfusate	NA	k_flow3_MC	1	hr	6.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	concentration	NA	NA	potassium	perfusate	NA	k_flow3_MC	1	hr	7.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	NA	3	MC1	concentration	sample mean	NA	potassium	perfusate	NA	k_flow3_MC	1	hr	NA	6.966666666666666	NA	0.28867513459481287	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	concentration	NA	NA	potassium	perfusate	NA	k_flow3_MC	3	hr	7.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	concentration	NA	NA	potassium	perfusate	NA	k_flow3_MC	3	hr	7.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	concentration	NA	NA	potassium	perfusate	NA	k_flow3_MC	3	hr	7.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	NA	3	MC1	concentration	sample mean	NA	potassium	perfusate	NA	k_flow3_MC	3	hr	NA	7.266666666666667	NA	0.11547005383792526	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	concentration	NA	NA	potassium	perfusate	NA	k_flow3_MC	5	hr	7.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	concentration	NA	NA	potassium	perfusate	NA	k_flow3_MC	5	hr	7.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	concentration	NA	NA	potassium	perfusate	NA	k_flow3_MC	5	hr	7.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	NA	3	MC1	concentration	sample mean	NA	potassium	perfusate	NA	k_flow3_MC	5	hr	NA	7.533333333333334	NA	0.05773502691896237	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	concentration	NA	NA	potassium	perfusate	NA	k_flow3_2MC	0	hr	6.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	concentration	NA	NA	potassium	perfusate	NA	k_flow3_2MC	0	hr	5.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	concentration	NA	NA	potassium	perfusate	NA	k_flow3_2MC	0	hr	6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	concentration	sample mean	NA	potassium	perfusate	NA	k_flow3_2MC	0	hr	NA	6.166666666666667	NA	0.3785938897200179	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	concentration	NA	NA	potassium	perfusate	NA	k_flow3_2MC	1	hr	7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	concentration	NA	NA	potassium	perfusate	NA	k_flow3_2MC	1	hr	7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	concentration	NA	NA	potassium	perfusate	NA	k_flow3_2MC	1	hr	7.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	concentration	sample mean	NA	potassium	perfusate	NA	k_flow3_2MC	1	hr	NA	7.1000000000000005	NA	0.17320508075688762	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	concentration	NA	NA	potassium	perfusate	NA	k_flow3_2MC	3	hr	7.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	concentration	NA	NA	potassium	perfusate	NA	k_flow3_2MC	3	hr	7.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	concentration	NA	NA	potassium	perfusate	NA	k_flow3_2MC	3	hr	7.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	concentration	sample mean	NA	potassium	perfusate	NA	k_flow3_2MC	3	hr	NA	7.266666666666667	NA	0.05773502691896237	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	concentration	NA	NA	potassium	perfusate	NA	k_flow3_2MC	5	hr	7.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	concentration	NA	NA	potassium	perfusate	NA	k_flow3_2MC	5	hr	7.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	concentration	NA	NA	potassium	perfusate	NA	k_flow3_2MC	5	hr	7.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	concentration	sample mean	NA	potassium	perfusate	NA	k_flow3_2MC	5	hr	NA	7.3	NA	0.10000000000000009	NA	NA	NA	NA	NA	NA	NA	mmol/l	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-093	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow1	0	hr	7.33	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-094	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow1	0	hr	7.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-095	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow1	0	hr	7.33	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	NA	3	none	pH	sample mean	NA	NA	perfusate	NA	ph_flow1	0	hr	NA	7.32	NA	0.017320508075688915	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-093	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow1	1	hr	6.89	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-094	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow1	1	hr	7.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-095	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow1	1	hr	7.17	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	NA	3	none	pH	sample mean	NA	NA	perfusate	NA	ph_flow1	1	hr	NA	7.039999999999999	NA	0.14106735979665896	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-093	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow1	3	hr	6.87	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-094	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow1	3	hr	6.95	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-095	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow1	3	hr	7.04	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	NA	3	none	pH	sample mean	NA	NA	perfusate	NA	ph_flow1	3	hr	NA	6.953333333333333	NA	0.08504900548115378	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-093	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow1	5	hr	6.85	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-094	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow1	5	hr	6.93	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-095	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow1	5	hr	7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	NA	3	none	pH	sample mean	NA	NA	perfusate	NA	ph_flow1	5	hr	NA	6.926666666666667	NA	0.07505553499465152	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-088	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow2	1	hr	7.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-089	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow2	1	hr	7.12	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-090	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow2	1	hr	7.12	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-091	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow2	1	hr	7.11	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	NA	4	none	pH	sample mean	NA	NA	perfusate	NA	ph_flow2	1	hr	NA	7.1375	NA	0.0419324854180304	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-088	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow2	3	hr	7.11	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-089	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow2	3	hr	7.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-090	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow2	3	hr	7.07	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-091	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow2	3	hr	7.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	NA	4	none	pH	sample mean	NA	NA	perfusate	NA	ph_flow2	3	hr	NA	7.085	NA	0.02380476142847628	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-088	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow2	5	hr	7.01	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-089	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow2	5	hr	6.96	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-090	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow2	5	hr	6.99	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	XPC-091	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow2	5	hr	6.96	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	2ml/min	NA	4	none	pH	sample mean	NA	NA	perfusate	NA	ph_flow2	5	hr	NA	6.98	NA	0.024494897427831744	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-096	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow3	0	hr	7.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-097	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow3	0	hr	7.46	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-098	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow3	0	hr	7.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	NA	3	none	pH	sample mean	NA	NA	perfusate	NA	ph_flow3	0	hr	NA	7.386666666666667	NA	0.08082903768654771	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-096	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow3	1	hr	7.21	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-097	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow3	1	hr	7.29	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-098	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow3	1	hr	7.01	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	NA	3	none	pH	sample mean	NA	NA	perfusate	NA	ph_flow3	1	hr	NA	7.169999999999999	NA	0.1442220510185597	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-096	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow3	3	hr	7.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-097	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow3	3	hr	7.25	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-098	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow3	3	hr	6.89	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	NA	3	none	pH	sample mean	NA	NA	perfusate	NA	ph_flow3	3	hr	NA	7.113333333333333	NA	0.19502136635080122	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-096	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow3	5	hr	7.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-097	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow3	5	hr	7.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	XPC-098	1	none	pH	NA	NA	NA	perfusate	NA	ph_flow3	5	hr	6.85	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min	NA	3	none	pH	sample mean	NA	NA	perfusate	NA	ph_flow3	5	hr	NA	7.016666666666666	NA	0.14433756729740643	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	pH	NA	NA	NA	perfusate	NA	ph_flow3_MC	0	hr	7.44	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pH	NA	NA	NA	perfusate	NA	ph_flow3_MC	0	hr	7.44	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pH	NA	NA	NA	perfusate	NA	ph_flow3_MC	0	hr	7.19	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pH	sample mean	NA	NA	perfusate	NA	ph_flow3_MC	0	hr	NA	7.3566666666666665	NA	0.14433756729740643	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	pH	NA	NA	NA	perfusate	NA	ph_flow3_MC	1	hr	7.04	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pH	NA	NA	NA	perfusate	NA	ph_flow3_MC	1	hr	7.04	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pH	NA	NA	NA	perfusate	NA	ph_flow3_MC	1	hr	7.13	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pH	sample mean	NA	NA	perfusate	NA	ph_flow3_MC	1	hr	NA	7.07	NA	0.051961524227066236	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	pH	NA	NA	NA	perfusate	NA	ph_flow3_MC	3	hr	7.33	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pH	NA	NA	NA	perfusate	NA	ph_flow3_MC	3	hr	7.33	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pH	NA	NA	NA	perfusate	NA	ph_flow3_MC	3	hr	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow; not measured (marked / in the workbook)
+FlowRateNMP	3ml/min+MC	NA	2	MC1	pH	sample mean	NA	NA	perfusate	NA	ph_flow3_MC	3	hr	NA	7.33	NA	0	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	pH	NA	NA	NA	perfusate	NA	ph_flow3_MC	5	hr	7.52	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pH	NA	NA	NA	perfusate	NA	ph_flow3_MC	5	hr	7.52	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pH	NA	NA	NA	perfusate	NA	ph_flow3_MC	5	hr	7.08	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pH	sample mean	NA	NA	perfusate	NA	ph_flow3_MC	5	hr	NA	7.373333333333332	NA	0.25403411844343504	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pH	NA	NA	NA	perfusate	NA	ph_flow3_2MC	0	hr	7.26	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pH	NA	NA	NA	perfusate	NA	ph_flow3_2MC	0	hr	7.18	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pH	NA	NA	NA	perfusate	NA	ph_flow3_2MC	0	hr	7.23	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pH	sample mean	NA	NA	perfusate	NA	ph_flow3_2MC	0	hr	NA	7.223333333333334	NA	0.04041451884327389	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pH	NA	NA	NA	perfusate	NA	ph_flow3_2MC	1	hr	7.12	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pH	NA	NA	NA	perfusate	NA	ph_flow3_2MC	1	hr	6.99	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pH	NA	NA	NA	perfusate	NA	ph_flow3_2MC	1	hr	6.98	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pH	sample mean	NA	NA	perfusate	NA	ph_flow3_2MC	1	hr	NA	7.03	NA	0.07810249675906641	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pH	NA	NA	NA	perfusate	NA	ph_flow3_2MC	3	hr	7.16	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pH	NA	NA	NA	perfusate	NA	ph_flow3_2MC	3	hr	7.03	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pH	NA	NA	NA	perfusate	NA	ph_flow3_2MC	3	hr	7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pH	sample mean	NA	NA	perfusate	NA	ph_flow3_2MC	3	hr	NA	7.0633333333333335	NA	0.08504900548115386	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pH	NA	NA	NA	perfusate	NA	ph_flow3_2MC	5	hr	7.17	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pH	NA	NA	NA	perfusate	NA	ph_flow3_2MC	5	hr	7.05	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pH	NA	NA	NA	perfusate	NA	ph_flow3_2MC	5	hr	7.04	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pH	sample mean	NA	NA	perfusate	NA	ph_flow3_2MC	5	hr	NA	7.086666666666666	NA	0.07234178138070234	NA	NA	NA	NA	NA	NA	NA	dimensionless	sampling site in the workbook: outflow
+FlowRateNMP	1ml/min	XPC-093	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow1	0	hr	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow; not measured (marked * in the workbook)
+FlowRateNMP	1ml/min	XPC-094	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow1	0	hr	28.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	1ml/min	XPC-095	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow1	0	hr	27.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	1ml/min	NA	2	none	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow1	0	hr	NA	27.700000000000003	NA	0.8485281374238566	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	1ml/min	XPC-093	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow1	1	hr	52.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	1ml/min	XPC-094	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow1	1	hr	51.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	1ml/min	XPC-095	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow1	1	hr	54.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	1ml/min	NA	3	none	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow1	1	hr	NA	52.70000000000001	NA	1.8027756377319946	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	1ml/min	XPC-093	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow1	3	hr	33.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	1ml/min	XPC-094	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow1	3	hr	37.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	1ml/min	XPC-095	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow1	3	hr	57.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	1ml/min	NA	3	none	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow1	3	hr	NA	42.699999999999996	NA	12.699606293110035	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	1ml/min	XPC-093	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow1	5	hr	46.03	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	1ml/min	XPC-094	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow1	5	hr	36.71	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	1ml/min	XPC-095	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow1	5	hr	47.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	1ml/min	NA	3	none	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow1	5	hr	NA	43.413333333333334	NA	5.8516009205458746	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	XPC-088	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	1	hr	61.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	XPC-089	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	1	hr	55.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	XPC-090	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	1	hr	56.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	XPC-091	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	1	hr	66.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	XPC-092	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	1	hr	43.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	NA	5	none	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow2	1	hr	NA	56.739999999999995	NA	8.660138567020738	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	XPC-088	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	3	hr	69.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	XPC-089	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	3	hr	64.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	XPC-090	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	3	hr	72.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	XPC-091	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	3	hr	61.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	XPC-092	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	3	hr	43.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	NA	5	none	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow2	3	hr	NA	62.32000000000001	NA	11.639029169136059	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	XPC-088	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	5	hr	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow; not measured (marked * in the workbook)
+FlowRateNMP	2ml/min	XPC-089	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	5	hr	52	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	XPC-090	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	5	hr	70.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	XPC-091	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	5	hr	62.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	XPC-092	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	5	hr	46.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	NA	4	none	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow2	5	hr	NA	57.949999999999996	NA	10.466613587975814	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	XPC-092	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow2	0	hr	32.51	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	2ml/min	NA	1	none	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow2	0	hr	NA	32.51	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min	XPC-096	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3	0	hr	47.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min	XPC-097	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3	0	hr	31	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min	XPC-098	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3	0	hr	30.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min	NA	3	none	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow3	0	hr	NA	36.5	NA	9.700000000000001	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min	XPC-096	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3	1	hr	49.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min	XPC-097	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3	1	hr	51	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min	XPC-098	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3	1	hr	47.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min	NA	3	none	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow3	1	hr	NA	49.23333333333333	NA	1.8556220879622387	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min	XPC-096	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3	3	hr	49.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min	XPC-097	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3	3	hr	57.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min	XPC-098	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3	3	hr	64.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min	NA	3	none	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow3	3	hr	NA	57.13333333333333	NA	7.411027818955567	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min	XPC-096	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3	5	hr	40.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min	XPC-097	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3	5	hr	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow; not measured (marked * in the workbook)
+FlowRateNMP	3ml/min	XPC-098	1	none	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3	5	hr	64.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min	NA	2	none	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow3	5	hr	NA	52.65	NA	16.75843071412118	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_MC	0	hr	25.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_MC	0	hr	22.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_MC	0	hr	24.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+MC	NA	3	MC1	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow3_MC	0	hr	NA	24.3	NA	1.216552506059645	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_MC	1	hr	27.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_MC	1	hr	49.59	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_MC	1	hr	33.77	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow; 33.77 kPa of the workbooks of the donor groups, 259.7 mmHg (34.62 kPa) of the sheet PO2(mmHg); the sheet pO2(kPA) has 3.77 kPa, a typo
+FlowRateNMP	3ml/min+MC	NA	3	MC1	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow3_MC	1	hr	NA	37.053333333333335	NA	11.25993931303954	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_MC	3	hr	49.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_MC	3	hr	43.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_MC	3	hr	42.51	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow; 42.51 kPa of the workbooks of the donor groups, 326.9 mmHg (43.58 kPa) of the sheet PO2(mmHg); the sheet pO2(kPA) has 12.5 kPa, a typo
+FlowRateNMP	3ml/min+MC	NA	3	MC1	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow3_MC	3	hr	NA	45.13666666666666	NA	3.568898055889709	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+MC	XPC-099	1	MC1	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_MC	5	hr	55.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_MC	5	hr	45.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_MC	5	hr	48.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+MC	NA	3	MC1	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow3_MC	5	hr	NA	50.06666666666666	NA	5.08953174008507	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_2MC	0	hr	25.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_2MC	0	hr	29.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_2MC	0	hr	32.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow3_2MC	0	hr	NA	29.166666666666668	NA	3.302019584032373	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_2MC	1	hr	59.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_2MC	1	hr	60.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_2MC	1	hr	65.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow3_2MC	1	hr	NA	62.06666666666666	NA	3.25781112609883	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_2MC	3	hr	42.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_2MC	3	hr	59.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_2MC	3	hr	47.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow3_2MC	3	hr	NA	49.9	NA	8.35044908971967	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_2MC	5	hr	40.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_2MC	5	hr	67.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	partial pressure	NA	NA	oxygen	perfusate	NA	po2_flow3_2MC	5	hr	46	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	partial pressure	sample mean	NA	oxygen	perfusate	NA	po2_flow3_2MC	5	hr	NA	51.06666666666666	NA	14.195186977751764	NA	NA	NA	NA	NA	NA	NA	kPa	sampling site in the workbook: inflow

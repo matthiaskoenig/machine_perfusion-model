@@ -1,0 +1,8 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+FlowRateNMP	3ml/min+MC		3	dimensionless	MC1	activity concentration	sample mean		ALT	perfusate		alt_flow3_MC	0	hr		µmol/l/s	0.08666666666666667	0.0057735026918962545		µmol/l/s		µmol/l/s					µmol/l/s		dimensionless		
+FlowRateNMP	3ml/min+MC		3	dimensionless	MC1	activity concentration	sample mean		ALT	perfusate		alt_flow3_MC	1	hr		µmol/l/s	0.12333333333333334	0.005773502691896263		µmol/l/s		µmol/l/s					µmol/l/s		dimensionless		
+FlowRateNMP	3ml/min+MC		3	dimensionless	MC1	activity concentration	sample mean		ALT	perfusate		alt_flow3_MC	2	hr		µmol/l/s	0.13999999999999999	0.017320508075688773		µmol/l/s		µmol/l/s					µmol/l/s		dimensionless		
+FlowRateNMP	3ml/min+MC		3	dimensionless	MC1	activity concentration	sample mean		ALT	perfusate		alt_flow3_MC	3	hr		µmol/l/s	0.18333333333333335	0.030550504633038933		µmol/l/s		µmol/l/s					µmol/l/s		dimensionless		
+FlowRateNMP	3ml/min+MC		3	dimensionless	MC1	activity concentration	sample mean		ALT	perfusate		alt_flow3_MC	4	hr		µmol/l/s	0.5133333333333333	0.21361959960016152		µmol/l/s		µmol/l/s					µmol/l/s		dimensionless		
+FlowRateNMP	3ml/min+MC		3	dimensionless	MC1	activity concentration	sample mean		ALT	perfusate		alt_flow3_MC	5	hr		µmol/l/s	1.3433333333333335	0.7616648431779777		µmol/l/s		µmol/l/s					µmol/l/s		dimensionless		
+FlowRateNMP	3ml/min+MC		3	dimensionless	MC1	activity concentration	sample mean		ALT	perfusate		alt_flow3_MC	6	hr		µmol/l/s	2.0633333333333335	1.1934962644823541		µmol/l/s		µmol/l/s					µmol/l/s		dimensionless		

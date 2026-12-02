@@ -1,0 +1,977 @@
+{
+  "contract": "figure/1",
+  "width": 720.0,
+  "height": 700.0,
+  "grid": {
+    "rows": 2,
+    "columns": 2,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "row",
+    "position": "outside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time [min]",
+        "scale": "linear",
+        "min": 96.0,
+        "max": 384.0,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "hmgb1_area_pc",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "legend_order": [
+        "data",
+        "NMP_20261201_114311__1a3cb_0"
+      ],
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "curve",
+          "label": "data (mean \u00b1 SD, N = 8)",
+          "legend": "data",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 8.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            120.0,
+            240.0,
+            360.0
+          ],
+          "y": [
+            0.20114083333333332,
+            0.10104666666666667,
+            0.04629666666666667
+          ]
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "legend": "data",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            120.0,
+            240.0,
+            360.0
+          ],
+          "y": [
+            0.20114083333333332,
+            0.10104666666666667,
+            0.04629666666666667
+          ],
+          "yerr": [
+            0.03959133734615621,
+            0.01113482311104607,
+            0.01
+          ],
+          "error_cap": 3.0
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "label": "NMP_20261201_114311__1a3cb_0",
+          "legend": "NMP_20261201_114311__1a3cb_0",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 1.5
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            6.0,
+            12.0,
+            17.0,
+            23.0,
+            28.0,
+            34.0,
+            40.0,
+            46.0,
+            52.0,
+            58.0,
+            64.0,
+            70.0,
+            76.0,
+            82.0,
+            88.0,
+            95.0,
+            96.0,
+            107.0,
+            119.0,
+            131.0,
+            143.0,
+            157.0,
+            173.0,
+            185.0,
+            190.0,
+            196.0,
+            206.0,
+            218.0,
+            231.0,
+            246.0,
+            268.0,
+            327.0,
+            345.0,
+            360.0
+          ],
+          "y": [
+            0.19999999999999998,
+            0.19694036568486234,
+            0.19392075115682736,
+            0.1914379800298342,
+            0.18849793633407355,
+            0.18607988339829562,
+            0.1832156752055806,
+            0.18039134938534296,
+            0.1776058959060568,
+            0.17485832355219605,
+            0.17214764421934795,
+            0.16947286623806168,
+            0.16683299014937242,
+            0.16422700449391917,
+            0.1616538804558782,
+            0.15911256707666413,
+            0.15618646826006666,
+            0.1557717669919496,
+            0.151262545244669,
+            0.14644723382319624,
+            0.14173092969340925,
+            0.13710359628731092,
+            0.13180348920328028,
+            0.12585478177968143,
+            0.12146378367100015,
+            0.11967275416947364,
+            0.1175542822768161,
+            0.11408396784788773,
+            0.10999529880252955,
+            0.10563124878186264,
+            0.10065003431372482,
+            0.09339731285813772,
+            0.07399904310430157,
+            0.06813281842184285,
+            0.06331190637968753
+          ]
+        },
+        {
+          "id": "e3",
+          "kind": "curve",
+          "legend": "NMP_20261201_114311__1a3cb_0",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 7.0,
+              "fill": "none",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            120.0,
+            240.0,
+            360.0
+          ],
+          "y": [
+            0.14605056252923798,
+            0.10263729637188808,
+            0.06331190678419314
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "row": 0,
+      "column": 1,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "time [min]",
+        "scale": "linear",
+        "min": 96.0,
+        "max": 384.0,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "hmgb1_area_pc",
+        "scale": "log",
+        "min": 0.013889000000000002,
+        "max": 0.3610982560192343,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "legend_order": [
+        "data",
+        "NMP_20261201_114311__1a3cb_0"
+      ],
+      "elements": [
+        {
+          "id": "e4",
+          "kind": "curve",
+          "label": "data (mean \u00b1 SD, N = 8)",
+          "legend": "data",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "square",
+              "size": 8.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            120.0,
+            240.0,
+            360.0
+          ],
+          "y": [
+            0.20114083333333332,
+            0.10104666666666667,
+            0.04629666666666667
+          ]
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "legend": "data",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            120.0,
+            240.0,
+            360.0
+          ],
+          "y": [
+            0.20114083333333332,
+            0.10104666666666667,
+            0.04629666666666667
+          ],
+          "yerr": [
+            0.03959133734615621,
+            0.01113482311104607,
+            0.01
+          ],
+          "error_cap": 3.0
+        },
+        {
+          "id": "e6",
+          "kind": "curve",
+          "label": "NMP_20261201_114311__1a3cb_0",
+          "legend": "NMP_20261201_114311__1a3cb_0",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 1.5
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            54.0,
+            95.0,
+            96.0,
+            119.0,
+            139.0,
+            158.0,
+            175.0,
+            204.0,
+            223.0,
+            241.0,
+            250.0,
+            258.0,
+            272.0,
+            285.0,
+            298.0,
+            311.0,
+            318.0,
+            324.0,
+            336.0,
+            348.0,
+            360.0
+          ],
+          "y": [
+            0.19999999999999998,
+            0.1739507134077107,
+            0.15618646826006666,
+            0.1557717669919496,
+            0.14644723382319624,
+            0.1386367930307408,
+            0.1314285440377218,
+            0.12511808969291288,
+            0.11477278852762712,
+            0.10831016515949464,
+            0.10230566682192693,
+            0.09932812487228627,
+            0.09668949237889028,
+            0.09208141207283219,
+            0.08780547019427208,
+            0.08352838765581778,
+            0.07925164196697401,
+            0.07695111816167133,
+            0.07498211936682948,
+            0.07105774877250434,
+            0.06716256198845978,
+            0.06331190637968753
+          ]
+        },
+        {
+          "id": "e7",
+          "kind": "curve",
+          "legend": "NMP_20261201_114311__1a3cb_0",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 7.0,
+              "fill": "none",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            120.0,
+            240.0,
+            360.0
+          ],
+          "y": [
+            0.14605056252923798,
+            0.10263729637188808,
+            0.06331190678419314
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "row": 1,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "Experiment y",
+        "scale": "log",
+        "min": 0.004629666666666667,
+        "max": 2.0114083333333332,
+        "reverse": false,
+        "grid": true,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Prediction f(x)",
+        "scale": "log",
+        "min": 0.004629666666666667,
+        "max": 2.0114083333333332,
+        "reverse": false,
+        "grid": true,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e8",
+          "kind": "area",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "fill": {
+              "opacity": 0.12
+            }
+          },
+          "x": [
+            0.004629666666666667,
+            2.0114083333333332
+          ],
+          "from": [
+            0.0010914719507644102,
+            0.4742016942977444
+          ],
+          "to": [
+            0.013278935343767251,
+            5.769175867574622
+          ]
+        },
+        {
+          "id": "e9",
+          "kind": "curve",
+          "label": "bias 0.82x",
+          "legend": "bias 0.82x",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashdot",
+              "width": 1.2
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.004629666666666667,
+            2.0114083333333332
+          ],
+          "y": [
+            0.0038070441898848664,
+            1.6540111762335663
+          ]
+        },
+        {
+          "id": "e10",
+          "kind": "curve",
+          "label": "LoA 0.24-2.87x",
+          "legend": "LoA 0.24-2.87x",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.2
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.004629666666666667,
+            2.0114083333333332
+          ],
+          "y": [
+            0.0010914719507644102,
+            0.4742016942977444
+          ]
+        },
+        {
+          "id": "e11",
+          "kind": "curve",
+          "label": "LoA 0.24-2.87x",
+          "legend": "LoA 0.24-2.87x",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.2
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.004629666666666667,
+            2.0114083333333332
+          ],
+          "y": [
+            0.013278935343767251,
+            5.769175867574622
+          ]
+        },
+        {
+          "id": "e12",
+          "kind": "curve",
+          "label": "prediction = measurement",
+          "legend": "prediction = measurement",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 1.5
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.004629666666666667,
+            2.0114083333333332
+          ],
+          "y": [
+            0.004629666666666667,
+            2.0114083333333332
+          ]
+        },
+        {
+          "id": "e13",
+          "kind": "curve",
+          "label": "2-fold",
+          "legend": "2-fold",
+          "axis": "y",
+          "style": {
+            "color": "#8b0000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dotted",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.004629666666666667,
+            2.0114083333333332
+          ],
+          "y": [
+            0.009259333333333335,
+            4.0228166666666665
+          ]
+        },
+        {
+          "id": "e14",
+          "kind": "curve",
+          "legend": "2-fold",
+          "axis": "y",
+          "style": {
+            "color": "#8b0000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dotted",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.004629666666666667,
+            2.0114083333333332
+          ],
+          "y": [
+            0.0023148333333333337,
+            1.0057041666666666
+          ]
+        },
+        {
+          "id": "e15",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 0.7,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.20114083333333332,
+            0.10104666666666667,
+            0.04629666666666667
+          ],
+          "y": [
+            0.14605056252923798,
+            0.10263729637188808,
+            0.06331190678419314
+          ]
+        },
+        {
+          "id": "e24",
+          "kind": "polygon",
+          "axis": "y",
+          "style": {
+            "color": "#999999",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 1.0
+            },
+            "fill": {
+              "color": "#ffffff",
+              "opacity": 0.9
+            }
+          },
+          "paths": [
+            [
+              [
+                0.0055144072739787995,
+                1.6900339642607565
+              ],
+              [
+                1.6886946595023464,
+                1.6900339642607565
+              ],
+              [
+                1.6886946595023464,
+                0.7654089495471949
+              ],
+              [
+                0.0055144072739787995,
+                0.7654089495471949
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "e25",
+          "kind": "text",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0
+          },
+          "x": 0.0061513018013393175,
+          "y": 1.137350922663672,
+          "text": "n = 3, GMFE = 1.24, AFE = 1\n2-fold = 100.0%, 2 SD = 100.0%, cost = 1.66 (1.0%)",
+          "anchor": "start"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "row": 1,
+      "column": 1,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "Geometric mean \u221a(f(x) \u00b7 y)",
+        "scale": "log",
+        "min": 0.03609327573212288,
+        "max": 0.25709462591786963,
+        "reverse": false,
+        "grid": true,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "log10(f(x) / y)",
+        "scale": "linear",
+        "min": -0.6817946775784771,
+        "max": 0.5118710669432408,
+        "reverse": false,
+        "grid": true,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e16",
+          "kind": "area",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "fill": {
+              "opacity": 0.12
+            }
+          },
+          "x": [
+            0.03609327573212288,
+            0.25709462591786963
+          ],
+          "from": [
+            -0.6275371437365809,
+            -0.6275371437365809
+          ],
+          "to": [
+            0.4576135331013445,
+            0.4576135331013445
+          ]
+        },
+        {
+          "id": "e17",
+          "kind": "rule",
+          "label": "bias 0.82x",
+          "legend": "bias 0.82x",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashdot",
+              "width": 1.2
+            }
+          },
+          "orientation": "horizontal",
+          "value": -0.08496180531761816
+        },
+        {
+          "id": "e18",
+          "kind": "rule",
+          "label": "LoA 0.24-2.87x",
+          "legend": "LoA 0.24-2.87x",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.2
+            }
+          },
+          "orientation": "horizontal",
+          "value": -0.6275371437365809
+        },
+        {
+          "id": "e19",
+          "kind": "rule",
+          "label": "LoA 0.24-2.87x",
+          "legend": "LoA 0.24-2.87x",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.2
+            }
+          },
+          "orientation": "horizontal",
+          "value": 0.4576135331013445
+        },
+        {
+          "id": "e20",
+          "kind": "rule",
+          "label": "prediction = measurement",
+          "legend": "prediction = measurement",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 1.5
+            }
+          },
+          "orientation": "horizontal",
+          "value": 0.0
+        },
+        {
+          "id": "e21",
+          "kind": "rule",
+          "label": "2-fold",
+          "legend": "2-fold",
+          "axis": "y",
+          "style": {
+            "color": "#8b0000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dotted",
+              "width": 2.0
+            }
+          },
+          "orientation": "horizontal",
+          "value": 0.3010299956639812
+        },
+        {
+          "id": "e22",
+          "kind": "rule",
+          "legend": "2-fold",
+          "axis": "y",
+          "style": {
+            "color": "#8b0000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dotted",
+              "width": 2.0
+            }
+          },
+          "orientation": "horizontal",
+          "value": -0.3010299956639812
+        },
+        {
+          "id": "e23",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#1f77b4",
+            "opacity": 0.7,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 9.0,
+              "edge": "#000000",
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.17139641727857977,
+            0.10183887604475048,
+            0.05413991359818431
+          ],
+          "y": [
+            -0.13899701104882622,
+            0.006783211960651044,
+            0.13593567030806178
+          ]
+        },
+        {
+          "id": "e26",
+          "kind": "polygon",
+          "axis": "y",
+          "style": {
+            "color": "#999999",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 1.0
+            },
+            "fill": {
+              "color": "#ffffff",
+              "opacity": 0.9
+            }
+          },
+          "paths": [
+            [
+              [
+                0.03819226261941679,
+                0.47766008610336597
+              ],
+              [
+                0.17485723384346186,
+                0.47766008610336597
+              ],
+              [
+                0.17485723384346186,
+                0.37844824166772906
+              ],
+              [
+                0.03819226261941679,
+                0.37844824166772906
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "e27",
+          "kind": "text",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0
+          },
+          "x": 0.03956567400973622,
+          "y": 0.4280541638855475,
+          "text": "bias = 1.00x, SD = 1.37x, in LoA = 100%",
+          "anchor": "start"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Dondossola2019	DMEM, no oxygen carrier	NA	5	NA	oxygen delivery	NA	NA	oxygen	liver	NA	do2_dmem	60	min	NA	0.405	NA	NA	0.015	NA	NA	NA	NA	NA	NA	ml/min	mean of the normothermic phase, Results; mean and SEM
+Dondossola2019	BLOOD, human erythrocytes	NA	4	NA	oxygen delivery	NA	NA	oxygen	liver	NA	do2_blood	60	min	NA	1.685	NA	NA	0.09	NA	NA	NA	NA	NA	NA	ml/min	mean of the normothermic phase, Results; mean and SEM
+Dondossola2019	DMEM, no oxygen carrier	NA	5	NA	cumulative bile	NA	NA	bile	liver	NA	bile_dmem	120	min	NA	1.165	NA	NA	0.22	NA	NA	NA	NA	NA	NA	g	the total of the normothermic phase, Table 2; mean and SEM
+Dondossola2019	BLOOD, human erythrocytes	NA	4	NA	cumulative bile	NA	NA	bile	liver	NA	bile_blood	120	min	NA	2.25	NA	NA	0.48	NA	NA	NA	NA	NA	NA	g	the total of the normothermic phase, Table 2; mean and SEM
+Dondossola2019	DMEM, no oxygen carrier	NA	5	NA	tissue ATP	NA	NA	ATP	liver	NA	atp_dmem	120	min	NA	327.3	NA	NA	26.6	NA	NA	NA	NA	NA	NA	pmol/mg	end of the perfusion, Table 2 and Results; mean and SEM
+Dondossola2019	BLOOD, human erythrocytes	NA	4	NA	tissue ATP	NA	NA	ATP	liver	NA	atp_blood	120	min	NA	565.8	NA	NA	56.6	NA	NA	NA	NA	NA	NA	pmol/mg	end of the perfusion, Table 2 and Results; mean and SEM

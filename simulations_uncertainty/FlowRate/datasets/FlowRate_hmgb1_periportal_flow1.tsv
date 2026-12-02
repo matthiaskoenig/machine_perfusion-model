@@ -1,0 +1,2 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+FlowRateNMP	1ml/min		3	dimensionless	none	positive area rate	sample mean		HMGB1	liver periportal	immunostaining	hmgb1_periportal_flow1	6	hr		%	5.0408888888888885	1.251084699740959		%		%					%		dimensionless		mean of the positive area rate of the images of the animal

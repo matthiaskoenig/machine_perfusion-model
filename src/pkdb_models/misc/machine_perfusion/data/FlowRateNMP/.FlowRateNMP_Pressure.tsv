@@ -1,0 +1,721 @@
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	10	min	3.971397156	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	10	min	4.426222188	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	10	min	5.368620355	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	10	min	NA	4.5887465663333336	NA	0.7126491402649875	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	10	min	5.978632339	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	10	min	4.53054495	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	10	min	4.197915741	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	10	min	NA	4.902364343333333	NA	0.9467973101684695	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	10	min	5.497699088	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	10	min	5.978632339	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	10	min	4.892198801	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	10	min	NA	5.456176742666667	NA	0.5444056731834126	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	10	min	5.720236791	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	10	min	5.90025	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	10	min	7.024608096	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	10	min	NA	6.215031628999999	NA	0.7068675482675457	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	10	min	5.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	10	min	4.96	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	10	min	5.56	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	10	min	NA	5.383333333333333	NA	0.3682843104631709	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	20	min	4.526370476	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	20	min	4.664003815	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	20	min	5.350691402	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	20	min	NA	4.847021897666667	NA	0.44158573482123636	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	20	min	5.609008799	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	20	min	5.020552255	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	20	min	4.221202868	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	20	min	NA	4.9502546406666665	NA	0.6965684757907242	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	20	min	5.661344419	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	20	min	5.609008799	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	20	min	5.08610603	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	20	min	NA	5.452153082666666	NA	0.31808424647357364	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	20	min	5.439518212	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	20	min	5.687401	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	20	min	6.373650124	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	20	min	NA	5.833523112000001	NA	0.48390532231594563	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	20	min	5.55	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	20	min	4.76	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	20	min	5.99	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	20	min	NA	5.433333333333334	NA	0.623244200400881	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	30	min	4.541202284	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	30	min	4.723215519	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	30	min	5.199554348	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	30	min	NA	4.821324050333334	NA	0.3399644437048571	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	30	min	5.220261069	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	30	min	5.334252722	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	30	min	4.10193865	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	30	min	NA	4.885484147	NA	0.6809597518503944	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	30	min	5.506882854	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	30	min	5.220261069	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	30	min	4.315986341	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	30	min	NA	5.014376754666666	NA	0.6215705023046617	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	30	min	5.459455715	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	30	min	5.768012	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	30	min	6.313689735	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	30	min	NA	5.847052483333333	NA	0.43256732277821824	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	30	min	5.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	30	min	5.15	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	30	min	5.69	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	30	min	NA	5.446666666666666	NA	0.27392213005402344	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	40	min	4.648905074	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	40	min	4.934724423	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	40	min	5.228551311	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	40	min	NA	4.937393602666667	NA	0.2898323367175148	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	40	min	5.331659442	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	40	min	6.013112977	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	40	min	3.527462425	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	40	min	NA	4.9574116146666665	NA	1.284391195805338	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	40	min	5.256026632	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	40	min	5.331659442	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	40	min	4.390532246	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	40	min	NA	4.99273944	NA	0.5228959828361079	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	40	min	5.428745285	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	40	min	5.880869	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	40	min	6.366083846	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	40	min	NA	5.8918993770000005	NA	0.46876662252869455	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	40	min	5.53	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	40	min	5.03	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	40	min	5.53	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	40	min	NA	5.363333333333333	NA	0.28867513459481287	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	50	min	4.623018024	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	50	min	4.944768053	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	50	min	5.312266275	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	50	min	NA	4.960017450666666	NA	0.3448770737140071	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	50	min	4.099114882	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	50	min	6.042873667	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	50	min	3.993197086	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	50	min	NA	4.711728545000001	NA	1.1540212938874528	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	50	min	5.265058895	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	50	min	4.099114882	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	50	min	4.575516708	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	50	min	NA	4.646563495	NA	0.5862099409084628	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	50	min	5.288867804	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	50	min	5.638532	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	50	min	6.389201006	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	50	min	NA	5.77220027	NA	0.56221321014317	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	50	min	5.27	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	50	min	5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	50	min	5.46	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	50	min	NA	5.243333333333333	NA	0.2311565126344774	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	60	min	4.558342235	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	60	min	4.658853122	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	60	min	5.275032405	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	60	min	NA	4.830742587333333	NA	0.38803439430428305	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	60	min	5.340375157	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	60	min	6.071728349	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	60	min	3.827346555	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	60	min	NA	5.079816687	NA	1.1446529808314048	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	60	min	5.958021194	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	60	min	5.340375157	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	60	min	4.617003194	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	60	min	NA	5.305133181666666	NA	0.6712032603467049	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	60	min	5.299614763	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	60	min	5.648455	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	60	min	4.968902199	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	60	min	NA	5.3056573206666675	NA	0.3398166957553772	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	60	min	5.56	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	60	min	4.92	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	60	min	5.44	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	60	min	NA	5.306666666666667	NA	0.3401960219246153	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	70	min	4.269326811	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	70	min	4.675455338	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	70	min	5.271436054	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	70	min	NA	4.738739401	NA	0.5040430420101532	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	70	min	5.234012526	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	70	min	5.986323746	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	70	min	3.859075072	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	70	min	NA	5.026470448	NA	1.0787038592051612	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	70	min	5.943543355	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	70	min	5.234012526	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	70	min	4.526739641	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	70	min	NA	5.234765174	NA	0.7084021568715807	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	70	min	5.348850738	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	70	min	5.583322	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	70	min	4.882107271	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	70	min	NA	5.271426669666667	NA	0.3569613267702812	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	70	min	5.57	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	70	min	4.79	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	70	min	5.49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	70	min	NA	5.283333333333334	NA	0.4291076011134427	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	80	min	3.993841867	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	80	min	4.591728812	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	80	min	5.358121582	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	80	min	NA	4.647897420333334	NA	0.683872041840941	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	80	min	5.473748744	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	80	min	6.033844115	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	80	min	3.785798546	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	80	min	NA	5.0977971349999995	NA	1.1702272981380155	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	80	min	5.916925611	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	80	min	5.473748744	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	80	min	4.647515561	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	80	min	NA	5.346063305333334	NA	0.6442655874683011	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	80	min	5.309968899	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	80	min	5.627498	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	80	min	4.756568582	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	80	min	NA	5.231345160333333	NA	0.4407559211126925	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	80	min	5.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	80	min	4.77	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	80	min	5.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	80	min	NA	5.266666666666667	NA	0.44523402086243763	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	90	min	3.881160679	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	90	min	4.569845148	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	90	min	5.491107256	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	90	min	NA	4.647371027666667	NA	0.8077683403749322	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	90	min	5.34983847	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	90	min	6.012694512	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	90	min	3.849492636	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	90	min	NA	5.070675206	NA	1.1082913358218724	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	90	min	5.954033222	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	90	min	5.34983847	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	90	min	4.926410838	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	90	min	NA	5.410094176666667	NA	0.5164542609601409	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	90	min	5.392587235	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	90	min	5.743927	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	90	min	4.586265812	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	90	min	NA	5.240926682333334	NA	0.5935449005566151	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	90	min	5.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	90	min	4.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	90	min	5.39	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	90	min	NA	5.273333333333333	NA	0.42712215270731785	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	100	min	3.875756435	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	100	min	4.598418168	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	100	min	5.708980395	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	100	min	NA	4.727718332666667	NA	0.923426456907447	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	100	min	5.343113832	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	100	min	6.134781727	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	100	min	3.931981966	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	100	min	NA	5.136625841666667	NA	1.1158224161484382	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	100	min	6.36925948	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	100	min	5.343113832	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	100	min	4.966462608	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	100	min	NA	5.559611973333333	NA	0.7260257226323579	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	100	min	5.504163174	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	100	min	5.712589	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	100	min	4.667685879	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	100	min	NA	5.294812684333333	NA	0.5530156902942628	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	100	min	5.76	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	100	min	4.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	100	min	5.73	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	100	min	NA	5.396666666666667	NA	0.6035174672976196	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	110	min	3.792492133	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	110	min	4.606653867	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	110	min	5.737570221	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	110	min	NA	4.7122387403333335	NA	0.9768281917574073	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	110	min	5.520193789	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	110	min	6.170109116	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	110	min	4.098547638	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	110	min	NA	5.262950181	NA	1.0594680007796502	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	110	min	6.287342649	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	110	min	5.520193789	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	110	min	4.898776033	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	110	min	NA	5.568770823666667	NA	0.6955566892713907	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	110	min	5.265628364	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	110	min	5.787043	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	110	min	4.692994424	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	110	min	NA	5.248555262666667	NA	0.547224076365213	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	110	min	5.94	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	110	min	4.81	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	110	min	5.56	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	110	min	NA	5.4366666666666665	NA	0.5750072463311516	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	120	min	3.873066259	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	120	min	4.691807507	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	120	min	5.895583298	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	120	min	NA	4.820152354666667	NA	1.017348560328891	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	120	min	5.454508327	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	120	min	6.108318812	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	120	min	3.987929753	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	120	min	NA	5.183585630666667	NA	1.0858461083059234	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	120	min	6.389625054	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	120	min	5.454508327	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	120	min	3.73580013	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	120	min	NA	5.193311170333334	NA	1.3460552172176907	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	120	min	5.516433268	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	120	min	5.910584	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	120	min	4.886812782	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	120	min	NA	5.43794335	NA	0.5163791021352782	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	120	min	6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	120	min	5.12	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	120	min	5.08	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	120	min	NA	5.3999999999999995	NA	0.5199999999999999	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	130	min	4.158197624	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	130	min	4.727389166	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	130	min	6.056031708	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	130	min	NA	4.980539499333333	NA	0.9739134309825044	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	130	min	5.499682818	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	130	min	4.404822134	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	130	min	4.143587115	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	130	min	NA	4.682697355666666	NA	0.7194858358828133	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	130	min	6.354761158	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	130	min	5.499682818	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	130	min	3.860118552	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	130	min	NA	5.238187509333334	NA	1.267712617377702	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	130	min	5.718835972	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	130	min	5.965885	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	130	min	4.870285718	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	130	min	NA	5.518335563333333	NA	0.5746605581439832	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	130	min	6.01	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	130	min	5.07	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	130	min	5.88	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	130	min	NA	5.653333333333333	NA	0.5093459858812407	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	140	min	4.266903267	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	140	min	4.8178935	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	140	min	6.177218038	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	140	min	NA	5.087338268333333	NA	0.9832476765606155	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	140	min	5.586270488	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	140	min	4.536095415	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	140	min	4.202299139	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	140	min	NA	4.7748883473333334	NA	0.7222262264086539	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	140	min	6.349438457	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	140	min	5.586270488	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	140	min	5.198055867	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	140	min	NA	5.711254937333333	NA	0.5857783723987634	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	140	min	6.007511031	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	140	min	6.02009	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	140	min	4.824756632	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	140	min	NA	5.617452554333333	NA	0.6865236169121907	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	140	min	5.98	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	140	min	5.16	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	140	min	5.91	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	140	min	NA	5.683333333333334	NA	0.4545693933090232	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	150	min	4.41194225	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	150	min	4.896257775	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	150	min	6.315767934	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	150	min	NA	5.207989319666667	NA	0.9894546355036782	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	150	min	5.505648233	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	150	min	5.310863217	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	150	min	4.191206008	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	150	min	NA	5.002572485999999	NA	0.7093814008212529	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	150	min	5.755216924	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	150	min	5.505648233	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	150	min	5.393792811	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	150	min	NA	5.551552655999999	NA	0.1850331305541832	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	150	min	6.166922076	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	150	min	6.073206	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	150	min	4.729610517	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	150	min	NA	5.656579530999999	NA	0.804145099103581	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	150	min	6.25	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	150	min	5.22	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	150	min	6.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	150	min	NA	5.890000000000001	NA	0.5807753438292643	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	160	min	4.537159054	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	160	min	4.9600547	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	160	min	6.360002288	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	160	min	NA	5.285738680666666	NA	0.9540659858636921	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	160	min	5.552957108	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	160	min	5.28817844	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	160	min	4.473922097	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	160	min	NA	5.1050192149999996	NA	0.5623518605089639	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	160	min	5.660611538	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	160	min	5.552957108	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	160	min	5.333727273	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	160	min	NA	5.515765306333333	NA	0.16658557338364302	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	160	min	6.428666683	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	160	min	6.004081	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	160	min	4.727355397	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	160	min	NA	5.72003436	NA	0.8855093976007317	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	160	min	6.34	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	160	min	5.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	160	min	6.24	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	160	min	NA	5.993333333333333	NA	0.5162686639079822	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	170	min	4.657568563	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	170	min	5.069776954	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	170	min	6.428185866	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	170	min	NA	5.385177127666666	NA	0.9264876472908157	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	170	min	5.552500017	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	170	min	5.297960738	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	170	min	4.324182954	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	170	min	NA	5.058214569666666	NA	0.6483049982354928	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	170	min	5.726932752	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	170	min	5.552500017	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	170	min	5.557832506	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	170	min	NA	5.612421758333333	NA	0.09920526504490229	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	170	min	7.192069298	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	170	min	6.130939	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	170	min	4.690408574	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	170	min	NA	6.0044722906666665	NA	1.2556161698258954	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	170	min	6.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	170	min	5.46	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	170	min	6.66	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	170	min	NA	6.25	NA	0.684324484437025	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	180	min	4.858492469	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	180	min	5.144229163	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	180	min	6.364827578	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	180	min	NA	5.455849736666667	NA	0.8000574364386392	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	180	min	6.054780514	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	180	min	5.332661687	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	180	min	4.376092818	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	180	min	NA	5.254511673	NA	0.8420680873252454	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	180	min	5.332661687	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	180	min	6.054780514	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	180	min	5.065104856	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	180	min	NA	5.484182352333334	NA	0.511940778827713	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	180	min	7.021670361	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	180	min	6.251318	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	180	min	5.050812335	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	180	min	NA	6.107933565333333	NA	0.9932218592744846	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	180	min	6.82	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	180	min	5.48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	180	min	6.69	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	180	min	NA	6.330000000000001	NA	0.7389857914736926	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	190	min	5.111437176	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	190	min	5.281724354	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	190	min	6.030001551	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	190	min	NA	5.474387693666666	NA	0.4886506928199531	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	190	min	5.830411057	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	190	min	5.184841263	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	190	min	4.364216244	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	190	min	NA	5.126489521333333	NA	0.7348370579480029	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	190	min	5.184841263	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	190	min	5.830411057	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	190	min	4.909903301	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	190	min	NA	5.308385207	NA	0.4725261493169931	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	190	min	7.134106063	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	190	min	7.404804	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	190	min	4.719247251	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	190	min	NA	6.419385771333334	NA	1.478571129339041	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	190	min	7.35	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	190	min	5.41	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	190	min	6.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	190	min	NA	6.463333333333334	NA	0.9806800361653809	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	200	min	5.263611511	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	200	min	5.392019806	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	200	min	6.026816105	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	200	min	NA	5.560815807333333	NA	0.40864334158929866	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	200	min	5.876515206	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	200	min	5.160762058	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	200	min	4.372083103	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	200	min	NA	5.136453455666667	NA	0.752510577496955	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	200	min	5.160762058	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	200	min	5.876515206	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	200	min	4.925842605	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	200	min	NA	5.321039956333333	NA	0.49518819866151786	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	200	min	7.2174025	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	200	min	6.466324	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	200	min	4.721625898	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	200	min	NA	6.1351174660000005	NA	1.2804290444596635	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	200	min	7.33	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	200	min	5.68	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	200	min	6.68	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	200	min	NA	6.563333333333333	NA	0.831163842652779	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	210	min	5.47071172	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	210	min	5.490756001	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	210	min	6.098041862	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	210	min	NA	5.6865031943333335	NA	0.3565438255514221	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	210	min	6.003795557	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	210	min	5.225523277	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	210	min	4.479506849	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	210	min	NA	5.236275227666667	NA	0.76220123305229	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	210	min	5.225523277	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	210	min	6.003795557	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	210	min	4.966095862	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	210	min	NA	5.398471565333334	NA	0.5400356442669738	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	210	min	7.157801276	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	210	min	6.28218	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	210	min	4.707405785	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	210	min	NA	6.049129020333333	NA	1.241710145291959	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	210	min	7.78	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	210	min	5.82	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	210	min	6.78	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	210	min	NA	6.793333333333334	NA	0.980068024849976	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	220	min	5.692910363	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	220	min	5.591292442	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	220	min	6.151730722	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	220	min	NA	5.8119778423333335	NA	0.2985892913324837	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	220	min	6.038185824	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	220	min	6.315767934	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	220	min	4.613508317	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	220	min	NA	5.6558206916666665	NA	0.9132766676837104	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	220	min	5.103649167	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	220	min	6.038185824	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	220	min	4.996680767	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	220	min	NA	5.379505252666667	NA	0.572935974554439	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	220	min	7.283237083	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	220	min	6.579004	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	220	min	4.835048199	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	220	min	NA	6.232429760666666	NA	1.2603541091544077	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	220	min	8.57	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	220	min	5.78	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	220	min	6.87	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	220	min	NA	7.073333333333333	NA	1.4060701736874064	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	230	min	5.904097575	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	230	min	5.741385475	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	230	min	6.215085225	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	230	min	NA	5.9535227583333326	NA	0.24068651779475683	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	230	min	5.991690404	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	230	min	6.360002288	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	230	min	4.626096062	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	230	min	NA	5.659262918	NA	0.913503544178456	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	230	min	5.157928717	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	230	min	5.991690404	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	230	min	4.809403141	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	230	min	NA	5.3196740873333335	NA	0.6075129354023733	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	230	min	8.228537947	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	230	min	6.829707	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	230	min	5.05463729	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	230	min	NA	6.704294079	NA	1.5906626435833502	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	230	min	8.85	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	230	min	6.03	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	230	min	7.04	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	230	min	NA	7.3066666666666675	NA	1.4287873646324467	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	240	min	5.183160779	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	240	min	5.852088649	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	240	min	6.268804268	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	240	min	NA	5.768017898666667	NA	0.5476827225668442	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	240	min	6.02135481	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	240	min	6.428185866	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	240	min	4.703209582	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	240	min	NA	5.717583419333334	NA	0.9017170223697022	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	240	min	5.302911722	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	240	min	6.02135481	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	240	min	3.874965667	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	240	min	NA	5.0664107330000006	NA	1.0925640148959475	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	240	min	8.832818444	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	240	min	6.956279	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	240	min	5.107872114	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	240	min	NA	6.965656519333334	NA	1.862490870782124	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	240	min	8.96	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	240	min	6.29	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	240	min	7.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	240	min	NA	7.436666666666667	NA	1.3742755667381032	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	250	min	5.322711944	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	250	min	5.918843672	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	250	min	6.35844161	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	250	min	NA	5.8666657419999995	NA	0.5198325572166788	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	250	min	6.104394209	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	250	min	6.364827578	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	250	min	4.762801497	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	250	min	NA	5.744007761333333	NA	0.8596689390674783	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	250	min	5.469853041	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	250	min	6.104394209	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	250	min	3.774695223	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	250	min	NA	5.116314157666667	NA	1.2044154797509836	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	250	min	9.194976934	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	250	min	7.305999	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	250	min	4.895323334	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	250	min	NA	7.132099756	NA	2.1550953529475363	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	250	min	9.32	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	250	min	6.72	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	250	min	7.89	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	250	min	NA	7.976666666666667	NA	1.302164864114116	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	260	min	5.458625803	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	260	min	6.111811634	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	260	min	6.393628521	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	260	min	NA	5.988021986	NA	0.47963572467115057	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	260	min	6.098064677	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	260	min	6.030001551	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	260	min	4.817210473	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	260	min	NA	5.648425567	NA	0.7206573711898702	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	260	min	5.484822187	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	260	min	6.098064677	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	260	min	4.005631562	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	260	min	NA	5.196172808666667	NA	1.0756662739420233	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	260	min	9.708923546	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	260	min	7.2153	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	260	min	4.910961878	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	260	min	NA	7.278395141333333	NA	2.399603048327835	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	260	min	9.73	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	260	min	7.22	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	260	min	7.85	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	260	min	NA	8.266666666666667	NA	1.3058458306145233	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	270	min	5.685814807	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	270	min	6.247333503	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	270	min	6.454069015	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	270	min	NA	6.1290724416666675	NA	0.39754608663423124	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	270	min	6.056031712	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	270	min	6.026816105	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	270	min	4.874303291	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	270	min	NA	5.6523837026666675	NA	0.6739957219356971	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	270	min	5.51190261	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	270	min	6.056031712	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	270	min	4.352306168	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	270	min	NA	5.306746830000001	NA	0.8701935720689279	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	270	min	10.53755665	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	270	min	7.132524	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	270	min	4.887729178	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	270	min	NA	7.519269942666667	NA	2.8446997968095555	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	270	min	9.67	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	270	min	7.64	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	270	min	7.84	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	270	min	NA	8.383333333333333	NA	1.1187641991650132	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	280	min	5.8763521	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	280	min	6.306314412	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	280	min	6.46172915	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	280	min	NA	6.214798554000001	NA	0.303229182081446	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	280	min	6.205430574	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	280	min	6.02949872676923	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	280	min	5.301185878	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	280	min	NA	5.84537172625641	NA	0.47941806578331936	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	280	min	5.232659842	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	280	min	6.205430574	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	280	min	4.210879694	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	280	min	NA	5.2163233700000005	NA	0.9973757884895988	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	280	min	11.19695434	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	280	min	7.103708	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	280	min	4.903523113	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	280	min	NA	7.734728484333334	NA	3.1938157885170657	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	280	min	9.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	280	min	8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	280	min	8.18	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	280	min	NA	8.66	NA	0.9913626985114988	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	290	min	6.157567589	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	290	min	6.387929097	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	290	min	6.487785696	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	290	min	NA	6.344427460666666	NA	0.16935257252378566	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	290	min	6.060048688	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	290	min	5.96900780593407	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	290	min	5.059242382	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	290	min	NA	5.696099625311358	NA	0.5534098588030767	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	290	min	5.401689323	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	290	min	6.060048688	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	290	min	4.789792374	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	290	min	NA	5.4171767950000005	NA	0.6352697632942479	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	290	min	10.89981145	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	290	min	7.203975	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	290	min	5.236040446	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	290	min	NA	7.779942298666666	NA	2.8754789589367236	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	290	min	9.85	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	290	min	8.45	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	290	min	8.23	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	290	min	NA	8.843333333333334	NA	0.8787111774259692	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	300	min	6.481018157	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	300	min	6.579685349	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	300	min	7.081092597	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	300	min	NA	6.713932034333333	NA	0.32177470810734715	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	300	min	6.131044898	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	300	min	5.9085168850989	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	300	min	5.199387064	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	300	min	NA	5.7463162823663	NA	0.4865473836724507	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	300	min	5.651804441	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	300	min	6.131044898	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	300	min	4.595075073	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	300	min	NA	5.459308137333333	NA	0.7858701839500144	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	300	min	11.17123573	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	300	min	7.560863	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	300	min	5.333939739	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	300	min	NA	8.022012822999999	NA	2.9458446142109844	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	300	min	10.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	300	min	8.78	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	300	min	8.72	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	300	min	NA	9.186666666666667	NA	0.7569235980819555	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	310	min	6.841168186	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	310	min	6.748661668	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	310	min	5.940707321	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	310	min	NA	6.510179058333333	NA	0.4953412043068948	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	310	min	5.989645119	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	310	min	5.84802596426374	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	310	min	5.365293817	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	310	min	NA	5.734321633421247	NA	0.3273379648261535	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	310	min	5.355512601	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	310	min	5.989645119	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	310	min	4.746830854	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	310	min	NA	5.3639961913333325	NA	0.621450563440553	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	310	min	11.30408696	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	310	min	7.475701	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	310	min	5.149954741	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	310	min	NA	7.976580900333333	NA	3.1074903617150467	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	310	min	10.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	310	min	9.53	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	310	min	8.15	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	310	min	NA	9.326666666666666	NA	1.0893270093655685	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	320	min	7.012149919	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	320	min	6.97798447	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	320	min	5.977473775	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	320	min	NA	6.655869387999999	NA	0.5877561358927502	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	320	min	5.805774645	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	320	min	5.78753504342857	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	320	min	5.457682992	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	320	min	NA	5.683664226809523	NA	0.19591786450168058	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	320	min	5.724901927	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	320	min	5.805774645	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	320	min	4.818329947	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	320	min	NA	5.449668839666667	NA	0.5482487548315607	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	320	min	11.3812244	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	320	min	7.487879	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	320	min	5.181801602	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	320	min	NA	8.016968334	NA	3.1333947085557163	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	320	min	10.12	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	320	min	10.05	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	320	min	8.36	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	320	min	NA	9.51	NA	0.9965440281292145	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	330	min	7.306482042	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	330	min	7.249512863	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	330	min	6.240014621	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	330	min	NA	6.932003175333333	NA	0.599956241183668	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	330	min	5.8675206	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	330	min	5.72704412259341	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	330	min	5.706396478	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	330	min	NA	5.76698706686447	NA	0.08767453889441575	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	330	min	5.402344444	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	330	min	5.8675206	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	330	min	4.831153934	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	330	min	NA	5.367006325999999	NA	0.5190862679139426	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	330	min	11.247732	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	330	min	7.423953	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	330	min	5.189527234	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	330	min	NA	7.953737411333333	NA	3.0636522140355833	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	330	min	10.23	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	330	min	10.48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	330	min	8.55	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	330	min	NA	9.753333333333334	NA	1.0495872204506556	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	340	min	7.617962049	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	340	min	7.52209139	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	340	min	6.249258065	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	340	min	NA	7.129770501333333	NA	0.7640513128825316	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	340	min	6.342011548	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	340	min	5.66655320175824	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	340	min	4.230078155	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	340	min	NA	5.412880968252747	NA	1.0785767778215292	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	340	min	5.817930974	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	340	min	6.342011548	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	340	min	4.844255991	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	340	min	NA	5.6680661709999995	NA	0.7600411314624802	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	340	min	11.10652414	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	340	min	7.385785	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	340	min	5.190798233	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	340	min	NA	7.894369124333333	NA	2.990475983908025	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	340	min	10.41	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	340	min	10.97	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	340	min	8.66	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	340	min	NA	10.013333333333334	NA	1.2050034578097002	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	350	min	7.911430631	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	350	min	7.895791072	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	350	min	6.186223998	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	350	min	NA	7.331148567	NA	0.9915645972281913	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	350	min	6.185826044	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	350	min	5.60606228092308	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	350	min	4.59144218345238	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	350	min	NA	5.461110169458486	NA	0.8070150616049342	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	350	min	5.564573071	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	350	min	6.185826044	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	350	min	5.02363425368628	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	350	min	NA	5.59134445622876	NA	0.581558225518694	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	350	min	11.1051114985714	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	350	min	7.356804	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	350	min	5.464761694	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	350	min	NA	7.975559064190467	NA	2.8706323086696717	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	350	min	10.64	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	350	min	11.51	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	350	min	8.84	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	350	min	NA	10.33	NA	1.3617268448554578	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-093	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	360	min	8.32742183	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-094	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	360	min	8.17647836242857	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	XPC-095	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow1	360	min	6.097480192	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	1ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow1	360	min	NA	7.53379346147619	NA	1.246171271798407	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-089	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	360	min	6.35471711689286	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-090	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	360	min	5.54557136008791	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	XPC-091	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow2	360	min	4.36529758157143	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	2ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow2	360	min	NA	5.421862019517401	NA	1.0004626542694766	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-096	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	360	min	5.71134631764762	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-097	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	360	min	6.35471711689286	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	XPC-098	1	none	pressure	NA	NA	NA	portal vein	NA	pv_flow3	360	min	5.10229686076471	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min	NA	3	none	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3	360	min	NA	5.722786765101731	NA	0.6262885017054741	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-103	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	360	min	11.0319046957143	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-105	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	360	min	7.325104	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	XPC-106	1	MC1	pressure	NA	NA	NA	portal vein	NA	pv_flow3_MC	360	min	5.40289322503809	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+MC	NA	3	MC1	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_MC	360	min	NA	7.919967306917464	NA	2.861265331927235	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-100	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	360	min	10.91	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-101	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	360	min	11.83	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	XPC-102	1	MC2	pressure	NA	NA	NA	portal vein	NA	pv_flow3_2MC	360	min	8.88	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+FlowRateNMP	3ml/min+2MC	NA	3	MC2	pressure	sample mean	NA	NA	portal vein	NA	pv_flow3_2MC	360	min	NA	10.540000000000001	NA	1.509403855831831	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
