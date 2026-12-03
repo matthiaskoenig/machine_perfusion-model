@@ -312,7 +312,7 @@ The model as an app, simulated in your browser. [Open the app on its own page](a
 <text class="pkf-t pkf-s" x="646.2" y="534.9" data-size="11">q</text>
 <text class="pkf-t" x="664" y="535.2" data-size="12">in the perfusate only</text>
 </svg>
-<p class="pkf-legend">Hover the organ, its zones, the apparatus, the labels and the chips for details.<br>Created with <a href="https://github.com/matthiaskoenig/pkpdsim">pkpdsim</a> 0.61.0 (<a href="https://matthiaskoenig.github.io/pkpdsim/perfusion/">machine perfusion library</a>) from the model definition; anatomy after the anatomograms of the <a href="https://www.ebi.ac.uk/gxa">Expression Atlas</a> and the <a href="https://www.proteinatlas.org">Human Protein Atlas</a> (<a href="https://github.com/ebi-gene-expression-group/anatomogram">anatomogram</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p><div class="pkf-card" role="tooltip"></div>
+<p class="pkf-legend">Hover the organ, its zones, the apparatus, the labels and the chips for details.<br>Created with <a href="https://github.com/matthiaskoenig/pkpdsim">pkpdsim</a> 0.62.0 (<a href="https://matthiaskoenig.github.io/pkpdsim/perfusion/">machine perfusion library</a>) from the model definition; anatomy after the anatomograms of the <a href="https://www.ebi.ac.uk/gxa">Expression Atlas</a> and the <a href="https://www.proteinatlas.org">Human Protein Atlas</a> (<a href="https://github.com/ebi-gene-expression-group/anatomogram">anatomogram</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p><div class="pkf-card" role="tooltip"></div>
 <script>
 (() => {
 const root = document.getElementById('pkf-machine_perfusion_liver-anatomy');
@@ -694,7 +694,7 @@ root.querySelectorAll('svg [data-k]').forEach(el => {
 <text class="pkf-t pkf-s pkf-b" x="1225.7" y="571.9" data-size="11">BIL</text>
 <text class="pkf-t" x="1257.1" y="572.2" data-size="12">bile</text>
 </svg>
-<p class="pkf-legend">Hover the circuit, the organ, its zones, the chips and the process lines for details.<br>Created with <a href="https://github.com/matthiaskoenig/pkpdsim">pkpdsim</a> 0.61.0 (<a href="https://matthiaskoenig.github.io/pkpdsim/perfusion/">machine perfusion library</a>) from the model definition; organ icons after the anatomograms of the <a href="https://www.ebi.ac.uk/gxa">Expression Atlas</a> and the <a href="https://www.proteinatlas.org">Human Protein Atlas</a> (<a href="https://github.com/ebi-gene-expression-group/anatomogram">anatomogram</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p><div class="pkf-card" role="tooltip"></div>
+<p class="pkf-legend">Hover the circuit, the organ, its zones, the chips and the process lines for details.<br>Created with <a href="https://github.com/matthiaskoenig/pkpdsim">pkpdsim</a> 0.62.0 (<a href="https://matthiaskoenig.github.io/pkpdsim/perfusion/">machine perfusion library</a>) from the model definition; organ icons after the anatomograms of the <a href="https://www.ebi.ac.uk/gxa">Expression Atlas</a> and the <a href="https://www.proteinatlas.org">Human Protein Atlas</a> (<a href="https://github.com/ebi-gene-expression-group/anatomogram">anatomogram</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p><div class="pkf-card" role="tooltip"></div>
 <script>
 (() => {
 const root = document.getElementById('pkf-machine_perfusion_liver-schematic');

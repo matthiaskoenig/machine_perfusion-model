@@ -154,7 +154,7 @@ from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
 from typing import Final
 
-from pkpdsim.perfusion import ids, medium_change
+from pkpdsim.perfusion import SetupBindings, ids, medium_change
 from pkpdsim.perfusion.drawing import setup_figure
 from pkpdsim.perfusion.setup import FLOW_PER_G, SetupFigure
 from pkpdsim.zonation.maps import lobule_map_panel
@@ -220,6 +220,7 @@ __all__ = [
     "RANGES",
     "READOUTS",
     "SETUP",
+    "SETUP_BINDINGS",
     "SETUP_CREDIT",
     "SETUP_TITLE",
     "SIMULATION",
@@ -506,10 +507,26 @@ SETUP_CREDIT: Final = (
     f"The circuit of the study, drawn by pkpdsim.perfusion. {EXTRAPOLATION}"
 )
 
+#: the bindings of the setup drawing to the knobs of the model: the tint of the
+#: perfusate by the oxygen carrier and the marker of the protocols with changes
+SETUP_BINDINGS: Final = SetupBindings(
+    carrier=CARRIER,
+    medium=MEDIUM,
+    changes=tuple(v for v, _, hours in PROTOCOLS if hours),
+)
+
 #: the setup drawing of the definition, the figure of the app, with the knobs of
-#: the model appended to the knobs of the drawing of their region
+#: the model appended to the knobs of the drawing of their region; the drawing
+#: follows the knobs (pkpdsim 0.62.0): the heat exchanger, the inflow, the pump
+#: and the reservoir by themselves, the tint of the perfusate by the oxygen
+#: carrier and the marker of the medium changes by the protocols with changes
 SETUP: Final = setup_figure(
-    DEFINITION, MODEL_PATH, title=SETUP_TITLE, credit=SETUP_CREDIT, knobs=MODEL_KNOBS
+    DEFINITION,
+    MODEL_PATH,
+    title=SETUP_TITLE,
+    credit=SETUP_CREDIT,
+    knobs=MODEL_KNOBS,
+    bindings=SETUP_BINDINGS,
 )
 
 #: the knobs of the explorer and the study page, of every panel and of the map,
