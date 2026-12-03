@@ -1,5 +1,55 @@
 # Release notes
 
+## Release notes for machine_perfusion-model 0.3.1
+
+Made from pkdb_models cc14ab40b1 with pkpdsim 0.62.0.
+
+App: <https://matthiaskoenig.github.io/machine_perfusion-model/machine_perfusion_app.html>
+
+The changes since 0.3.0.
+
+### Core libraries
+
+sbmlsim 0.69.0 → 0.69.1:
+
+- **sbmlsim-web 0.14.1 is vendored** ([#860](https://github.com/matthiaskoenig/sbmlsim/pull/860)), which fixes what the machine perfusion app of pkdb_models showed with 0.14.0:
+- The web app of a model embeds sbmlsim-web 0.14.1, so run the factory again to update the committed apps and browser exports.
+
+### Libraries
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `sbmlsim` | 0.69.0 | 0.69.1 |
+
+<details>
+<summary>All changed packages</summary>
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `sbmlsim` | 0.69.0 | 0.69.1 |
+
+</details>
+
+### Data
+
+No changes.
+
+### Analysis
+
+#### Models
+
+- `machine_perfusion_liver.xml`: changed, with the same species, reactions and parameter values
+- `machine_perfusion_liver_core.xml`: changed, with the same species, reactions and parameter values
+- `machine_perfusion_liver_flat.xml`: changed, with the same species, reactions and parameter values
+
+#### Experiments
+
+No changes.
+
+#### Fits
+
+No changes.
+
 ## Release notes for machine_perfusion-model 0.3.0
 
 Made from pkdb_models 751b21ecec with pkpdsim 0.62.0.
