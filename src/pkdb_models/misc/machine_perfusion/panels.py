@@ -2,7 +2,8 @@
 
 The parts of the app (`app.py`) which simulate, declared as data, which the
 factory writes into the flat SBML of the model (`models/factory.py`): the small
-panels of the readouts and the lobule map of the page `dashboard`, the live
+panels of the readouts and the lobule map of the page `explorer`, the small
+panels of the readouts with their study data of the page `study`, the live
 figures of the page `data`, the conditions of the experiments they are drawn
 at and the knobs they share, from the setup drawing of the definition. The
 module imports the definition and the experiments, so the package does not
@@ -24,8 +25,11 @@ knobs and prints the value of one of them beside its part:
   above the 1 to 3 ml/min/g of the study), from which the pump flow `Q_pump` is
   computed with the liver weight (`SETUP.derived`); stops at the 1, 2 and
   3 ml/min/g of the groups;
-- `heat_exchanger`: the temperature `T`, 4 to 40 °C, from a hypothermic to a
-  normothermic perfusion; the study perfused at 37 °C;
+- `heat_exchanger`: the temperature `T`, 1 °C (a cold storage on ice) to the
+  37 °C of the study, from a hypothermic to a normothermic perfusion (the page
+  narrows the 4 to 40 °C of the drawing, `RANGES`); the temperature dependence
+  was fitted near the body temperature, so below about 20 °C the model
+  extrapolates, which the page notes beneath the drawing (`EXTRAPOLATION`);
 - `reservoir`: the perfusate volume `V_res`, 40 to 1000 ml (480 ml in the
   study), and the medium changes, a protocol of none, one change at 3 h (+MC) or
   changes at 2 h and 4 h (+2MC), each replacing the fraction of the reservoir of
@@ -57,7 +61,7 @@ The donor is one choice knob of its two factors, the donor (sex and age) of the
 design of the app. Every range knob has named stops at the values of the
 conditions (which a series of study data names in its `at`) and starts at the
 condition `q3_mc1`, the optimized protocol of the study (3 ml/min/g with a
-medium change at 3 h), so the page opens on study data.
+medium change at 3 h), so the study page opens on study data.
 
 The conditions are those of the experiments: the five groups of the flow study
 (`experiments/flow_rate.py:GROUPS`, the median liver weight and the mean warm
@@ -65,12 +69,17 @@ ischemia time of their animals, `FlowRate.liver_weights` and
 `FlowRate.warm_ischemia`) and the four donors (`experiments/donors.py:DONORS`
 at 3 ml/min/g with the change at 3 h, `DonorGroups.liver_weight` and
 `DonorGroups.warm_ischemia`), labelled by the legend text of their experiment;
-they are the scenarios of the app. The study data of a condition (the group
-mean and SD of `data/FlowRateNMP`, the rows of the animals have no mean and are
-no points) are drawn only at its state.
+they are the scenarios of the explorer and the study page. The study data of a
+condition (the group mean and SD of `data/FlowRateNMP`, the rows of the animals
+have no mean and are no points) are drawn only at its state, on the study page.
 
-The panels of the readouts and the lobule map share the knobs of the page and
-one simulation: the 6 h of the protocol, the pump flow of the drawing, the
+The explorer draws the model alone, every readout without study data
+(`EXPLORER_PANELS`), so a reader explores the whole range of the knobs and the scans of
+the page; the study page draws the same readouts with the study data of every
+condition (`STUDY_PANELS`, `study_<readout>`, the readouts with data); `PANELS`
+are both. Every
+panel of the readouts and the lobule map share the knobs of the pages and one
+simulation: the 6 h of the protocol, the pump flow of the drawing, the
 factors of the donor (`f_bile_donor`, `f_nec_donor` of the model) and the medium
 changes of every protocol (`medium_change` of the definition), each of its
 choice of the knob.
@@ -88,7 +97,7 @@ uptake per g (μmol/min/g), the cumulative bile per g (μl/g), and the dead cell
 and the positive area of the nuclear HMGB1 of the periportal and the
 pericentral thirds (%, the living fraction by `DEAD_PERCENT` and the fraction
 of the area by `AREA_PERCENT`). The oxygen uptake and the bile have no study
-data on the dashboard: the experiments derive theirs (the oxygen the inflow
+data on the study page: the experiments derive theirs (the oxygen the inflow
 delivers, the bile of the hours summed per animal), which a series of the
 tables does not express; the data page draws them with the live figures.
 Lactate was not measured.
@@ -116,7 +125,7 @@ refuses every other (`tests/test_machine_perfusion.py`,
 `REFUSED_KNOBS`). The candidates were the temperature, the perfusate volume, the
 pO2 of the inflow, the oxygen carrier (`Hb_T`, the heme of the perfusate) and
 the warm ischemia time. The factors of the donor are no knob of a figure: the
-donor of the dashboard sets them (`TODO.md`, App). The knobs of each figure:
+donor of the explorer sets them (`TODO.md`, App). The knobs of each figure:
 
 - the figures of the flow study and of the donors share the temperature
   (37 °C), the perfusate volume (480 ml), the pO2 of the inflow (50 kPa) and
@@ -195,8 +204,11 @@ __all__ = [
     "CONDITIONS",
     "DONOR",
     "DONORS",
+    "EXPLORER_PANELS",
+    "EXTRAPOLATION",
     "FIGURES",
     "INFLOW_PO2",
+    "KEY_VALUES",
     "KNOBS",
     "MAP",
     "MAPS",
@@ -205,6 +217,7 @@ __all__ = [
     "MODEL_KNOBS",
     "PANELS",
     "PROTOCOLS",
+    "RANGES",
     "READOUTS",
     "SETUP",
     "SETUP_CREDIT",
@@ -212,6 +225,8 @@ __all__ = [
     "SIMULATION",
     "START",
     "STUDY_KNOBS",
+    "STUDY_PANELS",
+    "STUDY_PREFIX",
     "TEMPERATURE",
     "UNCERTAINTY",
     "VOLUME",
@@ -233,7 +248,7 @@ WEIGHT: Final = "liver_weight"
 WARM_ISCHEMIA: Final = "warm_ischemia"
 DONOR: Final = "donor"
 
-#: the id of the lobule map of the dashboard
+#: the id of the lobule map of the explorer
 MAP: Final = "lobule"
 
 #: the protocols of the medium changes: the value of the choice, its label and
@@ -261,6 +276,31 @@ STUDY_TEMPERATURE: Final = 37.0
 STUDY_VOLUME: Final = 480.0
 STUDY_PO2: Final = 50.0
 STUDY_CARRIER: Final = 0.0
+
+#: the key values of the main settings, which the explorer scans (`app.SCANS`)
+#: and every page names as stops of their knobs: the flow per g at the three
+#: flows of the study and 4 ml/min/g; the temperature at 4 °C (hypothermic),
+#: 10, 20 and 30 °C (subnormothermic) and the 37 °C of the study; the pO2 of the
+#: inflow at 20 kPa, the 50 kPa of the study and 80 kPa, near the carbogen; the
+#: oxygen carrier at none (the study), the 1.4 mM of Nösser 2020 and the 3.6 mM
+#: of Tolboom 2009; the warm ischemia time at none, 15 min, the 30 min of the
+#: study and 60 min. The medium changes, a choice knob, scan their protocols
+KEY_VALUES: Final[Mapping[str, tuple[float, ...]]] = {
+    FLOW_PER_G: (1.0, 2.0, 3.0, 4.0),
+    TEMPERATURE: (4.0, 10.0, 20.0, 30.0, 37.0),
+    INFLOW_PO2: (20.0, 50.0, 80.0),
+    CARRIER: (0.0, 1.4, 3.6),
+    WARM_ISCHEMIA: (0.0, 15.0, 30.0, 60.0),
+}
+
+#: the ranges of the knobs of the page which differ from those of the drawing:
+#: the temperature from 1 °C, a cold storage on ice, to the 37 °C of the study
+#: (the drawing has 4 to 40 °C). The temperature dependence of the model (the
+#: Arrhenius factor of its rates, the diffusion and the solubility of oxygen)
+#: was fitted near the body temperature, the study at 37 °C and the coldest
+#: data the bile of Nösser 2020 at 21 °C, so below about 20 °C the model
+#: extrapolates (`EXTRAPOLATION`, the note of the explorer)
+RANGES: Final[Mapping[str, tuple[float, float]]] = {TEMPERATURE: (1.0, 37.0)}
 
 
 @dataclass(frozen=True)
@@ -368,22 +408,36 @@ def page_knobs(setup: SetupFigure) -> tuple[Knob, ...]:
     """Get the knobs of the page, the knobs of the drawing at the conditions.
 
     Every knob starts at the condition `START`, and every range knob gets the
-    named stops of the conditions; a knob without stops keeps its declaration.
+    named stops of the conditions and of the key values (`KEY_VALUES`); a knob
+    without stops keeps its declaration.
+    A knob of `RANGES` takes its range instead of that of the drawing.
     """
     start = next(c for c in CONDITIONS if c.id == START).state
     stops = {
-        FLOW_PER_G: _stops([c.flow for c in CONDITIONS], "ml/min/g"),
-        TEMPERATURE: (Choice(label=f"37{NBSP}°C", value=STUDY_TEMPERATURE),),
+        FLOW_PER_G: _stops(
+            [*(c.flow for c in CONDITIONS), *KEY_VALUES[FLOW_PER_G]], "ml/min/g"
+        ),
+        TEMPERATURE: _stops([STUDY_TEMPERATURE, *KEY_VALUES[TEMPERATURE]], "°C"),
         VOLUME: (Choice(label=f"480{NBSP}ml", value=STUDY_VOLUME),),
-        INFLOW_PO2: (Choice(label=f"50{NBSP}kPa", value=STUDY_PO2),),
-        CARRIER: (Choice(label=f"none, 0{NBSP}mM", value=STUDY_CARRIER),),
+        INFLOW_PO2: _stops([STUDY_PO2, *KEY_VALUES[INFLOW_PO2]], "kPa"),
+        CARRIER: (
+            Choice(label=f"none, 0{NBSP}mM", value=STUDY_CARRIER),
+            *_stops([v for v in KEY_VALUES[CARRIER] if v != STUDY_CARRIER], "mM"),
+        ),
         WEIGHT: _stops([c.weight for c in CONDITIONS], "g"),
-        WARM_ISCHEMIA: _stops([c.wit for c in CONDITIONS], "min"),
+        WARM_ISCHEMIA: _stops(
+            [*(c.wit for c in CONDITIONS), *KEY_VALUES[WARM_ISCHEMIA]], "min"
+        ),
     }
     return tuple(
         Knob.model_validate(
             {
                 **knob.model_dump(),
+                **(
+                    {"min": RANGES[knob.id][0], "max": RANGES[knob.id][1]}
+                    if knob.id in RANGES
+                    else {}
+                ),
                 "default": start[knob.id],
                 "choices": stops.get(knob.id, knob.choices),
             }
@@ -409,6 +463,7 @@ MODEL_KNOBS: Final[Mapping[str, tuple[Knob, ...]]] = {
         Knob(
             id=CARRIER,
             label="oxygen carrier (heme)",
+            icon="oxygen",
             target="Hb_T",
             unit="mM",
             min=0.0,
@@ -420,6 +475,7 @@ MODEL_KNOBS: Final[Mapping[str, tuple[Knob, ...]]] = {
         Knob(
             id=WARM_ISCHEMIA,
             label="warm ischemia time",
+            icon="clock",
             target="WIT",
             unit="min",
             min=0.0,
@@ -436,9 +492,19 @@ MODEL_KNOBS: Final[Mapping[str, tuple[Knob, ...]]] = {
     ),
 }
 
-#: the title and the credit of the setup drawing
+#: the note of the temperature range, see `RANGES`
+EXTRAPOLATION: Final = (
+    "The temperature dependence was fitted near body temperature: below about "
+    f"20{NBSP}°C the model extrapolates."
+)
+
+#: the title and the credit of the setup drawing, which the app shows beneath
+#: the drawing, the control panel of the knobs, so it carries the note of the
+#: temperature range next to the knob it is about
 SETUP_TITLE: Final = "Perfusion circuit"
-SETUP_CREDIT: Final = "The circuit of the study, drawn by pkpdsim.perfusion"
+SETUP_CREDIT: Final = (
+    f"The circuit of the study, drawn by pkpdsim.perfusion. {EXTRAPOLATION}"
+)
 
 #: the setup drawing of the definition, the figure of the app, with the knobs of
 #: the model appended to the knobs of the drawing of their region
@@ -446,8 +512,8 @@ SETUP: Final = setup_figure(
     DEFINITION, MODEL_PATH, title=SETUP_TITLE, credit=SETUP_CREDIT, knobs=MODEL_KNOBS
 )
 
-#: the knobs of the dashboard, of every panel and of the map, in the order of
-#: the regions
+#: the knobs of the explorer and the study page, of every panel and of the map,
+#: in the order of the regions
 KNOBS: Final = page_knobs(SETUP)
 
 #: the end of the simulation, the 6 h of the protocol in the minutes of the model
@@ -486,7 +552,7 @@ class Series:
 
 @dataclass(frozen=True)
 class Readout:
-    """A small panel of the dashboard: a readout, its curves and their data.
+    """A small panel of the explorer and the study page: a readout and its data.
 
     Attributes:
         id: the id of the panel.
@@ -506,7 +572,7 @@ def _conc(quantity: str, site: str) -> str:
     return f"[{ids.species(quantity, site)}]"
 
 
-#: the readouts of the dashboard, in the order of the grid
+#: the readouts of the explorer and the study page, in the order of the grid
 READOUTS: Final[tuple[Readout, ...]] = (
     Readout("alt", "ALT (outflow)", "ALT activity", (
         (PanelCurve(id=ids.activity("alt", _OUT), label="outflow", unit="μkat/l"),
@@ -668,11 +734,20 @@ def _simulation() -> PanelSimulation:
     )
 
 
-def _panel(readout: Readout) -> Panel:
-    """Get the small panel of a readout."""
-    measured = sum(series is not None for _, series in readout.curves)
+def _measured(readout: Readout) -> int:
+    """Get the number of curves of a readout with study data."""
+    return sum(series is not None for _, series in readout.curves)
+
+
+def _panel(readout: Readout, *, study: bool) -> Panel:
+    """Get the small panel of a readout, of the explorer or of the study page.
+
+    The panel of the explorer draws the model alone, the panel of the study page
+    (`study_<id>`) the study data of every condition as well.
+    """
+    measured = _measured(readout)
     return Panel(
-        id=readout.id,
+        id=f"{STUDY_PREFIX}{readout.id}" if study else readout.id,
         title=readout.title,
         y_label=readout.y_label,
         knobs=KNOBS,
@@ -680,7 +755,7 @@ def _panel(readout: Readout) -> Panel:
         data=tuple(
             data
             for curve, series in readout.curves
-            if series is not None
+            if study and series is not None
             for data in _data(curve, series, named=measured > 1)
         ),
         simulation=SIMULATION,
@@ -752,8 +827,24 @@ SIMULATION: Final = _simulation()
 #: (`sbmlsim.serve.runner`, the uncertainty is not part of its key)
 MAP_SIMULATION: Final = SIMULATION.model_copy(update={"uncertainty": None})
 
-#: the small panels of the readouts by their id
-PANELS: Final[dict[str, Panel]] = {r.id: _panel(r) for r in READOUTS}
+#: the prefix of the ids of the panels of the study page
+STUDY_PREFIX: Final = "study_"
+
+#: the small panels of the readouts of the explorer by their id, without data
+EXPLORER_PANELS: Final[dict[str, Panel]] = {
+    r.id: _panel(r, study=False) for r in READOUTS
+}
+
+#: the small panels of the readouts of the study page by their id
+#: (`study_<readout>`), the readouts with study data, each with the data of
+#: every condition which measured it
+STUDY_PANELS: Final[dict[str, Panel]] = {
+    f"{STUDY_PREFIX}{r.id}": _panel(r, study=True) for r in READOUTS if _measured(r)
+}
+
+#: the small panels of the readouts by their id, of the explorer and the study
+#: page, which the factory writes into the model
+PANELS: Final[dict[str, Panel]] = {**EXPLORER_PANELS, **STUDY_PANELS}
 
 #: the lobule map by its id
 MAPS: Final[dict[str, MapPanel]] = {MAP: _map()}
@@ -761,13 +852,13 @@ MAPS: Final[dict[str, MapPanel]] = {MAP: _map()}
 
 #: the knobs of the flow study and the donors on the data page, shared by their
 #: figures: the temperature, the perfusate volume, the pO2 of the inflow and the
-#: oxygen carrier of the dashboard (37 °C, 480 ml, 50 kPa and none, the values
+#: oxygen carrier of the explorer (37 °C, 480 ml, 50 kPa and none, the values
 #: of the study)
 STUDY_KNOBS: Final[tuple[Knob, ...]] = tuple(
     knob for knob in KNOBS if knob.id in (TEMPERATURE, VOLUME, INFLOW_PO2, CARRIER)
 )
 
-#: the knob of the dashboard whose label, target, unit and range a knob of a
+#: the knob of the explorer whose label, target, unit and range a knob of a
 #: figure of the literature takes, by its kind
 _LITERATURE_KNOBS: Final[dict[str, str]] = {
     "volume": VOLUME,
@@ -785,8 +876,9 @@ def _literature_knobs(
 ) -> tuple[Knob, ...]:
     """Get the knobs of a figure of the literature at the values of its groups.
 
-    Each knob is the knob of the dashboard of its kind (`_LITERATURE_KNOBS`, its
-    label, target, unit and range) at the value of the group `arm` of the figure
+    Each knob is the knob of the explorer of its kind (`_LITERATURE_KNOBS`, its
+    label, target, unit and range, widened to the value of the group where it
+    lies outside) at the value of the group `arm` of the figure
     (every group of the figure has it, which `sbmlsim.live.live_figures`
     checks), with a stop there, and is a knob of the figure alone, named by the
     id of the live figure (`OxygenUptake_<figure>_<kind>`), since the figures of
@@ -800,17 +892,22 @@ def _literature_knobs(
         "wit": group.wit,
         "temperature": group.temperature,
     }
-    dashboard = {knob.id: knob for knob in KNOBS}
+    explorer = {knob.id: knob for knob in KNOBS}
     knobs = []
     for kind in kinds:
-        knob = dashboard[_LITERATURE_KNOBS[kind]]
+        knob = explorer[_LITERATURE_KNOBS[kind]]
         value = float(values[kind])
         label = f"{float(f'{value:.3g}'):g}{NBSP}{knob.unit}"
+        assert knob.min is not None and knob.max is not None, knob.id
         knobs.append(
             Knob.model_validate(
                 {
                     **knob.model_dump(),
                     "id": f"OxygenUptake_{figure}_{kind}",
+                    # the range of the explorer holds the value of the group,
+                    # e.g. the 37.5 °C of Tolboom 2009 above the 37 °C of the page
+                    "min": min(value, knob.min),
+                    "max": max(value, knob.max),
                     "default": value,
                     "choices": (Choice(label=label, value=value),),
                 }

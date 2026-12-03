@@ -46,18 +46,21 @@ fit, the refit `fit_NMP` with its identifiability, the report of the adopted fit
 factory compared with the package and PEtab; no sensitivity and no credibility.
 
 The model is released as the model repository `matthiaskoenig/machine_perfusion-model`
-(`RELEASE` of `__init__.py`, `release=` of `MODEL`, no DOI before its first release),
+(`RELEASE` of `__init__.py`, `release=` of `MODEL`, the concept DOI 10.5281/zenodo.24763323),
 with the data of the study (the key `FlowRateNMP` stays provisional until the paper is
 published). Its app (`APP` of `app.py`, which `MODEL` takes by reference, `app=".app:APP"`,
 so the package builds no app at its import; code reads it with `MODEL.load_app()`): the
-page `dashboard` with its scenarios (the groups and the donors), the nine knobs, the scans
-and the setup drawing of the circuit as the control panel, the page `data` of the live
+page `explorer` with its scenarios (the groups and the donors), the nine knobs, the scans
+of the main settings and the setup drawing of the circuit as the control panel, without
+study data, the page `study` of the same readouts with the study data at their
+conditions, the page `data` of the live
 figures and the overview of the model as the information figure (`<sid>_overview.svg`,
 which the factory writes). `panels.py` declares what simulates: the conditions of the
 experiments, the knobs of the setup drawing of the definition (`setup_figure`) and of the
 model (`MODEL_KNOBS`: the medium changes, the oxygen carrier `Hb_T`, the warm ischemia
-time and the donor), the small panels of the readouts with the study data at their
-conditions and the band of the draws of the adopted fit (`PANELS`, `UNCERTAINTY`), the
+time and the donor), the small panels of the readouts of the explorer (`PANELS`) and of
+the study page with the study data at their conditions (`STUDY_PANELS`), both with the
+band of the draws of the adopted fit (`UNCERTAINTY`), the
 lobule map (`MAPS`, no band) and the live figures of the data page (`FIGURES`,
 `sbmlsim.panel.ExperimentFigure`: every figure of `FlowRate`, `DonorGroups` and
 `OxygenUptake` against its data, with the knobs every group of the figure shares; the

@@ -45,10 +45,10 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             </rdf:Bag>
           </dcterms:creator>
           <dcterms:created rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-12-02T23:15:21Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-03T14:05:46Z</dcterms:W3CDTF>
           </dcterms:created>
           <dcterms:modified rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-12-02T23:15:21Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-03T14:05:46Z</dcterms:W3CDTF>
           </dcterms:modified>
         </rdf:Description>
       </rdf:RDF>
@@ -864,7 +864,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>GLCIM_Vmax</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -884,9 +884,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(-0.0925924799879067, 0.7037375147227641, 0.1, 1000.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.229490725189859" distrib:valueUpper="1000"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="1.26011981564867" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.229490725189859" distrib:valueUpper="1000"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="1.26011981564867" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -955,7 +955,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>GLGP_Vmax</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -975,9 +975,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(0.30888950563790113, 0.35524665817513673, 0.02, 10.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.678832308667911" distrib:valueUpper="10"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="1.72861152459517" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.678832308667911" distrib:valueUpper="10"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="1.72861152459517" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1010,7 +1010,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>GLC2PYR_Vmax</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -1030,9 +1030,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(1.7985982406977878, 0.13810826894814565, 0.02, 20.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="4.47846770831422" distrib:valueUpper="7.69565146663451"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="5.89169085952397" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="4.47846770831422" distrib:valueUpper="7.69565146663451"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="5.89169085952397" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1087,7 +1087,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>GLC2PYR_Ki_atp</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -1107,9 +1107,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(-1.0751274526857648, 0.07341629418470665, 0.15, 15.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="0.293144360894146" distrib:valueUpper="0.390899999663819"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.108022142117682" distrib:units="mM" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="0.293144360894146" distrib:valueUpper="0.390899999663819"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.108022142117682" distrib:units="mM" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1211,7 +1211,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>ATPU_Vmax</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -1231,9 +1231,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(2.966008171235262, 0.004866009468990082, 0.05, 100.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="19.312821016751" distrib:valueUpper="19.6847373834976"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.906345478143225" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="19.312821016751" distrib:valueUpper="19.6847373834976"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.906345478143225" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1343,7 +1343,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>ROSP_Vmax</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -1363,9 +1363,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(1.5371288770607714, 0.29290470558106474, 0.001, 5.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="2.61966436137057" distrib:valueUpper="5"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="13.7565653779136" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="2.61966436137057" distrib:valueUpper="5"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="13.7565653779136" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1486,7 +1486,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>NEC_k</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -1506,9 +1506,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(-4.836514413647625, 0.024644320247119808, 0.001, 1.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00754969204202416" distrib:valueUpper="0.00831541260772041"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.00285669904315875" distrib:units="per_min" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00754969204202416" distrib:valueUpper="0.00831541260772041"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.00285669904315875" distrib:units="per_min" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1555,7 +1555,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>ALT_content</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -1575,9 +1575,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(7.321630686713988, 0.06483608476889761, 10.0, 1000000.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="1323.47682477442" distrib:valueUpper="1706.44970113975"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="166.036432649711" distrib:units="mM" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="1323.47682477442" distrib:valueUpper="1706.44970113975"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="166.036432649711" distrib:units="mM" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1599,7 +1599,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>AST_content</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -1619,9 +1619,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(7.620902209752465, 0.10306805301643969, 10.0, 1000000.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="1638.00999224546" distrib:valueUpper="2453.46529027231"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="288.383893522237" distrib:units="mM" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="1638.00999224546" distrib:valueUpper="2453.46529027231"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="288.383893522237" distrib:units="mM" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1643,7 +1643,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>LDH_content</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -1663,9 +1663,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(7.5143621582034985, 0.13434655963420214, 10.0, 1000000.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="1369.45694884816" distrib:valueUpper="2318.78446347049"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="304.536421371544" distrib:units="mM" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="1369.45694884816" distrib:valueUpper="2318.78446347049"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="304.536421371544" distrib:units="mM" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1698,7 +1698,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>BILE_Vmax</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -1718,9 +1718,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(-5.150018801044789, 0.04167401265850048, 7.66e-06, 0.0766)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00532169898790346" distrib:valueUpper="0.00626608488151379"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.00456146169891238" distrib:units="per_min" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00532169898790346" distrib:valueUpper="0.00626608488151379"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.00456146169891238" distrib:units="per_min" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1745,7 +1745,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>BILE_Km_atp</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -1765,9 +1765,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(1.4414660107958337, 0.06109433485205141, 0.01, 30.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="3.77387272918926" distrib:valueUpper="4.7950642866407"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="4.83509574672087" distrib:units="mM" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="3.77387272918926" distrib:valueUpper="4.7950642866407"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="4.83509574672087" distrib:units="mM" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1811,7 +1811,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>glyc_start</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -1831,9 +1831,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(5.669676433742552, 0.2902980501388381, 20.0, 700.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="164.137207753951" distrib:valueUpper="700"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="112.716618282351" distrib:units="mM" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="164.137207753951" distrib:valueUpper="700"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="112.716618282351" distrib:units="mM" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -2047,7 +2047,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>HMGB1R_k</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2067,9 +2067,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(-5.969513146678993, 0.10448224225348667, 0.0001, 1.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00207305411177225" distrib:valueUpper="0.00312234961433923"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.000338421096303792" distrib:units="per_min" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00207305411177225" distrib:valueUpper="0.00312234961433923"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.000338421096303792" distrib:units="per_min" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -2094,7 +2094,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>HMGB1X_k</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2114,9 +2114,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>uniform(1e-06, 1.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="1e-06" distrib:valueUpper="1"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="4.79236080022782e-05" distrib:units="per_min" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="1e-06" distrib:valueUpper="1"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="4.79236080022782e-05" distrib:units="per_min" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/uniform"> uniform </csymbol>
@@ -2136,7 +2136,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>DAMP_content</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2156,9 +2156,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(0.7309609038772747, 0.02809664464495048, 0.001, 100.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="1.96202548114032" distrib:valueUpper="2.19046570426162"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="30.9663542999325" distrib:units="mM" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="1.96202548114032" distrib:valueUpper="2.19046570426162"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="30.9663542999325" distrib:units="mM" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -2180,7 +2180,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>HMGB1R_Km_ros</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2200,9 +2200,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(-0.04204260122249963, 0.7153941545480969, 0.001, 1.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="0.235937254778851" distrib:valueUpper="1"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="6.55175477219325" distrib:units="mM" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="0.235937254778851" distrib:valueUpper="1"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="6.55175477219325" distrib:units="mM" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -2227,7 +2227,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>DAMP_Km</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2247,9 +2247,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(-5.1858906915651, 0.028085540216490717, 1e-05, 0.2)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="0.00530553073201045" distrib:valueUpper="0.00592300016657088"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.0825896814046956" distrib:units="mM" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="0.00530553073201045" distrib:valueUpper="0.00592300016657088"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.0825896814046956" distrib:units="mM" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -2274,7 +2274,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>ROSP_o2</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2294,9 +2294,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(-2.007941548012267, 0.17607917209955756, 0.13, 0.39)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="0.13" distrib:valueUpper="0.189601133222055"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.253593189913847" distrib:units="mM" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="0.13" distrib:valueUpper="0.189601133222055"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.253593189913847" distrib:units="mM" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -2376,7 +2376,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>PS_O2</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2396,9 +2396,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(2.0701667123094696, 0.030544327704034674, 1.0, 2000.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="7.40930550513383" distrib:valueUpper="8.35172642833633"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="1.39219253918576" distrib:units="per_min" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="7.40930550513383" distrib:valueUpper="8.35172642833633"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="1.39219253918576" distrib:units="per_min" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -2420,7 +2420,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>PS_HB</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2440,9 +2440,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(0.25432742215000254, 0.10163447438500531, 1.0, 5000.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="1.09969609018323" distrib:valueUpper="1.6379307031135"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.227536318695833" distrib:units="per_min" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="1.09969609018323" distrib:valueUpper="1.6379307031135"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.227536318695833" distrib:units="per_min" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -2464,7 +2464,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>NEC_f_sig</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2484,9 +2484,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(-4.138679268102564, 0.7756223423992993, 0.001, 1.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="0.001" distrib:valueUpper="0.072913066933861"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.165458450212555" distrib:units="dimensionless" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="0.001" distrib:valueUpper="0.072913066933861"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.165458450212555" distrib:units="dimensionless" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -2577,7 +2577,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>WI_k</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2597,9 +2597,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(-4.873526842923355, 0.2464782247012621, 0.001, 0.2)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00447968544224096" distrib:valueUpper="0.0117720692970326"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.00591126609951967" distrib:units="per_min" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00447968544224096" distrib:valueUpper="0.0117720692970326"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.00591126609951967" distrib:units="per_min" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -2624,7 +2624,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>WI_ox</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2644,9 +2644,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(-0.020243986715420676, 0.13459465863408393, 0.05, 0.98)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="0.752733019258529" distrib:valueUpper="0.98"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.317068527035789" distrib:units="dimensionless" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="0.752733019258529" distrib:valueUpper="0.98"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.317068527035789" distrib:units="dimensionless" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -2671,7 +2671,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>WI_nec</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2691,9 +2691,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(-9.840167209538441, 0.113290653252462, 1e-06, 0.05)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="4.18675389796473e-05" distrib:valueUpper="6.52745356604032e-05"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="3.93248993542841e-05" distrib:units="per_min" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="4.18675389796473e-05" distrib:valueUpper="6.52745356604032e-05"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="3.93248993542841e-05" distrib:units="per_min" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -2751,7 +2751,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>BSEP_Vmax</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2771,9 +2771,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>uniform(0.05, 3.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.05" distrib:valueUpper="3"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.316697227534767" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.05" distrib:valueUpper="3"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.316697227534767" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/uniform"> uniform </csymbol>
@@ -2826,7 +2826,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>REP_Vmax</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2846,9 +2846,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(2.787547999124808, 0.10186970620173076, 0.1, 100.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="12.1672391897218" distrib:valueUpper="18.1390838326473"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="25.9696401724115" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="12.1672391897218" distrib:valueUpper="18.1390838326473"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="25.9696401724115" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -2870,7 +2870,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>REP_cap</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2890,9 +2890,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(4.934462053382614, 0.05461983025932848, 10.0, 5000.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="125.891998338454" distrib:valueUpper="155.949179796434"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="126.370691382524" distrib:units="mM" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="125.891998338454" distrib:valueUpper="155.949179796434"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="126.370691382524" distrib:units="mM" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -2914,7 +2914,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>REP_wi</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -2934,9 +2934,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(0.6856786877277283, 0.25941336941371795, 0.001, 5.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="0.001" distrib:valueUpper="3.30065042945875"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="4.43501801854792" distrib:units="dimensionless" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="0.001" distrib:valueUpper="3.30065042945875"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="4.43501801854792" distrib:units="dimensionless" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -2980,7 +2980,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>RET_f</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -3000,9 +3000,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(-7.328751462975325, 2.9744131918396355, 0.0001, 10.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="0.0001" distrib:valueUpper="0.2233514516357"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.640779563539574" distrib:units="dimensionless" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="dimensionless" distrib:type="confidenceInterval" distrib:valueLower="0.0001" distrib:valueUpper="0.2233514516357"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.640779563539574" distrib:units="dimensionless" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -3038,7 +3038,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>FAO_Vmax</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -3058,9 +3058,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(-0.7334235727602123, 0.02129632304490794, 0.0001, 1.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.450503488640614" distrib:valueUpper="0.489725912956762"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.0698873698324303" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.450503488640614" distrib:valueUpper="0.489725912956762"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.0698873698324303" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -3096,7 +3096,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>NEC_atp</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -3116,9 +3116,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(-2.968470258233188, 0.3262882355381349, 0.02, 0.5)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="0.028806940877378" distrib:valueUpper="0.103507362067211"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.170219403703034" distrib:units="mM" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="0.028806940877378" distrib:valueUpper="0.103507362067211"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.170219403703034" distrib:units="mM" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -3154,7 +3154,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>Ea</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -3174,9 +3174,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(11.3923150492227, 0.041113298024108944, 15000.0, 90000.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="J_per_mole" distrib:type="confidenceInterval" distrib:valueLower="81775.6225884167" distrib:valueUpper="90000"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="25411.7116838756" distrib:units="J_per_mole" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="J_per_mole" distrib:type="confidenceInterval" distrib:valueLower="81775.6225884167" distrib:valueUpper="90000"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="25411.7116838756" distrib:units="J_per_mole" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -3198,7 +3198,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit NMP_20261201_114311__1a3cb">
+          <distrib:uncertainty name="fit NMP_20261201_114311__1a3cb">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>NEC_tau</code> is the result of the fit <code>NMP_20261201_114311__1a3cb</code>, its uncertainty is the 1D cost scan without re-optimization of the fit.</p>
@@ -3218,9 +3218,9 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
 | distribution of the draws | <code>lognormal(3.4329543470127866, 0.07813488847349384, 5.0, 600.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="min" distrib:type="confidenceInterval" distrib:valueLower="26.0613069857519" distrib:valueUpper="35.4008155522138"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="25.7145926433049" distrib:units="min" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (1D cost scan without re-optimization)" distrib:units="min" distrib:type="confidenceInterval" distrib:valueLower="26.0613069857519" distrib:valueUpper="35.4008155522138"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="25.7145926433049" distrib:units="min" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -4797,135 +4797,135 @@ The injury of the reperfused signal in the hypoxic zones and of the warm ischemi
       </reaction>
     </listOfReactions>
     <comp:listOfPorts>
-      <comp:port metaid="position_port" sboTerm="SBO:0000599" comp:idRef="position" comp:id="position_port" comp:name="Port of position"/>
-      <comp:port metaid="Ka_hco3_port" sboTerm="SBO:0000599" comp:idRef="Ka_hco3" comp:id="Ka_hco3_port" comp:name="Port of Ka_hco3"/>
-      <comp:port metaid="k_co2_port" sboTerm="SBO:0000599" comp:idRef="k_co2" comp:id="k_co2_port" comp:name="Port of k_co2"/>
-      <comp:port metaid="GLCIM_Vmax_port" sboTerm="SBO:0000599" comp:idRef="GLCIM_Vmax" comp:id="GLCIM_Vmax_port" comp:name="Port of GLCIM_Vmax"/>
-      <comp:port metaid="GLCIM_Km_glc_port" sboTerm="SBO:0000599" comp:idRef="GLCIM_Km_glc" comp:id="GLCIM_Km_glc_port" comp:name="Port of GLCIM_Km_glc"/>
-      <comp:port metaid="LACEX_Vmax_port" sboTerm="SBO:0000599" comp:idRef="LACEX_Vmax" comp:id="LACEX_Vmax_port" comp:name="Port of LACEX_Vmax"/>
-      <comp:port metaid="LACEX_Km_lac_port" sboTerm="SBO:0000599" comp:idRef="LACEX_Km_lac" comp:id="LACEX_Km_lac_port" comp:name="Port of LACEX_Km_lac"/>
-      <comp:port metaid="LACEX_h_cell_port" sboTerm="SBO:0000599" comp:idRef="LACEX_h_cell" comp:id="LACEX_h_cell_port" comp:name="Port of LACEX_h_cell"/>
-      <comp:port metaid="GLGP_Vmax_port" sboTerm="SBO:0000599" comp:idRef="GLGP_Vmax" comp:id="GLGP_Vmax_port" comp:name="Port of GLGP_Vmax"/>
-      <comp:port metaid="GLGP_Km_glyc_port" sboTerm="SBO:0000599" comp:idRef="GLGP_Km_glyc" comp:id="GLGP_Km_glyc_port" comp:name="Port of GLGP_Km_glyc"/>
-      <comp:port metaid="GLC2PYR_Vmax_port" sboTerm="SBO:0000599" comp:idRef="GLC2PYR_Vmax" comp:id="GLC2PYR_Vmax_port" comp:name="Port of GLC2PYR_Vmax"/>
-      <comp:port metaid="GLC2PYR_Km_glc_port" sboTerm="SBO:0000599" comp:idRef="GLC2PYR_Km_glc" comp:id="GLC2PYR_Km_glc_port" comp:name="Port of GLC2PYR_Km_glc"/>
-      <comp:port metaid="GLC2PYR_Km_adp_port" sboTerm="SBO:0000599" comp:idRef="GLC2PYR_Km_adp" comp:id="GLC2PYR_Km_adp_port" comp:name="Port of GLC2PYR_Km_adp"/>
-      <comp:port metaid="GLC2PYR_Km_nad_port" sboTerm="SBO:0000599" comp:idRef="GLC2PYR_Km_nad" comp:id="GLC2PYR_Km_nad_port" comp:name="Port of GLC2PYR_Km_nad"/>
-      <comp:port metaid="GLC2PYR_Ki_atp_port" sboTerm="SBO:0000599" comp:idRef="GLC2PYR_Ki_atp" comp:id="GLC2PYR_Ki_atp_port" comp:name="Port of GLC2PYR_Ki_atp"/>
-      <comp:port metaid="GLC2PYR_n_atp_port" sboTerm="SBO:0000599" comp:idRef="GLC2PYR_n_atp" comp:id="GLC2PYR_n_atp_port" comp:name="Port of GLC2PYR_n_atp"/>
-      <comp:port metaid="LDH_Vmax_port" sboTerm="SBO:0000599" comp:idRef="LDH_Vmax" comp:id="LDH_Vmax_port" comp:name="Port of LDH_Vmax"/>
-      <comp:port metaid="LDH_Km_pyr_port" sboTerm="SBO:0000599" comp:idRef="LDH_Km_pyr" comp:id="LDH_Km_pyr_port" comp:name="Port of LDH_Km_pyr"/>
-      <comp:port metaid="LDH_Km_lac_port" sboTerm="SBO:0000599" comp:idRef="LDH_Km_lac" comp:id="LDH_Km_lac_port" comp:name="Port of LDH_Km_lac"/>
-      <comp:port metaid="LDH_Km_nadh_port" sboTerm="SBO:0000599" comp:idRef="LDH_Km_nadh" comp:id="LDH_Km_nadh_port" comp:name="Port of LDH_Km_nadh"/>
-      <comp:port metaid="LDH_Km_nad_port" sboTerm="SBO:0000599" comp:idRef="LDH_Km_nad" comp:id="LDH_Km_nad_port" comp:name="Port of LDH_Km_nad"/>
-      <comp:port metaid="LDH_Keq_port" sboTerm="SBO:0000599" comp:idRef="LDH_Keq" comp:id="LDH_Keq_port" comp:name="Port of LDH_Keq"/>
-      <comp:port metaid="ATPU_Vmax_port" sboTerm="SBO:0000599" comp:idRef="ATPU_Vmax" comp:id="ATPU_Vmax_port" comp:name="Port of ATPU_Vmax"/>
-      <comp:port metaid="ATPU_Km_atp_port" sboTerm="SBO:0000599" comp:idRef="ATPU_Km_atp" comp:id="ATPU_Km_atp_port" comp:name="Port of ATPU_Km_atp"/>
-      <comp:port metaid="TCA_Vmax_port" sboTerm="SBO:0000599" comp:idRef="TCA_Vmax" comp:id="TCA_Vmax_port" comp:name="Port of TCA_Vmax"/>
-      <comp:port metaid="TCA_Km_pyr_port" sboTerm="SBO:0000599" comp:idRef="TCA_Km_pyr" comp:id="TCA_Km_pyr_port" comp:name="Port of TCA_Km_pyr"/>
-      <comp:port metaid="TCA_Km_nad_port" sboTerm="SBO:0000599" comp:idRef="TCA_Km_nad" comp:id="TCA_Km_nad_port" comp:name="Port of TCA_Km_nad"/>
-      <comp:port metaid="OXPHOS_Vmax_port" sboTerm="SBO:0000599" comp:idRef="OXPHOS_Vmax" comp:id="OXPHOS_Vmax_port" comp:name="Port of OXPHOS_Vmax"/>
-      <comp:port metaid="OXPHOS_Km_nadh_port" sboTerm="SBO:0000599" comp:idRef="OXPHOS_Km_nadh" comp:id="OXPHOS_Km_nadh_port" comp:name="Port of OXPHOS_Km_nadh"/>
-      <comp:port metaid="OXPHOS_Km_o2_port" sboTerm="SBO:0000599" comp:idRef="OXPHOS_Km_o2" comp:id="OXPHOS_Km_o2_port" comp:name="Port of OXPHOS_Km_o2"/>
-      <comp:port metaid="OXPHOS_Km_adp_port" sboTerm="SBO:0000599" comp:idRef="OXPHOS_Km_adp" comp:id="OXPHOS_Km_adp_port" comp:name="Port of OXPHOS_Km_adp"/>
-      <comp:port metaid="ROSP_Vmax_port" sboTerm="SBO:0000599" comp:idRef="ROSP_Vmax" comp:id="ROSP_Vmax_port" comp:name="Port of ROSP_Vmax"/>
-      <comp:port metaid="ROSP_Km_nadh_port" sboTerm="SBO:0000599" comp:idRef="ROSP_Km_nadh" comp:id="ROSP_Km_nadh_port" comp:name="Port of ROSP_Km_nadh"/>
-      <comp:port metaid="ROSP_Km_o2_port" sboTerm="SBO:0000599" comp:idRef="ROSP_Km_o2" comp:id="ROSP_Km_o2_port" comp:name="Port of ROSP_Km_o2"/>
-      <comp:port metaid="ROSDETOX_k_port" sboTerm="SBO:0000599" comp:idRef="ROSDETOX_k" comp:id="ROSDETOX_k_port" comp:name="Port of ROSDETOX_k"/>
-      <comp:port metaid="ROSDETOX_Km_ros_port" sboTerm="SBO:0000599" comp:idRef="ROSDETOX_Km_ros" comp:id="ROSDETOX_Km_ros_port" comp:name="Port of ROSDETOX_Km_ros"/>
-      <comp:port metaid="GR_k_port" sboTerm="SBO:0000599" comp:idRef="GR_k" comp:id="GR_k_port" comp:name="Port of GR_k"/>
-      <comp:port metaid="GR_Km_nadph_port" sboTerm="SBO:0000599" comp:idRef="GR_Km_nadph" comp:id="GR_Km_nadph_port" comp:name="Port of GR_Km_nadph"/>
-      <comp:port metaid="PPP_Vmax_port" sboTerm="SBO:0000599" comp:idRef="PPP_Vmax" comp:id="PPP_Vmax_port" comp:name="Port of PPP_Vmax"/>
-      <comp:port metaid="PPP_Km_glc_port" sboTerm="SBO:0000599" comp:idRef="PPP_Km_glc" comp:id="PPP_Km_glc_port" comp:name="Port of PPP_Km_glc"/>
-      <comp:port metaid="PPP_Km_nadp_port" sboTerm="SBO:0000599" comp:idRef="PPP_Km_nadp" comp:id="PPP_Km_nadp_port" comp:name="Port of PPP_Km_nadp"/>
-      <comp:port metaid="NEC_k_port" sboTerm="SBO:0000599" comp:idRef="NEC_k" comp:id="NEC_k_port" comp:name="Port of NEC_k"/>
-      <comp:port metaid="PROTEINR_k_port" sboTerm="SBO:0000599" comp:idRef="PROTEINR_k" comp:id="PROTEINR_k_port" comp:name="Port of PROTEINR_k"/>
-      <comp:port metaid="KR_k_port" sboTerm="SBO:0000599" comp:idRef="KR_k" comp:id="KR_k_port" comp:name="Port of KR_k"/>
-      <comp:port metaid="ALT_content_port" sboTerm="SBO:0000599" comp:idRef="ALT_content" comp:id="ALT_content_port" comp:name="Port of ALT_content"/>
-      <comp:port metaid="AST_content_port" sboTerm="SBO:0000599" comp:idRef="AST_content" comp:id="AST_content_port" comp:name="Port of AST_content"/>
-      <comp:port metaid="LDH_content_port" sboTerm="SBO:0000599" comp:idRef="LDH_content" comp:id="LDH_content_port" comp:name="Port of LDH_content"/>
-      <comp:port metaid="K_content_port" sboTerm="SBO:0000599" comp:idRef="K_content" comp:id="K_content_port" comp:name="Port of K_content"/>
-      <comp:port metaid="BILE_Vmax_port" sboTerm="SBO:0000599" comp:idRef="BILE_Vmax" comp:id="BILE_Vmax_port" comp:name="Port of BILE_Vmax"/>
-      <comp:port metaid="BILE_Km_atp_port" sboTerm="SBO:0000599" comp:idRef="BILE_Km_atp" comp:id="BILE_Km_atp_port" comp:name="Port of BILE_Km_atp"/>
-      <comp:port metaid="f_alive_start_port" sboTerm="SBO:0000599" comp:idRef="f_alive_start" comp:id="f_alive_start_port" comp:name="Port of f_alive_start"/>
-      <comp:port metaid="glc_start_port" sboTerm="SBO:0000599" comp:idRef="glc_start" comp:id="glc_start_port" comp:name="Port of glc_start"/>
-      <comp:port metaid="glyc_start_port" sboTerm="SBO:0000599" comp:idRef="glyc_start" comp:id="glyc_start_port" comp:name="Port of glyc_start"/>
-      <comp:port metaid="o2_start_port" sboTerm="SBO:0000599" comp:idRef="o2_start" comp:id="o2_start_port" comp:name="Port of o2_start"/>
-      <comp:port metaid="pyr_start_port" sboTerm="SBO:0000599" comp:idRef="pyr_start" comp:id="pyr_start_port" comp:name="Port of pyr_start"/>
-      <comp:port metaid="lac_start_port" sboTerm="SBO:0000599" comp:idRef="lac_start" comp:id="lac_start_port" comp:name="Port of lac_start"/>
-      <comp:port metaid="atp_start_port" sboTerm="SBO:0000599" comp:idRef="atp_start" comp:id="atp_start_port" comp:name="Port of atp_start"/>
-      <comp:port metaid="adp_start_port" sboTerm="SBO:0000599" comp:idRef="adp_start" comp:id="adp_start_port" comp:name="Port of adp_start"/>
-      <comp:port metaid="nad_start_port" sboTerm="SBO:0000599" comp:idRef="nad_start" comp:id="nad_start_port" comp:name="Port of nad_start"/>
-      <comp:port metaid="nadh_start_port" sboTerm="SBO:0000599" comp:idRef="nadh_start" comp:id="nadh_start_port" comp:name="Port of nadh_start"/>
-      <comp:port metaid="nadp_start_port" sboTerm="SBO:0000599" comp:idRef="nadp_start" comp:id="nadp_start_port" comp:name="Port of nadp_start"/>
-      <comp:port metaid="nadph_start_port" sboTerm="SBO:0000599" comp:idRef="nadph_start" comp:id="nadph_start_port" comp:name="Port of nadph_start"/>
-      <comp:port metaid="ros_start_port" sboTerm="SBO:0000599" comp:idRef="ros_start" comp:id="ros_start_port" comp:name="Port of ros_start"/>
-      <comp:port metaid="gsh_start_port" sboTerm="SBO:0000599" comp:idRef="gsh_start" comp:id="gsh_start_port" comp:name="Port of gsh_start"/>
-      <comp:port metaid="gssg_start_port" sboTerm="SBO:0000599" comp:idRef="gssg_start" comp:id="gssg_start_port" comp:name="Port of gssg_start"/>
-      <comp:port metaid="temperature_port" sboTerm="SBO:0000599" comp:idRef="temperature" comp:id="temperature_port" comp:name="Port of temperature"/>
-      <comp:port metaid="T_ref_port" sboTerm="SBO:0000599" comp:idRef="T_ref" comp:id="T_ref_port" comp:name="Port of T_ref"/>
-      <comp:port metaid="R_gas_port" sboTerm="SBO:0000599" comp:idRef="R_gas" comp:id="R_gas_port" comp:name="Port of R_gas"/>
-      <comp:port metaid="HMGB1_content_port" sboTerm="SBO:0000599" comp:idRef="HMGB1_content" comp:id="HMGB1_content_port" comp:name="Port of HMGB1_content"/>
-      <comp:port metaid="HMGB1_area_port" sboTerm="SBO:0000599" comp:idRef="HMGB1_area" comp:id="HMGB1_area_port" comp:name="Port of HMGB1_area"/>
-      <comp:port metaid="HMGB1R_k_port" sboTerm="SBO:0000599" comp:idRef="HMGB1R_k" comp:id="HMGB1R_k_port" comp:name="Port of HMGB1R_k"/>
-      <comp:port metaid="HMGB1X_k_port" sboTerm="SBO:0000599" comp:idRef="HMGB1X_k" comp:id="HMGB1X_k_port" comp:name="Port of HMGB1X_k"/>
-      <comp:port metaid="DAMP_content_port" sboTerm="SBO:0000599" comp:idRef="DAMP_content" comp:id="DAMP_content_port" comp:name="Port of DAMP_content"/>
-      <comp:port metaid="HMGB1R_Km_ros_port" sboTerm="SBO:0000599" comp:idRef="HMGB1R_Km_ros" comp:id="HMGB1R_Km_ros_port" comp:name="Port of HMGB1R_Km_ros"/>
-      <comp:port metaid="DAMP_Km_port" sboTerm="SBO:0000599" comp:idRef="DAMP_Km" comp:id="DAMP_Km_port" comp:name="Port of DAMP_Km"/>
-      <comp:port metaid="ROSP_o2_port" sboTerm="SBO:0000599" comp:idRef="ROSP_o2" comp:id="ROSP_o2_port" comp:name="Port of ROSP_o2"/>
-      <comp:port metaid="ROSP_n_o2_port" sboTerm="SBO:0000599" comp:idRef="ROSP_n_o2" comp:id="ROSP_n_o2_port" comp:name="Port of ROSP_n_o2"/>
-      <comp:port metaid="Hb_T_port" sboTerm="SBO:0000599" comp:idRef="Hb_T" comp:id="Hb_T_port" comp:name="Port of Hb_T"/>
-      <comp:port metaid="HB_P50_port" sboTerm="SBO:0000599" comp:idRef="HB_P50" comp:id="HB_P50_port" comp:name="Port of HB_P50"/>
-      <comp:port metaid="HB_n_port" sboTerm="SBO:0000599" comp:idRef="HB_n" comp:id="HB_n_port" comp:name="Port of HB_n"/>
-      <comp:port metaid="HB_k_port" sboTerm="SBO:0000599" comp:idRef="HB_k" comp:id="HB_k_port" comp:name="Port of HB_k"/>
-      <comp:port metaid="PS_O2_port" sboTerm="SBO:0000599" comp:idRef="PS_O2" comp:id="PS_O2_port" comp:name="Port of PS_O2"/>
-      <comp:port metaid="PS_HB_port" sboTerm="SBO:0000599" comp:idRef="PS_HB" comp:id="PS_HB_port" comp:name="Port of PS_HB"/>
-      <comp:port metaid="NEC_f_sig_port" sboTerm="SBO:0000599" comp:idRef="NEC_f_sig" comp:id="NEC_f_sig_port" comp:name="Port of NEC_f_sig"/>
-      <comp:port metaid="K_O2_port" sboTerm="SBO:0000599" comp:idRef="K_O2" comp:id="K_O2_port" comp:name="Port of K_O2"/>
-      <comp:port metaid="k_D_O2_port" sboTerm="SBO:0000599" comp:idRef="k_D_O2" comp:id="k_D_O2_port" comp:name="Port of k_D_O2"/>
-      <comp:port metaid="WIT_port" sboTerm="SBO:0000599" comp:idRef="WIT" comp:id="WIT_port" comp:name="Port of WIT"/>
-      <comp:port metaid="f_bile_donor_port" sboTerm="SBO:0000599" comp:idRef="f_bile_donor" comp:id="f_bile_donor_port" comp:name="Port of f_bile_donor"/>
-      <comp:port metaid="f_nec_donor_port" sboTerm="SBO:0000599" comp:idRef="f_nec_donor" comp:id="f_nec_donor_port" comp:name="Port of f_nec_donor"/>
-      <comp:port metaid="WI_ref_port" sboTerm="SBO:0000599" comp:idRef="WI_ref" comp:id="WI_ref_port" comp:name="Port of WI_ref"/>
-      <comp:port metaid="WI_k_port" sboTerm="SBO:0000599" comp:idRef="WI_k" comp:id="WI_k_port" comp:name="Port of WI_k"/>
-      <comp:port metaid="WI_ox_port" sboTerm="SBO:0000599" comp:idRef="WI_ox" comp:id="WI_ox_port" comp:name="Port of WI_ox"/>
-      <comp:port metaid="WI_nec_port" sboTerm="SBO:0000599" comp:idRef="WI_nec" comp:id="WI_nec_port" comp:name="Port of WI_nec"/>
-      <comp:port metaid="tca_fresh_port" sboTerm="SBO:0000599" comp:idRef="tca_fresh" comp:id="tca_fresh_port" comp:name="Port of tca_fresh"/>
-      <comp:port metaid="NTCP_Vmax_port" sboTerm="SBO:0000599" comp:idRef="NTCP_Vmax" comp:id="NTCP_Vmax_port" comp:name="Port of NTCP_Vmax"/>
-      <comp:port metaid="NTCP_Km_port" sboTerm="SBO:0000599" comp:idRef="NTCP_Km" comp:id="NTCP_Km_port" comp:name="Port of NTCP_Km"/>
-      <comp:port metaid="BSEP_Vmax_port" sboTerm="SBO:0000599" comp:idRef="BSEP_Vmax" comp:id="BSEP_Vmax_port" comp:name="Port of BSEP_Vmax"/>
-      <comp:port metaid="BSEP_Km_port" sboTerm="SBO:0000599" comp:idRef="BSEP_Km" comp:id="BSEP_Km_port" comp:name="Port of BSEP_Km"/>
-      <comp:port metaid="BS_chol_port" sboTerm="SBO:0000599" comp:idRef="BS_chol" comp:id="BS_chol_port" comp:name="Port of BS_chol"/>
-      <comp:port metaid="BS_cell0_port" sboTerm="SBO:0000599" comp:idRef="BS_cell0" comp:id="BS_cell0_port" comp:name="Port of BS_cell0"/>
-      <comp:port metaid="REP_Vmax_port" sboTerm="SBO:0000599" comp:idRef="REP_Vmax" comp:id="REP_Vmax_port" comp:name="Port of REP_Vmax"/>
-      <comp:port metaid="REP_cap_port" sboTerm="SBO:0000599" comp:idRef="REP_cap" comp:id="REP_cap_port" comp:name="Port of REP_cap"/>
-      <comp:port metaid="REP_wi_port" sboTerm="SBO:0000599" comp:idRef="REP_wi" comp:id="REP_wi_port" comp:name="Port of REP_wi"/>
-      <comp:port metaid="SUC_wi_port" sboTerm="SBO:0000599" comp:idRef="SUC_wi" comp:id="SUC_wi_port" comp:name="Port of SUC_wi"/>
-      <comp:port metaid="SDH_k_port" sboTerm="SBO:0000599" comp:idRef="SDH_k" comp:id="SDH_k_port" comp:name="Port of SDH_k"/>
-      <comp:port metaid="RET_f_port" sboTerm="SBO:0000599" comp:idRef="RET_f" comp:id="RET_f_port" comp:name="Port of RET_f"/>
-      <comp:port metaid="FA_0_port" sboTerm="SBO:0000599" comp:idRef="FA_0" comp:id="FA_0_port" comp:name="Port of FA_0"/>
-      <comp:port metaid="FAO_Vmax_port" sboTerm="SBO:0000599" comp:idRef="FAO_Vmax" comp:id="FAO_Vmax_port" comp:name="Port of FAO_Vmax"/>
-      <comp:port metaid="FAO_Km_fa_port" sboTerm="SBO:0000599" comp:idRef="FAO_Km_fa" comp:id="FAO_Km_fa_port" comp:name="Port of FAO_Km_fa"/>
-      <comp:port metaid="NEC_atp_port" sboTerm="SBO:0000599" comp:idRef="NEC_atp" comp:id="NEC_atp_port" comp:name="Port of NEC_atp"/>
-      <comp:port metaid="NEC_n_atp_port" sboTerm="SBO:0000599" comp:idRef="NEC_n_atp" comp:id="NEC_n_atp_port" comp:name="Port of NEC_n_atp"/>
-      <comp:port metaid="Ea_port" sboTerm="SBO:0000599" comp:idRef="Ea" comp:id="Ea_port" comp:name="Port of Ea"/>
-      <comp:port metaid="NEC_tau_port" sboTerm="SBO:0000599" comp:idRef="NEC_tau" comp:id="NEC_tau_port" comp:name="Port of NEC_tau"/>
-      <comp:port metaid="f_D_o2_port" sboTerm="SBO:0000599" comp:idRef="f_D_o2" comp:id="f_D_o2_port" comp:name="Port of f_D_o2"/>
-      <comp:port metaid="s_wi_port" sboTerm="SBO:0000599" comp:idRef="s_wi" comp:id="s_wi_port" comp:name="Port of s_wi"/>
-      <comp:port metaid="Vext_port" sboTerm="SBO:0000599" comp:idRef="Vext" comp:id="Vext_port" comp:name="Port of Vext"/>
-      <comp:port metaid="Vli_port" sboTerm="SBO:0000599" comp:idRef="Vli" comp:id="Vli_port" comp:name="Port of Vli"/>
-      <comp:port metaid="glc_ext_port" sboTerm="SBO:0000599" comp:idRef="glc_ext" comp:id="glc_ext_port" comp:name="Port of glc_ext"/>
-      <comp:port metaid="o2_ext_port" sboTerm="SBO:0000599" comp:idRef="o2_ext" comp:id="o2_ext_port" comp:name="Port of o2_ext"/>
-      <comp:port metaid="lac_ext_port" sboTerm="SBO:0000599" comp:idRef="lac_ext" comp:id="lac_ext_port" comp:name="Port of lac_ext"/>
-      <comp:port metaid="co2_ext_port" sboTerm="SBO:0000599" comp:idRef="co2_ext" comp:id="co2_ext_port" comp:name="Port of co2_ext"/>
-      <comp:port metaid="hco3_ext_port" sboTerm="SBO:0000599" comp:idRef="hco3_ext" comp:id="hco3_ext_port" comp:name="Port of hco3_ext"/>
-      <comp:port metaid="h_ext_port" sboTerm="SBO:0000599" comp:idRef="h_ext" comp:id="h_ext_port" comp:name="Port of h_ext"/>
-      <comp:port metaid="k_ext_port" sboTerm="SBO:0000599" comp:idRef="k_ext" comp:id="k_ext_port" comp:name="Port of k_ext"/>
-      <comp:port metaid="alt_ext_port" sboTerm="SBO:0000599" comp:idRef="alt_ext" comp:id="alt_ext_port" comp:name="Port of alt_ext"/>
-      <comp:port metaid="ast_ext_port" sboTerm="SBO:0000599" comp:idRef="ast_ext" comp:id="ast_ext_port" comp:name="Port of ast_ext"/>
-      <comp:port metaid="ldh_ext_port" sboTerm="SBO:0000599" comp:idRef="ldh_ext" comp:id="ldh_ext_port" comp:name="Port of ldh_ext"/>
-      <comp:port metaid="damp_ext_port" sboTerm="SBO:0000599" comp:idRef="damp_ext" comp:id="damp_ext_port" comp:name="Port of damp_ext"/>
-      <comp:port metaid="tca_ext_port" sboTerm="SBO:0000599" comp:idRef="tca_ext" comp:id="tca_ext_port" comp:name="Port of tca_ext"/>
+      <comp:port metaid="position_port" sboTerm="SBO:0000599" id="position_port" name="Port of position" comp:idRef="position"/>
+      <comp:port metaid="Ka_hco3_port" sboTerm="SBO:0000599" id="Ka_hco3_port" name="Port of Ka_hco3" comp:idRef="Ka_hco3"/>
+      <comp:port metaid="k_co2_port" sboTerm="SBO:0000599" id="k_co2_port" name="Port of k_co2" comp:idRef="k_co2"/>
+      <comp:port metaid="GLCIM_Vmax_port" sboTerm="SBO:0000599" id="GLCIM_Vmax_port" name="Port of GLCIM_Vmax" comp:idRef="GLCIM_Vmax"/>
+      <comp:port metaid="GLCIM_Km_glc_port" sboTerm="SBO:0000599" id="GLCIM_Km_glc_port" name="Port of GLCIM_Km_glc" comp:idRef="GLCIM_Km_glc"/>
+      <comp:port metaid="LACEX_Vmax_port" sboTerm="SBO:0000599" id="LACEX_Vmax_port" name="Port of LACEX_Vmax" comp:idRef="LACEX_Vmax"/>
+      <comp:port metaid="LACEX_Km_lac_port" sboTerm="SBO:0000599" id="LACEX_Km_lac_port" name="Port of LACEX_Km_lac" comp:idRef="LACEX_Km_lac"/>
+      <comp:port metaid="LACEX_h_cell_port" sboTerm="SBO:0000599" id="LACEX_h_cell_port" name="Port of LACEX_h_cell" comp:idRef="LACEX_h_cell"/>
+      <comp:port metaid="GLGP_Vmax_port" sboTerm="SBO:0000599" id="GLGP_Vmax_port" name="Port of GLGP_Vmax" comp:idRef="GLGP_Vmax"/>
+      <comp:port metaid="GLGP_Km_glyc_port" sboTerm="SBO:0000599" id="GLGP_Km_glyc_port" name="Port of GLGP_Km_glyc" comp:idRef="GLGP_Km_glyc"/>
+      <comp:port metaid="GLC2PYR_Vmax_port" sboTerm="SBO:0000599" id="GLC2PYR_Vmax_port" name="Port of GLC2PYR_Vmax" comp:idRef="GLC2PYR_Vmax"/>
+      <comp:port metaid="GLC2PYR_Km_glc_port" sboTerm="SBO:0000599" id="GLC2PYR_Km_glc_port" name="Port of GLC2PYR_Km_glc" comp:idRef="GLC2PYR_Km_glc"/>
+      <comp:port metaid="GLC2PYR_Km_adp_port" sboTerm="SBO:0000599" id="GLC2PYR_Km_adp_port" name="Port of GLC2PYR_Km_adp" comp:idRef="GLC2PYR_Km_adp"/>
+      <comp:port metaid="GLC2PYR_Km_nad_port" sboTerm="SBO:0000599" id="GLC2PYR_Km_nad_port" name="Port of GLC2PYR_Km_nad" comp:idRef="GLC2PYR_Km_nad"/>
+      <comp:port metaid="GLC2PYR_Ki_atp_port" sboTerm="SBO:0000599" id="GLC2PYR_Ki_atp_port" name="Port of GLC2PYR_Ki_atp" comp:idRef="GLC2PYR_Ki_atp"/>
+      <comp:port metaid="GLC2PYR_n_atp_port" sboTerm="SBO:0000599" id="GLC2PYR_n_atp_port" name="Port of GLC2PYR_n_atp" comp:idRef="GLC2PYR_n_atp"/>
+      <comp:port metaid="LDH_Vmax_port" sboTerm="SBO:0000599" id="LDH_Vmax_port" name="Port of LDH_Vmax" comp:idRef="LDH_Vmax"/>
+      <comp:port metaid="LDH_Km_pyr_port" sboTerm="SBO:0000599" id="LDH_Km_pyr_port" name="Port of LDH_Km_pyr" comp:idRef="LDH_Km_pyr"/>
+      <comp:port metaid="LDH_Km_lac_port" sboTerm="SBO:0000599" id="LDH_Km_lac_port" name="Port of LDH_Km_lac" comp:idRef="LDH_Km_lac"/>
+      <comp:port metaid="LDH_Km_nadh_port" sboTerm="SBO:0000599" id="LDH_Km_nadh_port" name="Port of LDH_Km_nadh" comp:idRef="LDH_Km_nadh"/>
+      <comp:port metaid="LDH_Km_nad_port" sboTerm="SBO:0000599" id="LDH_Km_nad_port" name="Port of LDH_Km_nad" comp:idRef="LDH_Km_nad"/>
+      <comp:port metaid="LDH_Keq_port" sboTerm="SBO:0000599" id="LDH_Keq_port" name="Port of LDH_Keq" comp:idRef="LDH_Keq"/>
+      <comp:port metaid="ATPU_Vmax_port" sboTerm="SBO:0000599" id="ATPU_Vmax_port" name="Port of ATPU_Vmax" comp:idRef="ATPU_Vmax"/>
+      <comp:port metaid="ATPU_Km_atp_port" sboTerm="SBO:0000599" id="ATPU_Km_atp_port" name="Port of ATPU_Km_atp" comp:idRef="ATPU_Km_atp"/>
+      <comp:port metaid="TCA_Vmax_port" sboTerm="SBO:0000599" id="TCA_Vmax_port" name="Port of TCA_Vmax" comp:idRef="TCA_Vmax"/>
+      <comp:port metaid="TCA_Km_pyr_port" sboTerm="SBO:0000599" id="TCA_Km_pyr_port" name="Port of TCA_Km_pyr" comp:idRef="TCA_Km_pyr"/>
+      <comp:port metaid="TCA_Km_nad_port" sboTerm="SBO:0000599" id="TCA_Km_nad_port" name="Port of TCA_Km_nad" comp:idRef="TCA_Km_nad"/>
+      <comp:port metaid="OXPHOS_Vmax_port" sboTerm="SBO:0000599" id="OXPHOS_Vmax_port" name="Port of OXPHOS_Vmax" comp:idRef="OXPHOS_Vmax"/>
+      <comp:port metaid="OXPHOS_Km_nadh_port" sboTerm="SBO:0000599" id="OXPHOS_Km_nadh_port" name="Port of OXPHOS_Km_nadh" comp:idRef="OXPHOS_Km_nadh"/>
+      <comp:port metaid="OXPHOS_Km_o2_port" sboTerm="SBO:0000599" id="OXPHOS_Km_o2_port" name="Port of OXPHOS_Km_o2" comp:idRef="OXPHOS_Km_o2"/>
+      <comp:port metaid="OXPHOS_Km_adp_port" sboTerm="SBO:0000599" id="OXPHOS_Km_adp_port" name="Port of OXPHOS_Km_adp" comp:idRef="OXPHOS_Km_adp"/>
+      <comp:port metaid="ROSP_Vmax_port" sboTerm="SBO:0000599" id="ROSP_Vmax_port" name="Port of ROSP_Vmax" comp:idRef="ROSP_Vmax"/>
+      <comp:port metaid="ROSP_Km_nadh_port" sboTerm="SBO:0000599" id="ROSP_Km_nadh_port" name="Port of ROSP_Km_nadh" comp:idRef="ROSP_Km_nadh"/>
+      <comp:port metaid="ROSP_Km_o2_port" sboTerm="SBO:0000599" id="ROSP_Km_o2_port" name="Port of ROSP_Km_o2" comp:idRef="ROSP_Km_o2"/>
+      <comp:port metaid="ROSDETOX_k_port" sboTerm="SBO:0000599" id="ROSDETOX_k_port" name="Port of ROSDETOX_k" comp:idRef="ROSDETOX_k"/>
+      <comp:port metaid="ROSDETOX_Km_ros_port" sboTerm="SBO:0000599" id="ROSDETOX_Km_ros_port" name="Port of ROSDETOX_Km_ros" comp:idRef="ROSDETOX_Km_ros"/>
+      <comp:port metaid="GR_k_port" sboTerm="SBO:0000599" id="GR_k_port" name="Port of GR_k" comp:idRef="GR_k"/>
+      <comp:port metaid="GR_Km_nadph_port" sboTerm="SBO:0000599" id="GR_Km_nadph_port" name="Port of GR_Km_nadph" comp:idRef="GR_Km_nadph"/>
+      <comp:port metaid="PPP_Vmax_port" sboTerm="SBO:0000599" id="PPP_Vmax_port" name="Port of PPP_Vmax" comp:idRef="PPP_Vmax"/>
+      <comp:port metaid="PPP_Km_glc_port" sboTerm="SBO:0000599" id="PPP_Km_glc_port" name="Port of PPP_Km_glc" comp:idRef="PPP_Km_glc"/>
+      <comp:port metaid="PPP_Km_nadp_port" sboTerm="SBO:0000599" id="PPP_Km_nadp_port" name="Port of PPP_Km_nadp" comp:idRef="PPP_Km_nadp"/>
+      <comp:port metaid="NEC_k_port" sboTerm="SBO:0000599" id="NEC_k_port" name="Port of NEC_k" comp:idRef="NEC_k"/>
+      <comp:port metaid="PROTEINR_k_port" sboTerm="SBO:0000599" id="PROTEINR_k_port" name="Port of PROTEINR_k" comp:idRef="PROTEINR_k"/>
+      <comp:port metaid="KR_k_port" sboTerm="SBO:0000599" id="KR_k_port" name="Port of KR_k" comp:idRef="KR_k"/>
+      <comp:port metaid="ALT_content_port" sboTerm="SBO:0000599" id="ALT_content_port" name="Port of ALT_content" comp:idRef="ALT_content"/>
+      <comp:port metaid="AST_content_port" sboTerm="SBO:0000599" id="AST_content_port" name="Port of AST_content" comp:idRef="AST_content"/>
+      <comp:port metaid="LDH_content_port" sboTerm="SBO:0000599" id="LDH_content_port" name="Port of LDH_content" comp:idRef="LDH_content"/>
+      <comp:port metaid="K_content_port" sboTerm="SBO:0000599" id="K_content_port" name="Port of K_content" comp:idRef="K_content"/>
+      <comp:port metaid="BILE_Vmax_port" sboTerm="SBO:0000599" id="BILE_Vmax_port" name="Port of BILE_Vmax" comp:idRef="BILE_Vmax"/>
+      <comp:port metaid="BILE_Km_atp_port" sboTerm="SBO:0000599" id="BILE_Km_atp_port" name="Port of BILE_Km_atp" comp:idRef="BILE_Km_atp"/>
+      <comp:port metaid="f_alive_start_port" sboTerm="SBO:0000599" id="f_alive_start_port" name="Port of f_alive_start" comp:idRef="f_alive_start"/>
+      <comp:port metaid="glc_start_port" sboTerm="SBO:0000599" id="glc_start_port" name="Port of glc_start" comp:idRef="glc_start"/>
+      <comp:port metaid="glyc_start_port" sboTerm="SBO:0000599" id="glyc_start_port" name="Port of glyc_start" comp:idRef="glyc_start"/>
+      <comp:port metaid="o2_start_port" sboTerm="SBO:0000599" id="o2_start_port" name="Port of o2_start" comp:idRef="o2_start"/>
+      <comp:port metaid="pyr_start_port" sboTerm="SBO:0000599" id="pyr_start_port" name="Port of pyr_start" comp:idRef="pyr_start"/>
+      <comp:port metaid="lac_start_port" sboTerm="SBO:0000599" id="lac_start_port" name="Port of lac_start" comp:idRef="lac_start"/>
+      <comp:port metaid="atp_start_port" sboTerm="SBO:0000599" id="atp_start_port" name="Port of atp_start" comp:idRef="atp_start"/>
+      <comp:port metaid="adp_start_port" sboTerm="SBO:0000599" id="adp_start_port" name="Port of adp_start" comp:idRef="adp_start"/>
+      <comp:port metaid="nad_start_port" sboTerm="SBO:0000599" id="nad_start_port" name="Port of nad_start" comp:idRef="nad_start"/>
+      <comp:port metaid="nadh_start_port" sboTerm="SBO:0000599" id="nadh_start_port" name="Port of nadh_start" comp:idRef="nadh_start"/>
+      <comp:port metaid="nadp_start_port" sboTerm="SBO:0000599" id="nadp_start_port" name="Port of nadp_start" comp:idRef="nadp_start"/>
+      <comp:port metaid="nadph_start_port" sboTerm="SBO:0000599" id="nadph_start_port" name="Port of nadph_start" comp:idRef="nadph_start"/>
+      <comp:port metaid="ros_start_port" sboTerm="SBO:0000599" id="ros_start_port" name="Port of ros_start" comp:idRef="ros_start"/>
+      <comp:port metaid="gsh_start_port" sboTerm="SBO:0000599" id="gsh_start_port" name="Port of gsh_start" comp:idRef="gsh_start"/>
+      <comp:port metaid="gssg_start_port" sboTerm="SBO:0000599" id="gssg_start_port" name="Port of gssg_start" comp:idRef="gssg_start"/>
+      <comp:port metaid="temperature_port" sboTerm="SBO:0000599" id="temperature_port" name="Port of temperature" comp:idRef="temperature"/>
+      <comp:port metaid="T_ref_port" sboTerm="SBO:0000599" id="T_ref_port" name="Port of T_ref" comp:idRef="T_ref"/>
+      <comp:port metaid="R_gas_port" sboTerm="SBO:0000599" id="R_gas_port" name="Port of R_gas" comp:idRef="R_gas"/>
+      <comp:port metaid="HMGB1_content_port" sboTerm="SBO:0000599" id="HMGB1_content_port" name="Port of HMGB1_content" comp:idRef="HMGB1_content"/>
+      <comp:port metaid="HMGB1_area_port" sboTerm="SBO:0000599" id="HMGB1_area_port" name="Port of HMGB1_area" comp:idRef="HMGB1_area"/>
+      <comp:port metaid="HMGB1R_k_port" sboTerm="SBO:0000599" id="HMGB1R_k_port" name="Port of HMGB1R_k" comp:idRef="HMGB1R_k"/>
+      <comp:port metaid="HMGB1X_k_port" sboTerm="SBO:0000599" id="HMGB1X_k_port" name="Port of HMGB1X_k" comp:idRef="HMGB1X_k"/>
+      <comp:port metaid="DAMP_content_port" sboTerm="SBO:0000599" id="DAMP_content_port" name="Port of DAMP_content" comp:idRef="DAMP_content"/>
+      <comp:port metaid="HMGB1R_Km_ros_port" sboTerm="SBO:0000599" id="HMGB1R_Km_ros_port" name="Port of HMGB1R_Km_ros" comp:idRef="HMGB1R_Km_ros"/>
+      <comp:port metaid="DAMP_Km_port" sboTerm="SBO:0000599" id="DAMP_Km_port" name="Port of DAMP_Km" comp:idRef="DAMP_Km"/>
+      <comp:port metaid="ROSP_o2_port" sboTerm="SBO:0000599" id="ROSP_o2_port" name="Port of ROSP_o2" comp:idRef="ROSP_o2"/>
+      <comp:port metaid="ROSP_n_o2_port" sboTerm="SBO:0000599" id="ROSP_n_o2_port" name="Port of ROSP_n_o2" comp:idRef="ROSP_n_o2"/>
+      <comp:port metaid="Hb_T_port" sboTerm="SBO:0000599" id="Hb_T_port" name="Port of Hb_T" comp:idRef="Hb_T"/>
+      <comp:port metaid="HB_P50_port" sboTerm="SBO:0000599" id="HB_P50_port" name="Port of HB_P50" comp:idRef="HB_P50"/>
+      <comp:port metaid="HB_n_port" sboTerm="SBO:0000599" id="HB_n_port" name="Port of HB_n" comp:idRef="HB_n"/>
+      <comp:port metaid="HB_k_port" sboTerm="SBO:0000599" id="HB_k_port" name="Port of HB_k" comp:idRef="HB_k"/>
+      <comp:port metaid="PS_O2_port" sboTerm="SBO:0000599" id="PS_O2_port" name="Port of PS_O2" comp:idRef="PS_O2"/>
+      <comp:port metaid="PS_HB_port" sboTerm="SBO:0000599" id="PS_HB_port" name="Port of PS_HB" comp:idRef="PS_HB"/>
+      <comp:port metaid="NEC_f_sig_port" sboTerm="SBO:0000599" id="NEC_f_sig_port" name="Port of NEC_f_sig" comp:idRef="NEC_f_sig"/>
+      <comp:port metaid="K_O2_port" sboTerm="SBO:0000599" id="K_O2_port" name="Port of K_O2" comp:idRef="K_O2"/>
+      <comp:port metaid="k_D_O2_port" sboTerm="SBO:0000599" id="k_D_O2_port" name="Port of k_D_O2" comp:idRef="k_D_O2"/>
+      <comp:port metaid="WIT_port" sboTerm="SBO:0000599" id="WIT_port" name="Port of WIT" comp:idRef="WIT"/>
+      <comp:port metaid="f_bile_donor_port" sboTerm="SBO:0000599" id="f_bile_donor_port" name="Port of f_bile_donor" comp:idRef="f_bile_donor"/>
+      <comp:port metaid="f_nec_donor_port" sboTerm="SBO:0000599" id="f_nec_donor_port" name="Port of f_nec_donor" comp:idRef="f_nec_donor"/>
+      <comp:port metaid="WI_ref_port" sboTerm="SBO:0000599" id="WI_ref_port" name="Port of WI_ref" comp:idRef="WI_ref"/>
+      <comp:port metaid="WI_k_port" sboTerm="SBO:0000599" id="WI_k_port" name="Port of WI_k" comp:idRef="WI_k"/>
+      <comp:port metaid="WI_ox_port" sboTerm="SBO:0000599" id="WI_ox_port" name="Port of WI_ox" comp:idRef="WI_ox"/>
+      <comp:port metaid="WI_nec_port" sboTerm="SBO:0000599" id="WI_nec_port" name="Port of WI_nec" comp:idRef="WI_nec"/>
+      <comp:port metaid="tca_fresh_port" sboTerm="SBO:0000599" id="tca_fresh_port" name="Port of tca_fresh" comp:idRef="tca_fresh"/>
+      <comp:port metaid="NTCP_Vmax_port" sboTerm="SBO:0000599" id="NTCP_Vmax_port" name="Port of NTCP_Vmax" comp:idRef="NTCP_Vmax"/>
+      <comp:port metaid="NTCP_Km_port" sboTerm="SBO:0000599" id="NTCP_Km_port" name="Port of NTCP_Km" comp:idRef="NTCP_Km"/>
+      <comp:port metaid="BSEP_Vmax_port" sboTerm="SBO:0000599" id="BSEP_Vmax_port" name="Port of BSEP_Vmax" comp:idRef="BSEP_Vmax"/>
+      <comp:port metaid="BSEP_Km_port" sboTerm="SBO:0000599" id="BSEP_Km_port" name="Port of BSEP_Km" comp:idRef="BSEP_Km"/>
+      <comp:port metaid="BS_chol_port" sboTerm="SBO:0000599" id="BS_chol_port" name="Port of BS_chol" comp:idRef="BS_chol"/>
+      <comp:port metaid="BS_cell0_port" sboTerm="SBO:0000599" id="BS_cell0_port" name="Port of BS_cell0" comp:idRef="BS_cell0"/>
+      <comp:port metaid="REP_Vmax_port" sboTerm="SBO:0000599" id="REP_Vmax_port" name="Port of REP_Vmax" comp:idRef="REP_Vmax"/>
+      <comp:port metaid="REP_cap_port" sboTerm="SBO:0000599" id="REP_cap_port" name="Port of REP_cap" comp:idRef="REP_cap"/>
+      <comp:port metaid="REP_wi_port" sboTerm="SBO:0000599" id="REP_wi_port" name="Port of REP_wi" comp:idRef="REP_wi"/>
+      <comp:port metaid="SUC_wi_port" sboTerm="SBO:0000599" id="SUC_wi_port" name="Port of SUC_wi" comp:idRef="SUC_wi"/>
+      <comp:port metaid="SDH_k_port" sboTerm="SBO:0000599" id="SDH_k_port" name="Port of SDH_k" comp:idRef="SDH_k"/>
+      <comp:port metaid="RET_f_port" sboTerm="SBO:0000599" id="RET_f_port" name="Port of RET_f" comp:idRef="RET_f"/>
+      <comp:port metaid="FA_0_port" sboTerm="SBO:0000599" id="FA_0_port" name="Port of FA_0" comp:idRef="FA_0"/>
+      <comp:port metaid="FAO_Vmax_port" sboTerm="SBO:0000599" id="FAO_Vmax_port" name="Port of FAO_Vmax" comp:idRef="FAO_Vmax"/>
+      <comp:port metaid="FAO_Km_fa_port" sboTerm="SBO:0000599" id="FAO_Km_fa_port" name="Port of FAO_Km_fa" comp:idRef="FAO_Km_fa"/>
+      <comp:port metaid="NEC_atp_port" sboTerm="SBO:0000599" id="NEC_atp_port" name="Port of NEC_atp" comp:idRef="NEC_atp"/>
+      <comp:port metaid="NEC_n_atp_port" sboTerm="SBO:0000599" id="NEC_n_atp_port" name="Port of NEC_n_atp" comp:idRef="NEC_n_atp"/>
+      <comp:port metaid="Ea_port" sboTerm="SBO:0000599" id="Ea_port" name="Port of Ea" comp:idRef="Ea"/>
+      <comp:port metaid="NEC_tau_port" sboTerm="SBO:0000599" id="NEC_tau_port" name="Port of NEC_tau" comp:idRef="NEC_tau"/>
+      <comp:port metaid="f_D_o2_port" sboTerm="SBO:0000599" id="f_D_o2_port" name="Port of f_D_o2" comp:idRef="f_D_o2"/>
+      <comp:port metaid="s_wi_port" sboTerm="SBO:0000599" id="s_wi_port" name="Port of s_wi" comp:idRef="s_wi"/>
+      <comp:port metaid="Vext_port" sboTerm="SBO:0000599" id="Vext_port" name="Port of Vext" comp:idRef="Vext"/>
+      <comp:port metaid="Vli_port" sboTerm="SBO:0000599" id="Vli_port" name="Port of Vli" comp:idRef="Vli"/>
+      <comp:port metaid="glc_ext_port" sboTerm="SBO:0000599" id="glc_ext_port" name="Port of glc_ext" comp:idRef="glc_ext"/>
+      <comp:port metaid="o2_ext_port" sboTerm="SBO:0000599" id="o2_ext_port" name="Port of o2_ext" comp:idRef="o2_ext"/>
+      <comp:port metaid="lac_ext_port" sboTerm="SBO:0000599" id="lac_ext_port" name="Port of lac_ext" comp:idRef="lac_ext"/>
+      <comp:port metaid="co2_ext_port" sboTerm="SBO:0000599" id="co2_ext_port" name="Port of co2_ext" comp:idRef="co2_ext"/>
+      <comp:port metaid="hco3_ext_port" sboTerm="SBO:0000599" id="hco3_ext_port" name="Port of hco3_ext" comp:idRef="hco3_ext"/>
+      <comp:port metaid="h_ext_port" sboTerm="SBO:0000599" id="h_ext_port" name="Port of h_ext" comp:idRef="h_ext"/>
+      <comp:port metaid="k_ext_port" sboTerm="SBO:0000599" id="k_ext_port" name="Port of k_ext" comp:idRef="k_ext"/>
+      <comp:port metaid="alt_ext_port" sboTerm="SBO:0000599" id="alt_ext_port" name="Port of alt_ext" comp:idRef="alt_ext"/>
+      <comp:port metaid="ast_ext_port" sboTerm="SBO:0000599" id="ast_ext_port" name="Port of ast_ext" comp:idRef="ast_ext"/>
+      <comp:port metaid="ldh_ext_port" sboTerm="SBO:0000599" id="ldh_ext_port" name="Port of ldh_ext" comp:idRef="ldh_ext"/>
+      <comp:port metaid="damp_ext_port" sboTerm="SBO:0000599" id="damp_ext_port" name="Port of damp_ext" comp:idRef="damp_ext"/>
+      <comp:port metaid="tca_ext_port" sboTerm="SBO:0000599" id="tca_ext_port" name="Port of tca_ext" comp:idRef="tca_ext"/>
     </comp:listOfPorts>
   </model>
 </sbml>

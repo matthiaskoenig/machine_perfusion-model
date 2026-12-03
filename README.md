@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24763323.svg)](https://doi.org/10.5281/zenodo.24763323)
 [![Release](https://img.shields.io/github/v/release/matthiaskoenig/machine_perfusion-model)](https://github.com/matthiaskoenig/machine_perfusion-model/releases)
 [![Documentation](https://github.com/matthiaskoenig/machine_perfusion-model/actions/workflows/docs.yml/badge.svg)](https://matthiaskoenig.github.io/machine_perfusion-model/)
 [![CI](https://github.com/matthiaskoenig/machine_perfusion-model/actions/workflows/ci.yml/badge.svg)](https://github.com/matthiaskoenig/machine_perfusion-model/actions/workflows/ci.yml)
@@ -41,9 +42,7 @@ uv run --group simrun simrun submit specs/analysis.yaml --source model=. --local
 
 ## How to cite
 
-> König, M. (2026). *Rat liver in normothermic machine perfusion: a zonated model of function and injury*. Zenodo.
-
-The DOI follows with the Zenodo record of this first release.
+> König, M. (2026). *Rat liver in normothermic machine perfusion: a zonated model of function and injury*. Zenodo. https://doi.org/10.5281/zenodo.24763323
 
 ## License
 

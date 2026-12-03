@@ -34,8 +34,9 @@ MODEL_PATH = MODEL_BASE_PATH / "machine_perfusion_liver_flat.xml"
 DATA_PATH = MACHINE_PERFUSION_PATH / "data"
 
 #: the release settings of the model repository: its title, authors and DOI are
-#: what the app cites (`app.py`). The repository has no release yet, so it has
-#: no DOI. The author of the model is Matthias König; the experimenters of Jena
+#: what the app cites (`app.py`); the DOI is the concept DOI of Zenodo, which
+#: the first release (0.1.0) created. The author of the model is Matthias
+#: König; the experimenters of Jena
 #: University Hospital who generated the data are named in `data/README.md`
 RELEASE = PKPDReleaseSettings(
     title=(
@@ -43,7 +44,7 @@ RELEASE = PKPDReleaseSettings(
         " and injury"
     ),
     repository="matthiaskoenig/machine_perfusion-model",
-    doi=None,
+    doi="10.5281/zenodo.24763323",
     authors=(
         Author(
             "König, Matthias",
