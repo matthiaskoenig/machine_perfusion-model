@@ -1171,6 +1171,22 @@ def _carrier(model: Model, zones: list[str]) -> None:
             rule.value = f"{rule.value} + {' + '.join(uptakes)}"
 
 
+def _oxygen_start(model: Model) -> None:
+    """Start the oxygen of the cells at the equilibrium with the fresh perfusate.
+
+    The cells of every zone start at the partition of the oxygen of the fresh
+    perfusate, `o2_start = K_O2 * o2_fresh` (the start of the library, which the
+    liver holds once for its zones, as an initial assignment): the exchange
+    with the sinusoids (`O2IM`) starts at no gradient at every inflow pO2, so
+    the oxygen uptake starts without the spike of a fixed start of the cells
+    above (or, at 0 kPa, the negative uptake of a start below) the
+    equilibrium with the inflow.
+    """
+    model.assignments.append(
+        InitialAssignment(ids.start("o2"), f"K_O2 * {ids.fresh('o2')}", U.mM)
+    )
+
+
 def _shared(model: Model) -> None:
     """Add the ischemic injury and the observers of the oxygen and the ATP."""
     zones = sorted(
@@ -1259,11 +1275,12 @@ def _circuit(model: Model, values: Mapping[str, Value] | None = None) -> Model:
     """Add what the circuit and the zones hold of the mechanism, in place.
 
     The oxygen bound to the carrier at every site of the perfusate and its path
-    into the cells (`_carrier`), the ischemic injury and the observers of the
-    oxygen, the ATP and the bile (`_shared`, `_bile_rate`) and the positive area
-    of the nuclear HMGB1 of the thirds of the lobulus (`_means`), which reads
-    the HMGB1 of the cells of every zone (`hmgb1_z<k>_cell`, exposed by the
-    engine). The constants of the mechanism are the liver's, which replaces the
+    into the cells (`_carrier`), the start of the oxygen of the cells at the
+    equilibrium with the fresh perfusate (`_oxygen_start`), the ischemic injury
+    and the observers of the oxygen, the ATP and the bile (`_shared`,
+    `_bile_rate`) and the positive area of the nuclear HMGB1 of the thirds of
+    the lobulus (`_means`), which reads the HMGB1 of the cells of every zone
+    (`hmgb1_z<k>_cell`, exposed by the engine). The constants of the mechanism are the liver's, which replaces the
     port of every zone by its own, and the constants of the laws the mechanism
     replaces are gone (`GONE`).
 
@@ -1304,6 +1321,7 @@ def _circuit(model: Model, values: Mapping[str, Value] | None = None) -> Model:
         _MM_PER_MIN,
     ]
     _carrier(model, zones)
+    _oxygen_start(model)
     _shared(model)
     _bile_rate(model)
     _means(model, zones)

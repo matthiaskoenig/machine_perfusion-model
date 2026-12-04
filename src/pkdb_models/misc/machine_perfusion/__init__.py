@@ -99,7 +99,7 @@ MODEL = PKPDModel(
     fit_definitions=".fitting.fitting:FIT_DEFINITIONS",
     # the adopted fit in `models/output/fits`, whose values and uncertainty the
     # definition takes (`models/fits.py`)
-    fits=("NMP_20261201_114311__1a3cb",),
+    fits=("NMP_20261203_234348__f68f5",),
     # the analysis of the model from its adopted fit, `run_pipeline`
     pipeline=".pipeline:PIPELINE",
     # simulated on sbmlsim-core, which takes the sparse solver of CVODE (KLU)

@@ -692,15 +692,18 @@ def _data(curve: PanelCurve, series: Series, *, named: bool) -> tuple[PanelData,
 #: the band of every readout: the draws of the parameters the adopted fit
 #: estimated, which the SBML carries as their distributions, as in the hctz app;
 #: a draw is one run of the model at the knobs of the reader, so it is the
-#: uncertainty of the fit and no variability of the livers. A page asks for 4
-#: draws and at most 4, the most which answer every panel within half of the 8 s
-#: of a request of sbmlsim-web: a change of the scenario redraws the panels in
-#: 2.6 to 5.8 s (median 3.9 s) with 4 draws, 8.1 to 8.6 s with 8 and 8.5 to
-#: 14.2 s with 16 (sbmlsim-web 0.11.4 and sbmlsim-core 0.64.0, which queue the
-#: draws of a band, so no panel failed; plain headless Chrome on a desktop of 12
-#: cores under a load of 50 to 80, 2026-12-02; hctz asks for 16 and at most 64).
+#: uncertainty of the fit and no variability of the livers. A page asks for 8
+#: draws and at most 16: with 4 the 90 % band of the glucose, the bicarbonate,
+#: the pH and the lactate missed the nominal curve for up to 44 % of the 6 h
+#: (all 4 draws on one side), with 8 only the bile for 6 % of the time and the
+#: periportal HMGB1 do, which 64 draws leave outside as well (its draws are
+#: skewed, `HMGB1X_k` and `HMGB1R_Km_ros` lie at their bounds, see TODO.md). A change of the scenario
+#: redraws the panels in 3.8 to 4.5 s with 8 draws, 2.5 to 2.8 s with 4 and 4.8
+#: to 6.8 s with 16, the first load in 5.8 s (sbmlsim-web 0.14.1, sbmlsim-core
+#: 0.67.0, plain headless Chrome on a desktop of 12 cores under a load of 25 to
+#: 30, 2026-12-04; no panel failed; hctz asks for 16 and at most 64).
 #: The lobule map draws no band (a map runs no draws).
-UNCERTAINTY: Final = PanelUncertainty(draws=4, max_draws=4, level=0.9, seed=0)
+UNCERTAINTY: Final = PanelUncertainty(draws=8, max_draws=16, level=0.9, seed=0)
 
 
 def _factor(attribute: str) -> str:

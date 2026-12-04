@@ -3499,9 +3499,9 @@ model *machine_perfusion_liver()
   tca_fresh has mM;
   glc_start = 5;
   glc_start has mM;
-  glyc_start = 289.940704183874;
+  glyc_start = 291.972104569388;
   glyc_start has mM;
-  o2_start = 0.085;
+  o2_start = K_O2*o2_fresh;
   o2_start has mM;
   pyr_start = 0.8;
   pyr_start has mM;
@@ -3527,11 +3527,11 @@ model *machine_perfusion_liver()
   gssg_start has mM;
   K_content = 140;
   K_content has mM;
-  ALT_content = 1512.6686483253;
+  ALT_content = 1516.41272407661;
   ALT_content has mM;
-  AST_content = 2040.40217038217;
+  AST_content = 2047.26510124219;
   AST_content has mM;
-  LDH_content = 1834.19717547844;
+  LDH_content = 1847.11187644981;
   LDH_content has mM;
   BS_cell0 = 0.05;
   BS_cell0 has mM;
@@ -3549,7 +3549,7 @@ model *machine_perfusion_liver()
   R_gas has J_per_mole_K;
   f_T = exp((Ea/R_gas)*(1 dimensionless/(T_ref + 273.15 delta_degC) - 1 dimensionless/(T + 273.15 delta_degC)));
   f_T has dimensionless;
-  Ea = 88637.9211718717;
+  Ea = 88921.0936901496;
   Ea has J_per_mole;
   alpha_co2 = 0.2303;
   alpha_co2 has mM_per_kPa;
@@ -3571,7 +3571,7 @@ model *machine_perfusion_liver()
   co2_fresh has mM;
   Q_pump = 0.003;
   Q_pump has l_per_min;
-  k_oxy = 35.1789908104511;
+  k_oxy = 36.2527569846034;
   k_oxy has per_min;
   k_oxy_co2 = 2;
   k_oxy_co2 has per_min;
@@ -3623,7 +3623,7 @@ model *machine_perfusion_liver()
   position_z20 has dimensionless;
   V_li = M_li/rho_li;
   V_li has litre;
-  GLCIM_Vmax = 0.911564905554798;
+  GLCIM_Vmax = 0.966974187401089;
   GLCIM_Vmax has mmole_per_min_l;
   GLCIM_Km_glc = 0.1;
   GLCIM_Km_glc has mM;
@@ -3633,11 +3633,11 @@ model *machine_perfusion_liver()
   LACEX_Km_lac has mM;
   LACEX_h_cell = 6.30957e-05;
   LACEX_h_cell has mM;
-  GLGP_Vmax = 1.36191187860506;
+  GLGP_Vmax = 1.39850910424213;
   GLGP_Vmax has mmole_per_min_l;
   GLGP_Km_glyc = 10;
   GLGP_Km_glyc has mM;
-  GLC2PYR_Vmax = 6.04117325559272;
+  GLC2PYR_Vmax = 6.15403109488581;
   GLC2PYR_Vmax has mmole_per_min_l;
   GLC2PYR_Km_glc = 0.5;
   GLC2PYR_Km_glc has mM;
@@ -3645,7 +3645,7 @@ model *machine_perfusion_liver()
   GLC2PYR_Km_adp has mM;
   GLC2PYR_Km_nad = 0.01;
   GLC2PYR_Km_nad has mM;
-  GLC2PYR_Ki_atp = 0.34125425875737;
+  GLC2PYR_Ki_atp = 0.336601350464608;
   GLC2PYR_Ki_atp has mM;
   GLC2PYR_n_atp = 4;
   GLC2PYR_n_atp has dimensionless;
@@ -3661,7 +3661,7 @@ model *machine_perfusion_liver()
   LDH_Km_nad has mM;
   LDH_Keq = 1.5;
   LDH_Keq has dimensionless;
-  ATPU_Vmax = 19.4142662831868;
+  ATPU_Vmax = 19.4033997807196;
   ATPU_Vmax has mmole_per_min_l;
   ATPU_Km_atp = 0.01;
   ATPU_Km_atp has mM;
@@ -3679,7 +3679,7 @@ model *machine_perfusion_liver()
   OXPHOS_Km_o2 has mM;
   OXPHOS_Km_adp = 0.01;
   OXPHOS_Km_adp has mM;
-  ROSP_Vmax = 4.65121686639015;
+  ROSP_Vmax = 4.66500698556784;
   ROSP_Vmax has mmole_per_min_l;
   ROSP_Km_nadh = 0.01;
   ROSP_Km_nadh has mM;
@@ -3699,18 +3699,20 @@ model *machine_perfusion_liver()
   PPP_Km_glc has mM;
   PPP_Km_nadp = 0.01;
   PPP_Km_nadp has mM;
-  NEC_k = 0.00793466285977333;
+  NEC_k = 0.0076209386478597;
   NEC_k has per_min;
   PROTEINR_k = 0.2;
   PROTEINR_k has per_min;
   KR_k = 1;
   KR_k has per_min;
-  BILE_Vmax = 0.0057992956929991;
+  BILE_Vmax = 0.0059325525128687;
   BILE_Vmax has per_min;
-  BILE_Km_atp = 4.22688794038106;
+  BILE_Km_atp = 4.33684299135844;
   BILE_Km_atp has mM;
   f_alive_start = 1;
   f_alive_start has dimensionless;
+  K_O2 = 2.62;
+  K_O2 has dimensionless;
   a_alt = 1;
   a_alt has ukat_per_mmole;
   a_ast = 1;
@@ -3941,7 +3943,7 @@ model *machine_perfusion_liver()
   f_bile_donor has dimensionless;
   BS_chol = 0.0106;
   BS_chol has l_per_mmole;
-  BSEP_Vmax = 0.059455727268554;
+  BSEP_Vmax = 0.0594103424113933;
   BSEP_Vmax has mmole_per_min_l;
   BSEP_Km = 0.05;
   BSEP_Km has mM;
@@ -4004,65 +4006,63 @@ model *machine_perfusion_liver()
   HMGB1_content has mM;
   HMGB1_area = 0.2;
   HMGB1_area has dimensionless;
-  HMGB1R_k = 0.00255548526267063;
+  HMGB1R_k = 0.00255814501736783;
   HMGB1R_k has per_min;
-  HMGB1X_k = 1.07105874058503e-06;
+  HMGB1X_k = 1.07100723890047e-06;
   HMGB1X_k has per_min;
-  DAMP_content = 2.0770755189812;
+  DAMP_content = 2.11141174177798;
   DAMP_content has mM;
-  HMGB1R_Km_ros = 0.958828932417711;
+  HMGB1R_Km_ros = 0.955884637664208;
   HMGB1R_Km_ros has mM;
-  DAMP_Km = 0.00559495101964376;
+  DAMP_Km = 0.00559314420992636;
   DAMP_Km has mM;
-  ROSP_o2 = 0.134264767987442;
+  ROSP_o2 = 0.134056932105766;
   ROSP_o2 has mM;
   ROSP_n_o2 = 4;
   ROSP_n_o2 has dimensionless;
   HB_k = 1000;
   HB_k has per_min;
-  PS_O2 = 7.926144393547;
+  PS_O2 = 7.83408522734243;
   PS_O2 has per_min;
-  PS_HB = 1.28959397678222;
+  PS_HB = 1.29567184736913;
   PS_HB has per_min;
-  NEC_f_sig = 0.0159438952158833;
+  NEC_f_sig = 0.0159363871470167;
   NEC_f_sig has dimensionless;
-  K_O2 = 2.62;
-  K_O2 has dimensionless;
   k_D_O2 = 0.0225;
   k_D_O2 has per_K;
   f_nec_donor = 1;
   f_nec_donor has dimensionless;
   WI_ref = 60;
   WI_ref has min_unit;
-  WI_k = 0.00764635020081843;
+  WI_k = 0.00709833654832466;
   WI_k has per_min;
-  WI_ox = 0.979959547025;
+  WI_ox = 0.97996600081639;
   WI_ox has dimensionless;
-  WI_nec = 5.32684033886885e-05;
+  WI_nec = 4.82674210364521e-05;
   WI_nec has per_min;
   NTCP_Vmax = 1.81;
   NTCP_Vmax has mmole_per_min_l;
   NTCP_Km = 0.046;
   NTCP_Km has mM;
-  REP_Vmax = 16.2411476302621;
+  REP_Vmax = 16.9616184745821;
   REP_Vmax has mmole_per_min_l;
-  REP_cap = 138.998348724826;
+  REP_cap = 146.305294000966;
   REP_cap has mM;
-  REP_wi = 1.98511865411948;
+  REP_wi = 1.90775312438931;
   REP_wi has dimensionless;
   SDH_k = 0.5;
   SDH_k has per_min;
-  RET_f = 0.000656392606203048;
+  RET_f = 0.000656313568273889;
   RET_f has dimensionless;
-  FAO_Vmax = 0.480261960570243;
+  FAO_Vmax = 0.48288059596753;
   FAO_Vmax has mmole_per_min_l;
   FAO_Km_fa = 5;
   FAO_Km_fa has mM;
-  NEC_atp = 0.0513818512068217;
+  NEC_atp = 0.0513442116855562;
   NEC_atp has mM;
   NEC_n_atp = 4;
   NEC_n_atp has dimensionless;
-  NEC_tau = 30.9679979479811;
+  NEC_tau = 27.0379271733051;
   NEC_tau has min_unit;
   f_D_o2 has dimensionless;
   DO2 has mmole_per_min;
@@ -4377,15 +4377,15 @@ model *machine_perfusion_liver()
   const TCA_Vmax, TCA_Km_pyr, TCA_Km_nad, OXPHOS_Vmax, OXPHOS_Km_nadh, OXPHOS_Km_o2;
   const OXPHOS_Km_adp, ROSP_Vmax, ROSP_Km_nadh, ROSP_Km_o2, ROSDETOX_k, ROSDETOX_Km_ros;
   const GR_k, GR_Km_nadph, PPP_Vmax, PPP_Km_glc, PPP_Km_nadp, NEC_k, PROTEINR_k;
-  const KR_k, BILE_Vmax, BILE_Km_atp, f_alive_start, a_alt, a_ast, a_ldh;
+  const KR_k, BILE_Vmax, BILE_Km_atp, f_alive_start, K_O2, a_alt, a_ast, a_ldh;
   const f_bile_donor, BS_chol, BSEP_Vmax, BSEP_Km, HMGB1_content, HMGB1_area;
   const HMGB1R_k, HMGB1X_k, DAMP_content, HMGB1R_Km_ros, DAMP_Km, ROSP_o2;
-  const ROSP_n_o2, HB_k, PS_O2, PS_HB, NEC_f_sig, K_O2, k_D_O2, f_nec_donor;
-  const WI_ref, WI_k, WI_ox, WI_nec, NTCP_Vmax, NTCP_Km, REP_Vmax, REP_cap;
-  const REP_wi, SDH_k, RET_f, FAO_Vmax, FAO_Km_fa, NEC_atp, NEC_n_atp, NEC_tau;
-  const M01__f_T, M02__f_T, M03__f_T, M04__f_T, M05__f_T, M06__f_T, M07__f_T;
-  const M08__f_T, M09__f_T, M10__f_T, M11__f_T, M12__f_T, M13__f_T, M14__f_T;
-  const M15__f_T, M16__f_T, M17__f_T, M18__f_T, M19__f_T, M20__f_T;
+  const ROSP_n_o2, HB_k, PS_O2, PS_HB, NEC_f_sig, k_D_O2, f_nec_donor, WI_ref;
+  const WI_k, WI_ox, WI_nec, NTCP_Vmax, NTCP_Km, REP_Vmax, REP_cap, REP_wi;
+  const SDH_k, RET_f, FAO_Vmax, FAO_Km_fa, NEC_atp, NEC_n_atp, NEC_tau, M01__f_T;
+  const M02__f_T, M03__f_T, M04__f_T, M05__f_T, M06__f_T, M07__f_T, M08__f_T;
+  const M09__f_T, M10__f_T, M11__f_T, M12__f_T, M13__f_T, M14__f_T, M15__f_T;
+  const M16__f_T, M17__f_T, M18__f_T, M19__f_T, M20__f_T;
 
   // Unit definitions:
   unit J_per_mole = joule / mole;
@@ -5489,6 +5489,7 @@ model *machine_perfusion_liver()
   BILE_Vmax is "maximal bile secretion per volume of cells";
   BILE_Km_atp is "Km ATP of the bile secretion";
   f_alive_start is "living fraction of the cells at the start";
+  K_O2 is "partition of oxygen between cells and plasma";
   a_alt is "specific activity of ALT";
   a_ast is "specific activity of AST";
   a_ldh is "specific activity of LDH";
@@ -5784,7 +5785,6 @@ model *machine_perfusion_liver()
   PS_O2 is "permeability of the exchange of oxygen between sinusoid and cells";
   PS_HB is "permeability of the uptake of the oxygen of the carrier";
   NEC_f_sig is "trigger of necrosis by the signal alone";
-  K_O2 is "partition of oxygen between cells and plasma";
   k_D_O2 is "temperature coefficient of the diffusion of oxygen";
   f_nec_donor is "factor of the donor on the rate of the necrosis (NEC_k)";
   WI_ref is "warm ischemia time of the full ischemic injury";
@@ -7952,6 +7952,7 @@ model *machine_perfusion_liver()
   BILE_Vmax.sboTerm = 9
   BILE_Km_atp.sboTerm = 27
   f_alive_start.sboTerm = 2
+  K_O2.sboTerm = 2
   a_alt.sboTerm = 558
   a_ast.sboTerm = 558
   a_ldh.sboTerm = 558
@@ -8247,7 +8248,6 @@ model *machine_perfusion_liver()
   PS_O2.sboTerm = 9
   PS_HB.sboTerm = 2
   NEC_f_sig.sboTerm = 2
-  K_O2.sboTerm = 2
   k_D_O2.sboTerm = 2
   f_nec_donor.sboTerm = 2
   WI_ref.sboTerm = 2
@@ -10179,8 +10179,8 @@ model *machine_perfusion_liver()
 
   model hasTaxon "https://identifiers.org/taxonomy:10116"
   model hasProperty "https://identifiers.org/mamo:MAMO_0000046"
-  model created "2026-12-03T15:42:44Z"
-  model modified "2026-12-03T15:42:44Z"
+  model created "2026-12-04T02:46:18Z"
+  model modified "2026-12-04T02:46:18Z"
   model creator1.givenName "Matthias"
   model creator1.familyName "König"
   model creator1.organization "University of Lübeck, Lübeck, Germany; University Hospital Schleswig-Holstein, Campus Lübeck, First Department of Medicine, Lübeck, Germany; Humboldt-Universität zu Berlin, Faculty of Life Sciences, Department of Biology, Institute of Theoretical Biology, Berlin, Germany"
@@ -11432,6 +11432,14 @@ Source:
 
 - Choice of a library of pkpdsim (PBPK or machine perfusion), not a value of the literature; the notes of the value give the reasoning.
 ```
+  K_O2 notes ```
+the partition coefficient of oxygen between liver cells and plasma of the perfused
+rat liver, Kassissia 1992 (PMID 1505920)
+
+Source:
+
+- Choice of a library of pkpdsim (PBPK or machine perfusion), not a value of the literature; the notes of the value give the reasoning.
+```
   a_alt notes ```
 PLACEHOLDER: no activity but a scale which the fit absorbs into the enzyme content;
 no specific activity of rat ALT (kcat or U/mg of the purified enzyme at 37 C) was
@@ -11574,14 +11582,6 @@ Fitted value.
 Fitted (fit NMP); its interval is a 1D cost scan without re-optimization.
 
 Fitted value.
-```
-  K_O2 notes ```
-the partition coefficient of oxygen between liver cells and plasma of the perfused
-rat liver, Kassissia 1992 (PMID 1505920)
-
-Source:
-
-- Choice of a library of pkpdsim (PBPK or machine perfusion), not a value of the literature; the notes of the value give the reasoning.
 ```
   k_D_O2 notes ```
 the oxygen diffusion coefficient of tissue rises by 2.0 to 2.5 %/K between 20 and
@@ -11727,215 +11727,215 @@ the gas side is the parameter pCO2_gas.
   BUF_z20 notes "H+ + HCO3- <-> CO2 + H2O, at the rate of the hydration of CO2."
 
   // Uncertainty parameters:
-  glyc_start.confidenceInterval = {164.137207753951, 700}
+  glyc_start.confidenceInterval = {167.73419698494, 700}
   glyc_start.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  glyc_start.standardError = 112.716618282351
+  glyc_start.standardError = 108.786960968443
   glyc_start.standardError is "standard error (Fisher information)"
-  glyc_start.distribution = lognormal(5.66967643374255, 0.290298050138838, 20, 700)
+  glyc_start.distribution = lognormal(5.67665826540816, 0.282799941284153, 20, 700)
   glyc_start.distribution is "distribution of the draws"
-  ALT_content.confidenceInterval = {1323.47682477442, 1706.44970113975}
+  ALT_content.confidenceInterval = {1323.20871085746, 1708.97737189244}
   ALT_content.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  ALT_content.standardError = 166.036432649711
+  ALT_content.standardError = 167.210318567235
   ALT_content.standardError is "standard error (Fisher information)"
-  ALT_content.distribution = lognormal(7.32163068671399, 0.0648360847688976, 10, 1000000)
+  ALT_content.distribution = lognormal(7.32410277458337, 0.0652653663711404, 10, 1000000)
   ALT_content.distribution is "distribution of the draws"
-  AST_content.confidenceInterval = {1638.00999224546, 2453.46529027231}
+  AST_content.confidenceInterval = {1636.27901056534, 2457.06257486627}
   AST_content.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  AST_content.standardError = 288.383893522237
+  AST_content.standardError = 289.963557999172
   AST_content.standardError is "standard error (Fisher information)"
-  AST_content.distribution = lognormal(7.62090220975247, 0.10306805301644, 10, 1000000)
+  AST_content.distribution = lognormal(7.62426008447781, 0.103711546850519, 10, 1000000)
   AST_content.distribution is "distribution of the draws"
-  LDH_content.confidenceInterval = {1369.45694884816, 2318.78446347049}
+  LDH_content.confidenceInterval = {1368.7377191102, 2324.55000447183}
   LDH_content.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  LDH_content.standardError = 304.536421371544
+  LDH_content.standardError = 305.778229752945
   LDH_content.standardError is "standard error (Fisher information)"
-  LDH_content.distribution = lognormal(7.5143621582035, 0.134346559634202, 10, 1000000)
+  LDH_content.distribution = lognormal(7.52137855034632, 0.135114097967598, 10, 1000000)
   LDH_content.distribution is "distribution of the draws"
-  Ea.confidenceInterval = {81775.6225884167, 90000}
+  Ea.confidenceInterval = {81796.8847077637, 90000}
   Ea.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  Ea.standardError = 25411.7116838756
+  Ea.standardError = 23937.0817107124
   Ea.standardError is "standard error (Fisher information)"
-  Ea.distribution = lognormal(11.3923150492227, 0.0411132980241089, 15000, 90000)
+  Ea.distribution = lognormal(11.3955046677118, 0.0426080431895929, 15000, 90000)
   Ea.distribution is "distribution of the draws"
-  k_oxy.confidenceInterval = {28.3144608588277, 42.7407025982729}
+  k_oxy.confidenceInterval = {29.6010327094318, 45.5970749974669}
   k_oxy.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  k_oxy.standardError = 15.2418713866929
+  k_oxy.standardError = 16.4679633099035
   k_oxy.standardError is "standard error (Fisher information)"
-  k_oxy.distribution = lognormal(3.56044905244119, 0.105047601217326, 0.1, 10000)
+  k_oxy.distribution = lognormal(3.59051543315635, 0.110214861988497, 0.1, 10000)
   k_oxy.distribution is "distribution of the draws"
-  GLCIM_Vmax.confidenceInterval = {0.229490725189859, 1000}
+  GLCIM_Vmax.confidenceInterval = {0.235832619612435, 1000}
   GLCIM_Vmax.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  GLCIM_Vmax.standardError = 1.26011981564867
+  GLCIM_Vmax.standardError = 1.3247318932064
   GLCIM_Vmax.standardError is "standard error (Fisher information)"
-  GLCIM_Vmax.distribution = lognormal(-0.0925924799879067, 0.703737514722764, 0.1, 1000)
+  GLCIM_Vmax.distribution = lognormal(-0.0335834773689992, 0.719936436728929, 0.1, 1000)
   GLCIM_Vmax.distribution is "distribution of the draws"
-  GLGP_Vmax.confidenceInterval = {0.678832308667911, 10}
+  GLGP_Vmax.confidenceInterval = {0.693266723215209, 10}
   GLGP_Vmax.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  GLGP_Vmax.standardError = 1.72861152459517
+  GLGP_Vmax.standardError = 1.72318506478506
   GLGP_Vmax.standardError is "standard error (Fisher information)"
-  GLGP_Vmax.distribution = lognormal(0.308889505637901, 0.355246658175137, 0.02, 10)
+  GLGP_Vmax.distribution = lognormal(0.335406743643786, 0.358040872707333, 0.02, 10)
   GLGP_Vmax.distribution is "distribution of the draws"
-  GLC2PYR_Vmax.confidenceInterval = {4.47846770831422, 7.69565146663451}
+  GLC2PYR_Vmax.confidenceInterval = {4.59031073801996, 7.69123581378894}
   GLC2PYR_Vmax.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  GLC2PYR_Vmax.standardError = 5.89169085952397
+  GLC2PYR_Vmax.standardError = 6.04385859908467
   GLC2PYR_Vmax.standardError is "standard error (Fisher information)"
-  GLC2PYR_Vmax.distribution = lognormal(1.79859824069779, 0.138108268948146, 0.02, 20)
+  GLC2PYR_Vmax.distribution = lognormal(1.81710732967971, 0.13166919340993, 0.02, 20)
   GLC2PYR_Vmax.distribution is "distribution of the draws"
-  GLC2PYR_Ki_atp.confidenceInterval = {0.293144360894146, 0.390899999663819}
+  GLC2PYR_Ki_atp.confidenceInterval = {0.289781360730423, 0.387175883252179}
   GLC2PYR_Ki_atp.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  GLC2PYR_Ki_atp.standardError = 0.108022142117682
+  GLC2PYR_Ki_atp.standardError = 0.106982661497662
   GLC2PYR_Ki_atp.standardError is "standard error (Fisher information)"
-  GLC2PYR_Ki_atp.distribution = lognormal(-1.07512745268576, 0.0734162941847066, 0.15, 15)
+  GLC2PYR_Ki_atp.distribution = lognormal(-1.088855985158, 0.0739177762043705, 0.15, 15)
   GLC2PYR_Ki_atp.distribution is "distribution of the draws"
-  ATPU_Vmax.confidenceInterval = {19.312821016751, 19.6847373834976}
+  ATPU_Vmax.confidenceInterval = {19.2971151536807, 19.6464525333904}
   ATPU_Vmax.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  ATPU_Vmax.standardError = 0.906345478143225
+  ATPU_Vmax.standardError = 0.883185246941445
   ATPU_Vmax.standardError is "standard error (Fisher information)"
-  ATPU_Vmax.distribution = lognormal(2.96600817123526, 0.00486600946899008, 0.05, 100)
+  ATPU_Vmax.distribution = lognormal(2.96544829714426, 0.00457691535940707, 0.05, 100)
   ATPU_Vmax.distribution is "distribution of the draws"
-  ROSP_Vmax.confidenceInterval = {2.61966436137057, 5}
+  ROSP_Vmax.confidenceInterval = {2.71627456463633, 5}
   ROSP_Vmax.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  ROSP_Vmax.standardError = 13.7565653779136
+  ROSP_Vmax.standardError = 14.2627069145761
   ROSP_Vmax.standardError is "standard error (Fisher information)"
-  ROSP_Vmax.distribution = lognormal(1.53712887706077, 0.292904705581065, 0.001, 5)
+  ROSP_Vmax.distribution = lognormal(1.54008933174038, 0.275937741649478, 0.001, 5)
   ROSP_Vmax.distribution is "distribution of the draws"
-  NEC_k.confidenceInterval = {0.00754969204202416, 0.00831541260772041}
+  NEC_k.confidenceInterval = {0.00724957331387361, 0.00797583152987324}
   NEC_k.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  NEC_k.standardError = 0.00285669904315875
+  NEC_k.standardError = 0.00274343790896411
   NEC_k.standardError is "standard error (Fisher information)"
-  NEC_k.distribution = lognormal(-4.83651441364762, 0.0246443202471198, 0.001, 1)
+  NEC_k.distribution = lognormal(-4.87685573473606, 0.0243558803073553, 0.001, 1)
   NEC_k.distribution is "distribution of the draws"
-  BILE_Vmax.confidenceInterval = {0.00532169898790346, 0.00626608488151379}
+  BILE_Vmax.confidenceInterval = {0.00544662166143317, 0.0064202301220719}
   BILE_Vmax.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  BILE_Vmax.standardError = 0.00456146169891238
+  BILE_Vmax.standardError = 0.00469918613912803
   BILE_Vmax.standardError is "standard error (Fisher information)"
-  BILE_Vmax.distribution = lognormal(-5.15001880104479, 0.0416740126585005, 7.66e-6, 0.0766)
+  BILE_Vmax.distribution = lognormal(-5.12730071796682, 0.0419544504596357, 7.66e-6, 0.0766)
   BILE_Vmax.distribution is "distribution of the draws"
-  BILE_Km_atp.confidenceInterval = {3.77387272918926, 4.7950642866407}
+  BILE_Km_atp.confidenceInterval = {3.8641166260196, 4.91116892799899}
   BILE_Km_atp.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  BILE_Km_atp.standardError = 4.83509574672087
+  BILE_Km_atp.standardError = 4.94838149404691
   BILE_Km_atp.standardError is "standard error (Fisher information)"
-  BILE_Km_atp.distribution = lognormal(1.44146601079583, 0.0610943348520514, 0.01, 30)
+  BILE_Km_atp.distribution = lognormal(1.46714666206705, 0.0611692070943365, 0.01, 30)
   BILE_Km_atp.distribution is "distribution of the draws"
   BSEP_Vmax.confidenceInterval = {0.05, 3}
   BSEP_Vmax.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  BSEP_Vmax.standardError = 0.316697227534767
+  BSEP_Vmax.standardError = 0.316393737709359
   BSEP_Vmax.standardError is "standard error (Fisher information)"
   BSEP_Vmax.distribution = uniform(0.05, 3)
   BSEP_Vmax.distribution is "distribution of the draws"
-  HMGB1R_k.confidenceInterval = {0.00207305411177225, 0.00312234961433923}
+  HMGB1R_k.confidenceInterval = {0.00206941643161375, 0.00312482058158586}
   HMGB1R_k.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  HMGB1R_k.standardError = 0.000338421096303792
+  HMGB1R_k.standardError = 0.000337509769829846
   HMGB1R_k.standardError is "standard error (Fisher information)"
-  HMGB1R_k.distribution = lognormal(-5.96951314667899, 0.104482242253487, 0.0001, 1)
+  HMGB1R_k.distribution = lognormal(-5.9684728857327, 0.105132089278654, 0.0001, 1)
   HMGB1R_k.distribution is "distribution of the draws"
   HMGB1X_k.confidenceInterval = {1e-06, 1}
   HMGB1X_k.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  HMGB1X_k.standardError = 4.79236080022782e-05
+  HMGB1X_k.standardError = 5.75488433060455e-05
   HMGB1X_k.standardError is "standard error (Fisher information)"
   HMGB1X_k.distribution = uniform(1e-6, 1)
   HMGB1X_k.distribution is "distribution of the draws"
-  DAMP_content.confidenceInterval = {1.96202548114032, 2.19046570426162}
+  DAMP_content.confidenceInterval = {1.99472966760208, 2.22336348744051}
   DAMP_content.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  DAMP_content.standardError = 30.9663542999325
+  DAMP_content.standardError = 20.0864439301229
   DAMP_content.standardError is "standard error (Fisher information)"
-  DAMP_content.distribution = lognormal(0.730960903877275, 0.0280966446449505, 0.001, 100)
+  DAMP_content.distribution = lognormal(0.747356795691828, 0.027682293754246, 0.001, 100)
   DAMP_content.distribution is "distribution of the draws"
-  HMGB1R_Km_ros.confidenceInterval = {0.235937254778851, 1}
+  HMGB1R_Km_ros.confidenceInterval = {0.234310568838492, 1}
   HMGB1R_Km_ros.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  HMGB1R_Km_ros.standardError = 6.55175477219325
+  HMGB1R_Km_ros.standardError = 10.4197496044575
   HMGB1R_Km_ros.standardError is "standard error (Fisher information)"
-  HMGB1R_Km_ros.distribution = lognormal(-0.0420426012224996, 0.715394154548097, 0.001, 1)
+  HMGB1R_Km_ros.distribution = lognormal(-0.0451180451115396, 0.717354906681424, 0.001, 1)
   HMGB1R_Km_ros.distribution is "distribution of the draws"
-  DAMP_Km.confidenceInterval = {0.00530553073201045, 0.00592300016657088}
+  DAMP_Km.confidenceInterval = {0.00531169973070148, 0.00592027315046992}
   DAMP_Km.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  DAMP_Km.standardError = 0.0825896814046956
+  DAMP_Km.standardError = 0.0537192072858189
   DAMP_Km.standardError is "standard error (Fisher information)"
-  DAMP_Km.distribution = lognormal(-5.1858906915651, 0.0280855402164907, 1e-5, 0.2)
+  DAMP_Km.distribution = lognormal(-5.18621367947252, 0.0276716064663934, 1e-5, 0.2)
   DAMP_Km.distribution is "distribution of the draws"
-  ROSP_o2.confidenceInterval = {0.13, 0.189601133222055}
+  ROSP_o2.confidenceInterval = {0.13, 0.188501455775959}
   ROSP_o2.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  ROSP_o2.standardError = 0.253593189913847
+  ROSP_o2.standardError = 0.407244272786111
   ROSP_o2.standardError is "standard error (Fisher information)"
-  ROSP_o2.distribution = lognormal(-2.00794154801227, 0.176079172099558, 0.13, 0.39)
+  ROSP_o2.distribution = lognormal(-2.00949070280049, 0.173901743253697, 0.13, 0.39)
   ROSP_o2.distribution is "distribution of the draws"
-  PS_O2.confidenceInterval = {7.40930550513383, 8.35172642833633}
+  PS_O2.confidenceInterval = {7.38521781728631, 8.27860330920176}
   PS_O2.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  PS_O2.standardError = 1.39219253918576
+  PS_O2.standardError = 1.41365090491602
   PS_O2.standardError is "standard error (Fisher information)"
-  PS_O2.distribution = lognormal(2.07016671230947, 0.0305443277040347, 1, 2000)
+  PS_O2.distribution = lognormal(2.05848411434484, 0.029131622443781, 1, 2000)
   PS_O2.distribution is "distribution of the draws"
-  PS_HB.confidenceInterval = {1.09969609018323, 1.6379307031135}
+  PS_HB.confidenceInterval = {1.10315061226912, 1.65311692255023}
   PS_HB.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  PS_HB.standardError = 0.227536318695833
+  PS_HB.standardError = 0.220094076549837
   PS_HB.standardError is "standard error (Fisher information)"
-  PS_HB.distribution = lognormal(0.254327422150003, 0.101634474385005, 1, 5000)
+  PS_HB.distribution = lognormal(0.259029361678001, 0.103188699966471, 1, 5000)
   PS_HB.distribution is "distribution of the draws"
-  NEC_f_sig.confidenceInterval = {0.001, 0.072913066933861}
+  NEC_f_sig.confidenceInterval = {0.001, 0.0717327586011132}
   NEC_f_sig.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  NEC_f_sig.standardError = 0.165458450212555
+  NEC_f_sig.standardError = 0.163993667624
   NEC_f_sig.standardError is "standard error (Fisher information)"
-  NEC_f_sig.distribution = lognormal(-4.13867926810256, 0.775622342399299, 0.001, 1)
+  NEC_f_sig.distribution = lognormal(-4.13915028457099, 0.767535804216848, 0.001, 1)
   NEC_f_sig.distribution is "distribution of the draws"
-  WI_k.confidenceInterval = {0.00447968544224096, 0.0117720692970326}
+  WI_k.confidenceInterval = {0.0042741052365651, 0.0111836603579079}
   WI_k.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  WI_k.standardError = 0.00591126609951967
+  WI_k.standardError = 0.00539568389400758
   WI_k.standardError is "standard error (Fisher information)"
-  WI_k.distribution = lognormal(-4.87352684292336, 0.246478224701262, 0.001, 0.2)
+  WI_k.distribution = lognormal(-4.94789481135317, 0.245381814398934, 0.001, 0.2)
   WI_k.distribution is "distribution of the draws"
-  WI_ox.confidenceInterval = {0.752733019258529, 0.98}
+  WI_ox.confidenceInterval = {0.755522859879442, 0.98}
   WI_ox.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  WI_ox.standardError = 0.317068527035789
+  WI_ox.standardError = 0.30989477014232
   WI_ox.standardError is "standard error (Fisher information)"
-  WI_ox.distribution = lognormal(-0.0202439867154207, 0.134594658634084, 0.05, 0.98)
+  WI_ox.distribution = lognormal(-0.0202374009638367, 0.132710519615323, 0.05, 0.98)
   WI_ox.distribution is "distribution of the draws"
-  WI_nec.confidenceInterval = {4.18675389796473e-05, 6.52745356604032e-05}
+  WI_nec.confidenceInterval = {3.76778780209811e-05, 5.92313387530486e-05}
   WI_nec.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  WI_nec.standardError = 3.93248993542841e-05
+  WI_nec.standardError = 3.1838911082696e-05
   WI_nec.standardError is "standard error (Fisher information)"
-  WI_nec.distribution = lognormal(-9.84016720953844, 0.113290653252462, 1e-6, 0.05)
+  WI_nec.distribution = lognormal(-9.93875373759464, 0.115404579851588, 1e-6, 0.05)
   WI_nec.distribution is "distribution of the draws"
-  REP_Vmax.confidenceInterval = {12.1672391897218, 18.1390838326473}
+  REP_Vmax.confidenceInterval = {13.2092553577705, 18.5802244592815}
   REP_Vmax.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  REP_Vmax.standardError = 25.9696401724115
+  REP_Vmax.standardError = 25.065831124508
   REP_Vmax.standardError is "standard error (Fisher information)"
-  REP_Vmax.distribution = lognormal(2.78754799912481, 0.101869706201731, 0.1, 100)
+  REP_Vmax.distribution = lognormal(2.83095305473654, 0.0870373306187464, 0.1, 100)
   REP_Vmax.distribution is "distribution of the draws"
-  REP_cap.confidenceInterval = {125.891998338454, 155.949179796434}
+  REP_cap.confidenceInterval = {132.321056592774, 161.563795660226}
   REP_cap.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  REP_cap.standardError = 126.370691382524
+  REP_cap.standardError = 126.512426316485
   REP_cap.standardError is "standard error (Fisher information)"
-  REP_cap.distribution = lognormal(4.93446205338261, 0.0546198302593285, 10, 5000)
+  REP_cap.distribution = lognormal(4.98569549329733, 0.0509368716541822, 10, 5000)
   REP_cap.distribution is "distribution of the draws"
-  REP_wi.confidenceInterval = {0.001, 3.30065042945875}
+  REP_wi.confidenceInterval = {0.001, 3.04485418678705}
   REP_wi.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  REP_wi.standardError = 4.43501801854792
+  REP_wi.standardError = 4.17806362761621
   REP_wi.standardError is "standard error (Fisher information)"
-  REP_wi.distribution = lognormal(0.685678687727728, 0.259413369413718, 0.001, 5)
+  REP_wi.distribution = lognormal(0.645926174921457, 0.238538484721654, 0.001, 5)
   REP_wi.distribution is "distribution of the draws"
-  RET_f.confidenceInterval = {0.0001, 0.2233514516357}
+  RET_f.confidenceInterval = {0.0001, 0.224558935413034}
   RET_f.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  RET_f.standardError = 0.640779563539574
+  RET_f.standardError = 0.772710601443044
   RET_f.standardError is "standard error (Fisher information)"
-  RET_f.distribution = lognormal(-7.32875146297533, 2.97441319183964, 0.0001, 10)
+  RET_f.distribution = lognormal(-7.32887188280848, 2.97722552104427, 0.0001, 10)
   RET_f.distribution is "distribution of the draws"
-  FAO_Vmax.confidenceInterval = {0.450503488640614, 0.489725912956762}
+  FAO_Vmax.confidenceInterval = {0.457563076588366, 0.492944311108965}
   FAO_Vmax.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  FAO_Vmax.standardError = 0.0698873698324303
+  FAO_Vmax.standardError = 0.0724585845870907
   FAO_Vmax.standardError is "standard error (Fisher information)"
-  FAO_Vmax.distribution = lognormal(-0.733423572760212, 0.0212963230449079, 0.0001, 1)
+  FAO_Vmax.distribution = lognormal(-0.727985869209558, 0.019000721825104, 0.0001, 1)
   FAO_Vmax.distribution is "distribution of the draws"
-  NEC_atp.confidenceInterval = {0.028806940877378, 0.103507362067211}
+  NEC_atp.confidenceInterval = {0.0290811609288292, 0.100698559349492}
   NEC_atp.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  NEC_atp.standardError = 0.170219403703034
+  NEC_atp.standardError = 0.159306649599183
   NEC_atp.standardError is "standard error (Fisher information)"
-  NEC_atp.distribution = lognormal(-2.96847025823319, 0.326288235538135, 0.02, 0.5)
+  NEC_atp.distribution = lognormal(-2.96920307173524, 0.316852995588442, 0.02, 0.5)
   NEC_atp.distribution is "distribution of the draws"
-  NEC_tau.confidenceInterval = {26.0613069857519, 35.4008155522138}
+  NEC_tau.confidenceInterval = {22.4906828135341, 31.263940406291}
   NEC_tau.confidenceInterval is "95 % confidence interval (1D cost scan without re-optimization)"
-  NEC_tau.standardError = 25.7145926433049
+  NEC_tau.standardError = 20.6156839992002
   NEC_tau.standardError is "standard error (Fisher information)"
-  NEC_tau.distribution = lognormal(3.43295434701279, 0.0781348884734938, 5, 600)
+  NEC_tau.distribution = lognormal(3.29724059044443, 0.0840230346168618, 5, 600)
   NEC_tau.distribution is "distribution of the draws"
 end
 

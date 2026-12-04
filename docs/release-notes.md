@@ -1,5 +1,64 @@
 # Release notes
 
+## Release notes for machine_perfusion-model 0.4.0
+
+Made from pkdb_models a94c154849 with pkpdsim 0.62.2.
+
+App: <https://matthiaskoenig.github.io/machine_perfusion-model/machine_perfusion_app.html>
+
+The changes since 0.3.1.
+
+### Core libraries
+
+pkpdsim 0.62.0 → 0.62.2:
+
+- **The readouts of the default app name their substance.**
+- **The delta of an observer is named by the observer** (`PBPKDefinition.deltas`): `<id>_delta` is the `change of <name of the observer> over its start` and `<id>_0` the `<name of the observer> at the start`, the name without its unit, instead of the id of the observer (`change of Carm_crtn over its start`).
+- **The stops of a dose knob are labelled to 3 significant digits.**
+
+sbmlsim 0.69.1 → 0.69.2:
+
+- **A reader sees the name of a unit of a model** ([#863](https://github.com/matthiaskoenig/sbmlsim/pull/863)).
+- The legend of a scan over a target given without a quantity names the unit of the model in the short form, as the axes do: `1/h`, not `1/hr`.
+- Run the factory again (or `sbmlsim.webapp.assets.write_assets`) to update the committed web apps and bundles of models with such units.
+
+### Libraries
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `pkpdsim` | 0.62.0 | 0.62.2 |
+| `sbmlsim` | 0.69.1 | 0.69.2 |
+
+<details>
+<summary>All changed packages</summary>
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `pkpdsim` | 0.62.0 | 0.62.2 |
+| `sbmlsim` | 0.69.1 | 0.69.2 |
+
+</details>
+
+### Data
+
+No changes.
+
+### Analysis
+
+#### Models
+
+- `machine_perfusion_liver.xml`: changed values `ALT_content` 1512.67 → 1516.41, `AST_content` 2040.4 → 2047.27, `ATPU_Vmax` 19.4143 → 19.4034, `BILE_Km_atp` 4.22689 → 4.33684, `BILE_Vmax` 0.0057993 → 0.00593255, `BSEP_Vmax` 0.0594557 → 0.0594103, `DAMP_Km` 0.00559495 → 0.00559314, `DAMP_content` 2.07708 → 2.11141, `Ea` 88637.9 → 88921.1, `FAO_Vmax` 0.480262 → 0.482881, `GLC2PYR_Ki_atp` 0.341254 → 0.336601, `GLC2PYR_Vmax` 6.04117 → 6.15403, `GLCIM_Vmax` 0.911565 → 0.966974, `GLGP_Vmax` 1.36191 → 1.39851, `HMGB1R_Km_ros` 0.958829 → 0.955885, `HMGB1R_k` 0.00255549 → 0.00255815, `HMGB1X_k` 1.07106e-06 → 1.07101e-06, `LDH_content` 1834.2 → 1847.11, `NEC_atp` 0.0513819 → 0.0513442, `NEC_f_sig` 0.0159439 → 0.0159364, `NEC_k` 0.00793466 → 0.00762094, `NEC_tau` 30.968 → 27.0379, `PS_HB` 1.28959 → 1.29567, `PS_O2` 7.92614 → 7.83409, `REP_Vmax` 16.2411 → 16.9616, `REP_cap` 138.998 → 146.305, `REP_wi` 1.98512 → 1.90775, `RET_f` 0.000656393 → 0.000656314, `ROSP_Vmax` 4.65122 → 4.66501, `ROSP_o2` 0.134265 → 0.134057, `WI_k` 0.00764635 → 0.00709834, `WI_nec` 5.32684e-05 → 4.82674e-05, `WI_ox` 0.97996 → 0.979966, `glyc_start` 289.941 → 291.972, `k_oxy` 35.179 → 36.2528
+- `machine_perfusion_liver_core.xml`: changed values `ALT_content` 1512.67 → 1516.41, `AST_content` 2040.4 → 2047.27, `ATPU_Vmax` 19.4143 → 19.4034, `BILE_Km_atp` 4.22689 → 4.33684, `BILE_Vmax` 0.0057993 → 0.00593255, `BSEP_Vmax` 0.0594557 → 0.0594103, `DAMP_Km` 0.00559495 → 0.00559314, `DAMP_content` 2.07708 → 2.11141, `Ea` 88637.9 → 88921.1, `FAO_Vmax` 0.480262 → 0.482881, `GLC2PYR_Ki_atp` 0.341254 → 0.336601, `GLC2PYR_Vmax` 6.04117 → 6.15403, `GLCIM_Vmax` 0.911565 → 0.966974, `GLGP_Vmax` 1.36191 → 1.39851, `HMGB1R_Km_ros` 0.958829 → 0.955885, `HMGB1R_k` 0.00255549 → 0.00255815, `HMGB1X_k` 1.07106e-06 → 1.07101e-06, `LDH_content` 1834.2 → 1847.11, `NEC_atp` 0.0513819 → 0.0513442, `NEC_f_sig` 0.0159439 → 0.0159364, `NEC_k` 0.00793466 → 0.00762094, `NEC_tau` 30.968 → 27.0379, `PS_HB` 1.28959 → 1.29567, `PS_O2` 7.92614 → 7.83409, `REP_Vmax` 16.2411 → 16.9616, `REP_cap` 138.998 → 146.305, `REP_wi` 1.98512 → 1.90775, `RET_f` 0.000656393 → 0.000656314, `ROSP_Vmax` 4.65122 → 4.66501, `ROSP_o2` 0.134265 → 0.134057, `WI_k` 0.00764635 → 0.00709834, `WI_nec` 5.32684e-05 → 4.82674e-05, `WI_ox` 0.97996 → 0.979966, `glyc_start` 289.941 → 291.972
+- `machine_perfusion_liver_flat.xml`: changed values `ALT_content` 1512.67 → 1516.41, `AST_content` 2040.4 → 2047.27, `ATPU_Vmax` 19.4143 → 19.4034, `BILE_Km_atp` 4.22689 → 4.33684, `BILE_Vmax` 0.0057993 → 0.00593255, `BSEP_Vmax` 0.0594557 → 0.0594103, `DAMP_Km` 0.00559495 → 0.00559314, `DAMP_content` 2.07708 → 2.11141, `Ea` 88637.9 → 88921.1, `FAO_Vmax` 0.480262 → 0.482881, `GLC2PYR_Ki_atp` 0.341254 → 0.336601, `GLC2PYR_Vmax` 6.04117 → 6.15403, `GLCIM_Vmax` 0.911565 → 0.966974, `GLGP_Vmax` 1.36191 → 1.39851, `HMGB1R_Km_ros` 0.958829 → 0.955885, `HMGB1R_k` 0.00255549 → 0.00255815, `HMGB1X_k` 1.07106e-06 → 1.07101e-06, `LDH_content` 1834.2 → 1847.11, `NEC_atp` 0.0513819 → 0.0513442, `NEC_f_sig` 0.0159439 → 0.0159364, `NEC_k` 0.00793466 → 0.00762094, `NEC_tau` 30.968 → 27.0379, `PS_HB` 1.28959 → 1.29567, `PS_O2` 7.92614 → 7.83409, `REP_Vmax` 16.2411 → 16.9616, `REP_cap` 138.998 → 146.305, `REP_wi` 1.98512 → 1.90775, `RET_f` 0.000656393 → 0.000656314, `ROSP_Vmax` 4.65122 → 4.66501, `ROSP_o2` 0.134265 → 0.134057, `WI_k` 0.00764635 → 0.00709834, `WI_nec` 5.32684e-05 → 4.82674e-05, `WI_ox` 0.97996 → 0.979966, `glyc_start` 289.941 → 291.972, `k_oxy` 35.179 → 36.2528
+
+#### Experiments
+
+No changes.
+
+#### Fits
+
+- `NMP`: `NMP_20261201_114311__1a3cb` → `NMP_20261203_234348__f68f5`, moved `ALT_content` 1512.67 → 1516.41, `AST_content` 2040.4 → 2047.27, `ATPU_Vmax` 19.4143 → 19.4034, `BILE_Km_atp` 4.22689 → 4.33684, `BILE_Vmax` 0.0057993 → 0.00593255, `BSEP_Vmax` 0.0594557 → 0.0594103, `DAMP_Km` 0.00559495 → 0.00559314, `DAMP_content` 2.07708 → 2.11141, `Ea` 88637.9 → 88921.1, `FAO_Vmax` 0.480262 → 0.482881, `GLC2PYR_Ki_atp` 0.341254 → 0.336601, `GLC2PYR_Vmax` 6.04117 → 6.15403, `GLCIM_Vmax` 0.911565 → 0.966974, `GLGP_Vmax` 1.36191 → 1.39851, `HMGB1R_Km_ros` 0.958829 → 0.955885, `HMGB1R_k` 0.00255549 → 0.00255815, `HMGB1X_k` 1.07106e-06 → 1.07101e-06, `LDH_content` 1834.2 → 1847.11, `NEC_atp` 0.0513819 → 0.0513442, `NEC_f_sig` 0.0159439 → 0.0159364, `NEC_k` 0.00793466 → 0.00762094, `NEC_tau` 30.968 → 27.0379, `PS_HB` 1.28959 → 1.29567, `PS_O2` 7.92614 → 7.83409, `REP_Vmax` 16.2411 → 16.9616, `REP_cap` 138.998 → 146.305, `REP_wi` 1.98512 → 1.90775, `RET_f` 0.000656393 → 0.000656314, `ROSP_Vmax` 4.65122 → 4.66501, `ROSP_o2` 0.134265 → 0.134057, `WI_k` 0.00764635 → 0.00709834, `WI_nec` 5.32684e-05 → 4.82674e-05, `WI_ox` 0.97996 → 0.979966, `glyc_start` 289.941 → 291.972, `k_oxy` 35.179 → 36.2528
+
 ## Release notes for machine_perfusion-model 0.3.1
 
 Made from pkdb_models cc14ab40b1 with pkpdsim 0.62.0.

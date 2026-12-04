@@ -99,10 +99,10 @@
 <text class="pkf-t pkf-b" x="179" y="163.2" data-size="12">inflow tubing</text>
 <text class="pkf-t pkf-dim" x="179" y="183.2" data-size="12">10 ml</text>
 <text class="pkf-t pkf-dim" x="179" y="203.2" data-size="12">oxygenator</text>
-<g class="pkf-proc" data-k="txt:OXY: O2 towards pO2 50 kPa, k_oxy 35.18 1/min">
+<g class="pkf-proc" data-k="txt:OXY: O2 towards pO2 50 kPa, k_oxy 36.25 1/min">
 <rect style="fill:#e7f7f9;stroke:#0e7c86" x="303.1" y="151" width="30.5" height="16" rx="4"/>
 <text class="pkf-t pkf-s pkf-b" x="308.1" y="162.8" data-size="11">OXY</text>
-<text class="pkf-t" x="339.6" y="163.2" data-size="12">O2 towards pO2 50 kPa, k_oxy 35.18 1/min</text>
+<text class="pkf-t" x="339.6" y="163.2" data-size="12">O2 towards pO2 50 kPa, k_oxy 36.25 1/min</text>
 </g>
 <g class="pkf-proc" data-k="txt:OXY: CO2 towards pCO2 5.066 kPa of the sweep gas, k_oxy_co2 2 1/min">
 <rect style="fill:#e7f7f9;stroke:#0e7c86" x="303.1" y="171" width="30.5" height="16" rx="4"/>

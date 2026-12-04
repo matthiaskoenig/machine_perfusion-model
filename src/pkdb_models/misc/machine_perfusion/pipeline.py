@@ -47,7 +47,7 @@ pool of the model (a worker per four experiments, one for the 3 experiments of
 `simulate`), the draws of `uncertainty` in a pool of the cores of the step. The
 cores and the memory are measured (2026-12-01, 20 CPUs, `timings.tsv`):
 `fit_NMP` 8 min 29 s on 10.0 of its 12 cores and 1.8 GB (sbmlsim 0.60.0, the
-optimization 4 min 12 s to the cost of the adopted record, 171.27, and the 1D
+optimization 4 min 12 s to the cost of the record adopted then, 171.27, and the 1D
 scans of the 35 parameters without re-optimization; with re-optimization the
 scans did not finish in 4 h 17 min), `factory` 30 s on one core and 1 GB (both
 run as `--steps fit_NMP,factory`); from the full run side by side under sbmlsim
@@ -61,7 +61,7 @@ from pathlib import Path
 
 from pkpdsim.pipeline import Pipeline, Step
 
-#: the recipe of the adopted fit `NMP_20261201_114311__1a3cb` (its
+#: the recipe of the adopted fit `NMP_20261203_234348__f68f5` (its
 #: `optimization_result.json`): one run of least squares from the start of the
 #: run, not from a sample of the bounds, and its seed; the start is the `x0` of
 #: the run, the best start of an exploration of the mechanism, an absolute path

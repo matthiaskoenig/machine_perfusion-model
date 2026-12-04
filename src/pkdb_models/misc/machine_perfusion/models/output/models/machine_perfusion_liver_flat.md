@@ -380,7 +380,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{tca}_{\mathrm{vas\_z19}}$ | `tca_vas_z19` | tracer tca (perfusate z19) | $V_{\mathrm{vas\_z19}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{tca}_{\mathrm{vas\_z20}}$ | `tca_vas_z20` | tracer tca (perfusate z20) | $V_{\mathrm{vas\_z20}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z1\_cell}}$ | `glc_z1_cell` | glucose (cells) | $V_{\mathrm{cell\_z1}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z1\_cell}}$ | `glyc_z1_cell` | glycogen (cells) | $V_{\mathrm{cell\_z1}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z1\_cell}}$ | `glyc_z1_cell` | glycogen (cells) | $V_{\mathrm{cell\_z1}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z1\_cell}}$ | `o2_z1_cell` | oxygen (cells) | $V_{\mathrm{cell\_z1}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z1\_cell}}$ | `pyr_z1_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z1}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z1\_cell}}$ | `lac_z1_cell` | lactate (cells) | $V_{\mathrm{cell\_z1}}$ | $1$ | mmol/l | concentration |
@@ -394,9 +394,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z1\_cell}}$ | `gsh_z1_cell` | glutathione (cells) | $V_{\mathrm{cell\_z1}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z1\_cell}}$ | `gssg_z1_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z1}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z1\_cell}}$ | `k_z1_cell` | potassium (cells) | $V_{\mathrm{cell\_z1}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z1\_cell}}$ | `alt_z1_cell` | ALT (cells) | $V_{\mathrm{cell\_z1}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z1\_cell}}$ | `ast_z1_cell` | AST (cells) | $V_{\mathrm{cell\_z1}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z1\_cell}}$ | `ldh_z1_cell` | LDH (cells) | $V_{\mathrm{cell\_z1}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z1\_cell}}$ | `alt_z1_cell` | ALT (cells) | $V_{\mathrm{cell\_z1}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z1\_cell}}$ | `ast_z1_cell` | AST (cells) | $V_{\mathrm{cell\_z1}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z1\_cell}}$ | `ldh_z1_cell` | LDH (cells) | $V_{\mathrm{cell\_z1}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z1\_dead}}$ | `alt_z1_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z1}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z1\_dead}}$ | `ast_z1_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z1}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z1\_dead}}$ | `ldh_z1_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z1}}$ | $0$ | mmol/l | concentration |
@@ -407,7 +407,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z1\_cell}}$ | `suc_z1_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z1}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z1\_cell}}$ | `fa_z1_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z1}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z2\_cell}}$ | `glc_z2_cell` | glucose (cells) | $V_{\mathrm{cell\_z2}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z2\_cell}}$ | `glyc_z2_cell` | glycogen (cells) | $V_{\mathrm{cell\_z2}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z2\_cell}}$ | `glyc_z2_cell` | glycogen (cells) | $V_{\mathrm{cell\_z2}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z2\_cell}}$ | `o2_z2_cell` | oxygen (cells) | $V_{\mathrm{cell\_z2}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z2\_cell}}$ | `pyr_z2_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z2}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z2\_cell}}$ | `lac_z2_cell` | lactate (cells) | $V_{\mathrm{cell\_z2}}$ | $1$ | mmol/l | concentration |
@@ -421,9 +421,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z2\_cell}}$ | `gsh_z2_cell` | glutathione (cells) | $V_{\mathrm{cell\_z2}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z2\_cell}}$ | `gssg_z2_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z2}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z2\_cell}}$ | `k_z2_cell` | potassium (cells) | $V_{\mathrm{cell\_z2}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z2\_cell}}$ | `alt_z2_cell` | ALT (cells) | $V_{\mathrm{cell\_z2}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z2\_cell}}$ | `ast_z2_cell` | AST (cells) | $V_{\mathrm{cell\_z2}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z2\_cell}}$ | `ldh_z2_cell` | LDH (cells) | $V_{\mathrm{cell\_z2}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z2\_cell}}$ | `alt_z2_cell` | ALT (cells) | $V_{\mathrm{cell\_z2}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z2\_cell}}$ | `ast_z2_cell` | AST (cells) | $V_{\mathrm{cell\_z2}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z2\_cell}}$ | `ldh_z2_cell` | LDH (cells) | $V_{\mathrm{cell\_z2}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z2\_dead}}$ | `alt_z2_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z2}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z2\_dead}}$ | `ast_z2_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z2}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z2\_dead}}$ | `ldh_z2_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z2}}$ | $0$ | mmol/l | concentration |
@@ -434,7 +434,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z2\_cell}}$ | `suc_z2_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z2}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z2\_cell}}$ | `fa_z2_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z2}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z3\_cell}}$ | `glc_z3_cell` | glucose (cells) | $V_{\mathrm{cell\_z3}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z3\_cell}}$ | `glyc_z3_cell` | glycogen (cells) | $V_{\mathrm{cell\_z3}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z3\_cell}}$ | `glyc_z3_cell` | glycogen (cells) | $V_{\mathrm{cell\_z3}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z3\_cell}}$ | `o2_z3_cell` | oxygen (cells) | $V_{\mathrm{cell\_z3}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z3\_cell}}$ | `pyr_z3_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z3}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z3\_cell}}$ | `lac_z3_cell` | lactate (cells) | $V_{\mathrm{cell\_z3}}$ | $1$ | mmol/l | concentration |
@@ -448,9 +448,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z3\_cell}}$ | `gsh_z3_cell` | glutathione (cells) | $V_{\mathrm{cell\_z3}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z3\_cell}}$ | `gssg_z3_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z3}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z3\_cell}}$ | `k_z3_cell` | potassium (cells) | $V_{\mathrm{cell\_z3}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z3\_cell}}$ | `alt_z3_cell` | ALT (cells) | $V_{\mathrm{cell\_z3}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z3\_cell}}$ | `ast_z3_cell` | AST (cells) | $V_{\mathrm{cell\_z3}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z3\_cell}}$ | `ldh_z3_cell` | LDH (cells) | $V_{\mathrm{cell\_z3}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z3\_cell}}$ | `alt_z3_cell` | ALT (cells) | $V_{\mathrm{cell\_z3}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z3\_cell}}$ | `ast_z3_cell` | AST (cells) | $V_{\mathrm{cell\_z3}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z3\_cell}}$ | `ldh_z3_cell` | LDH (cells) | $V_{\mathrm{cell\_z3}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z3\_dead}}$ | `alt_z3_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z3}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z3\_dead}}$ | `ast_z3_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z3}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z3\_dead}}$ | `ldh_z3_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z3}}$ | $0$ | mmol/l | concentration |
@@ -461,7 +461,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z3\_cell}}$ | `suc_z3_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z3}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z3\_cell}}$ | `fa_z3_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z3}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z4\_cell}}$ | `glc_z4_cell` | glucose (cells) | $V_{\mathrm{cell\_z4}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z4\_cell}}$ | `glyc_z4_cell` | glycogen (cells) | $V_{\mathrm{cell\_z4}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z4\_cell}}$ | `glyc_z4_cell` | glycogen (cells) | $V_{\mathrm{cell\_z4}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z4\_cell}}$ | `o2_z4_cell` | oxygen (cells) | $V_{\mathrm{cell\_z4}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z4\_cell}}$ | `pyr_z4_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z4}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z4\_cell}}$ | `lac_z4_cell` | lactate (cells) | $V_{\mathrm{cell\_z4}}$ | $1$ | mmol/l | concentration |
@@ -475,9 +475,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z4\_cell}}$ | `gsh_z4_cell` | glutathione (cells) | $V_{\mathrm{cell\_z4}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z4\_cell}}$ | `gssg_z4_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z4}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z4\_cell}}$ | `k_z4_cell` | potassium (cells) | $V_{\mathrm{cell\_z4}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z4\_cell}}$ | `alt_z4_cell` | ALT (cells) | $V_{\mathrm{cell\_z4}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z4\_cell}}$ | `ast_z4_cell` | AST (cells) | $V_{\mathrm{cell\_z4}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z4\_cell}}$ | `ldh_z4_cell` | LDH (cells) | $V_{\mathrm{cell\_z4}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z4\_cell}}$ | `alt_z4_cell` | ALT (cells) | $V_{\mathrm{cell\_z4}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z4\_cell}}$ | `ast_z4_cell` | AST (cells) | $V_{\mathrm{cell\_z4}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z4\_cell}}$ | `ldh_z4_cell` | LDH (cells) | $V_{\mathrm{cell\_z4}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z4\_dead}}$ | `alt_z4_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z4}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z4\_dead}}$ | `ast_z4_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z4}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z4\_dead}}$ | `ldh_z4_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z4}}$ | $0$ | mmol/l | concentration |
@@ -488,7 +488,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z4\_cell}}$ | `suc_z4_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z4}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z4\_cell}}$ | `fa_z4_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z4}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z5\_cell}}$ | `glc_z5_cell` | glucose (cells) | $V_{\mathrm{cell\_z5}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z5\_cell}}$ | `glyc_z5_cell` | glycogen (cells) | $V_{\mathrm{cell\_z5}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z5\_cell}}$ | `glyc_z5_cell` | glycogen (cells) | $V_{\mathrm{cell\_z5}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z5\_cell}}$ | `o2_z5_cell` | oxygen (cells) | $V_{\mathrm{cell\_z5}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z5\_cell}}$ | `pyr_z5_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z5}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z5\_cell}}$ | `lac_z5_cell` | lactate (cells) | $V_{\mathrm{cell\_z5}}$ | $1$ | mmol/l | concentration |
@@ -502,9 +502,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z5\_cell}}$ | `gsh_z5_cell` | glutathione (cells) | $V_{\mathrm{cell\_z5}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z5\_cell}}$ | `gssg_z5_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z5}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z5\_cell}}$ | `k_z5_cell` | potassium (cells) | $V_{\mathrm{cell\_z5}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z5\_cell}}$ | `alt_z5_cell` | ALT (cells) | $V_{\mathrm{cell\_z5}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z5\_cell}}$ | `ast_z5_cell` | AST (cells) | $V_{\mathrm{cell\_z5}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z5\_cell}}$ | `ldh_z5_cell` | LDH (cells) | $V_{\mathrm{cell\_z5}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z5\_cell}}$ | `alt_z5_cell` | ALT (cells) | $V_{\mathrm{cell\_z5}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z5\_cell}}$ | `ast_z5_cell` | AST (cells) | $V_{\mathrm{cell\_z5}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z5\_cell}}$ | `ldh_z5_cell` | LDH (cells) | $V_{\mathrm{cell\_z5}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z5\_dead}}$ | `alt_z5_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z5}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z5\_dead}}$ | `ast_z5_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z5}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z5\_dead}}$ | `ldh_z5_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z5}}$ | $0$ | mmol/l | concentration |
@@ -515,7 +515,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z5\_cell}}$ | `suc_z5_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z5}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z5\_cell}}$ | `fa_z5_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z5}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z6\_cell}}$ | `glc_z6_cell` | glucose (cells) | $V_{\mathrm{cell\_z6}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z6\_cell}}$ | `glyc_z6_cell` | glycogen (cells) | $V_{\mathrm{cell\_z6}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z6\_cell}}$ | `glyc_z6_cell` | glycogen (cells) | $V_{\mathrm{cell\_z6}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z6\_cell}}$ | `o2_z6_cell` | oxygen (cells) | $V_{\mathrm{cell\_z6}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z6\_cell}}$ | `pyr_z6_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z6}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z6\_cell}}$ | `lac_z6_cell` | lactate (cells) | $V_{\mathrm{cell\_z6}}$ | $1$ | mmol/l | concentration |
@@ -529,9 +529,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z6\_cell}}$ | `gsh_z6_cell` | glutathione (cells) | $V_{\mathrm{cell\_z6}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z6\_cell}}$ | `gssg_z6_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z6}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z6\_cell}}$ | `k_z6_cell` | potassium (cells) | $V_{\mathrm{cell\_z6}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z6\_cell}}$ | `alt_z6_cell` | ALT (cells) | $V_{\mathrm{cell\_z6}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z6\_cell}}$ | `ast_z6_cell` | AST (cells) | $V_{\mathrm{cell\_z6}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z6\_cell}}$ | `ldh_z6_cell` | LDH (cells) | $V_{\mathrm{cell\_z6}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z6\_cell}}$ | `alt_z6_cell` | ALT (cells) | $V_{\mathrm{cell\_z6}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z6\_cell}}$ | `ast_z6_cell` | AST (cells) | $V_{\mathrm{cell\_z6}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z6\_cell}}$ | `ldh_z6_cell` | LDH (cells) | $V_{\mathrm{cell\_z6}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z6\_dead}}$ | `alt_z6_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z6}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z6\_dead}}$ | `ast_z6_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z6}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z6\_dead}}$ | `ldh_z6_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z6}}$ | $0$ | mmol/l | concentration |
@@ -542,7 +542,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z6\_cell}}$ | `suc_z6_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z6}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z6\_cell}}$ | `fa_z6_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z6}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z7\_cell}}$ | `glc_z7_cell` | glucose (cells) | $V_{\mathrm{cell\_z7}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z7\_cell}}$ | `glyc_z7_cell` | glycogen (cells) | $V_{\mathrm{cell\_z7}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z7\_cell}}$ | `glyc_z7_cell` | glycogen (cells) | $V_{\mathrm{cell\_z7}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z7\_cell}}$ | `o2_z7_cell` | oxygen (cells) | $V_{\mathrm{cell\_z7}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z7\_cell}}$ | `pyr_z7_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z7}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z7\_cell}}$ | `lac_z7_cell` | lactate (cells) | $V_{\mathrm{cell\_z7}}$ | $1$ | mmol/l | concentration |
@@ -556,9 +556,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z7\_cell}}$ | `gsh_z7_cell` | glutathione (cells) | $V_{\mathrm{cell\_z7}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z7\_cell}}$ | `gssg_z7_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z7}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z7\_cell}}$ | `k_z7_cell` | potassium (cells) | $V_{\mathrm{cell\_z7}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z7\_cell}}$ | `alt_z7_cell` | ALT (cells) | $V_{\mathrm{cell\_z7}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z7\_cell}}$ | `ast_z7_cell` | AST (cells) | $V_{\mathrm{cell\_z7}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z7\_cell}}$ | `ldh_z7_cell` | LDH (cells) | $V_{\mathrm{cell\_z7}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z7\_cell}}$ | `alt_z7_cell` | ALT (cells) | $V_{\mathrm{cell\_z7}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z7\_cell}}$ | `ast_z7_cell` | AST (cells) | $V_{\mathrm{cell\_z7}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z7\_cell}}$ | `ldh_z7_cell` | LDH (cells) | $V_{\mathrm{cell\_z7}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z7\_dead}}$ | `alt_z7_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z7}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z7\_dead}}$ | `ast_z7_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z7}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z7\_dead}}$ | `ldh_z7_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z7}}$ | $0$ | mmol/l | concentration |
@@ -569,7 +569,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z7\_cell}}$ | `suc_z7_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z7}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z7\_cell}}$ | `fa_z7_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z7}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z8\_cell}}$ | `glc_z8_cell` | glucose (cells) | $V_{\mathrm{cell\_z8}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z8\_cell}}$ | `glyc_z8_cell` | glycogen (cells) | $V_{\mathrm{cell\_z8}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z8\_cell}}$ | `glyc_z8_cell` | glycogen (cells) | $V_{\mathrm{cell\_z8}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z8\_cell}}$ | `o2_z8_cell` | oxygen (cells) | $V_{\mathrm{cell\_z8}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z8\_cell}}$ | `pyr_z8_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z8}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z8\_cell}}$ | `lac_z8_cell` | lactate (cells) | $V_{\mathrm{cell\_z8}}$ | $1$ | mmol/l | concentration |
@@ -583,9 +583,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z8\_cell}}$ | `gsh_z8_cell` | glutathione (cells) | $V_{\mathrm{cell\_z8}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z8\_cell}}$ | `gssg_z8_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z8}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z8\_cell}}$ | `k_z8_cell` | potassium (cells) | $V_{\mathrm{cell\_z8}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z8\_cell}}$ | `alt_z8_cell` | ALT (cells) | $V_{\mathrm{cell\_z8}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z8\_cell}}$ | `ast_z8_cell` | AST (cells) | $V_{\mathrm{cell\_z8}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z8\_cell}}$ | `ldh_z8_cell` | LDH (cells) | $V_{\mathrm{cell\_z8}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z8\_cell}}$ | `alt_z8_cell` | ALT (cells) | $V_{\mathrm{cell\_z8}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z8\_cell}}$ | `ast_z8_cell` | AST (cells) | $V_{\mathrm{cell\_z8}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z8\_cell}}$ | `ldh_z8_cell` | LDH (cells) | $V_{\mathrm{cell\_z8}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z8\_dead}}$ | `alt_z8_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z8}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z8\_dead}}$ | `ast_z8_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z8}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z8\_dead}}$ | `ldh_z8_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z8}}$ | $0$ | mmol/l | concentration |
@@ -596,7 +596,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z8\_cell}}$ | `suc_z8_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z8}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z8\_cell}}$ | `fa_z8_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z8}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z9\_cell}}$ | `glc_z9_cell` | glucose (cells) | $V_{\mathrm{cell\_z9}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z9\_cell}}$ | `glyc_z9_cell` | glycogen (cells) | $V_{\mathrm{cell\_z9}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z9\_cell}}$ | `glyc_z9_cell` | glycogen (cells) | $V_{\mathrm{cell\_z9}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z9\_cell}}$ | `o2_z9_cell` | oxygen (cells) | $V_{\mathrm{cell\_z9}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z9\_cell}}$ | `pyr_z9_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z9}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z9\_cell}}$ | `lac_z9_cell` | lactate (cells) | $V_{\mathrm{cell\_z9}}$ | $1$ | mmol/l | concentration |
@@ -610,9 +610,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z9\_cell}}$ | `gsh_z9_cell` | glutathione (cells) | $V_{\mathrm{cell\_z9}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z9\_cell}}$ | `gssg_z9_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z9}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z9\_cell}}$ | `k_z9_cell` | potassium (cells) | $V_{\mathrm{cell\_z9}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z9\_cell}}$ | `alt_z9_cell` | ALT (cells) | $V_{\mathrm{cell\_z9}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z9\_cell}}$ | `ast_z9_cell` | AST (cells) | $V_{\mathrm{cell\_z9}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z9\_cell}}$ | `ldh_z9_cell` | LDH (cells) | $V_{\mathrm{cell\_z9}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z9\_cell}}$ | `alt_z9_cell` | ALT (cells) | $V_{\mathrm{cell\_z9}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z9\_cell}}$ | `ast_z9_cell` | AST (cells) | $V_{\mathrm{cell\_z9}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z9\_cell}}$ | `ldh_z9_cell` | LDH (cells) | $V_{\mathrm{cell\_z9}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z9\_dead}}$ | `alt_z9_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z9}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z9\_dead}}$ | `ast_z9_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z9}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z9\_dead}}$ | `ldh_z9_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z9}}$ | $0$ | mmol/l | concentration |
@@ -623,7 +623,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z9\_cell}}$ | `suc_z9_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z9}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z9\_cell}}$ | `fa_z9_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z9}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z10\_cell}}$ | `glc_z10_cell` | glucose (cells) | $V_{\mathrm{cell\_z10}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z10\_cell}}$ | `glyc_z10_cell` | glycogen (cells) | $V_{\mathrm{cell\_z10}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z10\_cell}}$ | `glyc_z10_cell` | glycogen (cells) | $V_{\mathrm{cell\_z10}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z10\_cell}}$ | `o2_z10_cell` | oxygen (cells) | $V_{\mathrm{cell\_z10}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z10\_cell}}$ | `pyr_z10_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z10}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z10\_cell}}$ | `lac_z10_cell` | lactate (cells) | $V_{\mathrm{cell\_z10}}$ | $1$ | mmol/l | concentration |
@@ -637,9 +637,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z10\_cell}}$ | `gsh_z10_cell` | glutathione (cells) | $V_{\mathrm{cell\_z10}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z10\_cell}}$ | `gssg_z10_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z10}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z10\_cell}}$ | `k_z10_cell` | potassium (cells) | $V_{\mathrm{cell\_z10}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z10\_cell}}$ | `alt_z10_cell` | ALT (cells) | $V_{\mathrm{cell\_z10}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z10\_cell}}$ | `ast_z10_cell` | AST (cells) | $V_{\mathrm{cell\_z10}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z10\_cell}}$ | `ldh_z10_cell` | LDH (cells) | $V_{\mathrm{cell\_z10}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z10\_cell}}$ | `alt_z10_cell` | ALT (cells) | $V_{\mathrm{cell\_z10}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z10\_cell}}$ | `ast_z10_cell` | AST (cells) | $V_{\mathrm{cell\_z10}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z10\_cell}}$ | `ldh_z10_cell` | LDH (cells) | $V_{\mathrm{cell\_z10}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z10\_dead}}$ | `alt_z10_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z10}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z10\_dead}}$ | `ast_z10_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z10}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z10\_dead}}$ | `ldh_z10_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z10}}$ | $0$ | mmol/l | concentration |
@@ -650,7 +650,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z10\_cell}}$ | `suc_z10_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z10}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z10\_cell}}$ | `fa_z10_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z10}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z11\_cell}}$ | `glc_z11_cell` | glucose (cells) | $V_{\mathrm{cell\_z11}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z11\_cell}}$ | `glyc_z11_cell` | glycogen (cells) | $V_{\mathrm{cell\_z11}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z11\_cell}}$ | `glyc_z11_cell` | glycogen (cells) | $V_{\mathrm{cell\_z11}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z11\_cell}}$ | `o2_z11_cell` | oxygen (cells) | $V_{\mathrm{cell\_z11}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z11\_cell}}$ | `pyr_z11_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z11}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z11\_cell}}$ | `lac_z11_cell` | lactate (cells) | $V_{\mathrm{cell\_z11}}$ | $1$ | mmol/l | concentration |
@@ -664,9 +664,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z11\_cell}}$ | `gsh_z11_cell` | glutathione (cells) | $V_{\mathrm{cell\_z11}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z11\_cell}}$ | `gssg_z11_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z11}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z11\_cell}}$ | `k_z11_cell` | potassium (cells) | $V_{\mathrm{cell\_z11}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z11\_cell}}$ | `alt_z11_cell` | ALT (cells) | $V_{\mathrm{cell\_z11}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z11\_cell}}$ | `ast_z11_cell` | AST (cells) | $V_{\mathrm{cell\_z11}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z11\_cell}}$ | `ldh_z11_cell` | LDH (cells) | $V_{\mathrm{cell\_z11}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z11\_cell}}$ | `alt_z11_cell` | ALT (cells) | $V_{\mathrm{cell\_z11}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z11\_cell}}$ | `ast_z11_cell` | AST (cells) | $V_{\mathrm{cell\_z11}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z11\_cell}}$ | `ldh_z11_cell` | LDH (cells) | $V_{\mathrm{cell\_z11}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z11\_dead}}$ | `alt_z11_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z11}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z11\_dead}}$ | `ast_z11_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z11}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z11\_dead}}$ | `ldh_z11_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z11}}$ | $0$ | mmol/l | concentration |
@@ -677,7 +677,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z11\_cell}}$ | `suc_z11_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z11}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z11\_cell}}$ | `fa_z11_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z11}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z12\_cell}}$ | `glc_z12_cell` | glucose (cells) | $V_{\mathrm{cell\_z12}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z12\_cell}}$ | `glyc_z12_cell` | glycogen (cells) | $V_{\mathrm{cell\_z12}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z12\_cell}}$ | `glyc_z12_cell` | glycogen (cells) | $V_{\mathrm{cell\_z12}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z12\_cell}}$ | `o2_z12_cell` | oxygen (cells) | $V_{\mathrm{cell\_z12}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z12\_cell}}$ | `pyr_z12_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z12}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z12\_cell}}$ | `lac_z12_cell` | lactate (cells) | $V_{\mathrm{cell\_z12}}$ | $1$ | mmol/l | concentration |
@@ -691,9 +691,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z12\_cell}}$ | `gsh_z12_cell` | glutathione (cells) | $V_{\mathrm{cell\_z12}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z12\_cell}}$ | `gssg_z12_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z12}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z12\_cell}}$ | `k_z12_cell` | potassium (cells) | $V_{\mathrm{cell\_z12}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z12\_cell}}$ | `alt_z12_cell` | ALT (cells) | $V_{\mathrm{cell\_z12}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z12\_cell}}$ | `ast_z12_cell` | AST (cells) | $V_{\mathrm{cell\_z12}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z12\_cell}}$ | `ldh_z12_cell` | LDH (cells) | $V_{\mathrm{cell\_z12}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z12\_cell}}$ | `alt_z12_cell` | ALT (cells) | $V_{\mathrm{cell\_z12}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z12\_cell}}$ | `ast_z12_cell` | AST (cells) | $V_{\mathrm{cell\_z12}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z12\_cell}}$ | `ldh_z12_cell` | LDH (cells) | $V_{\mathrm{cell\_z12}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z12\_dead}}$ | `alt_z12_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z12}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z12\_dead}}$ | `ast_z12_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z12}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z12\_dead}}$ | `ldh_z12_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z12}}$ | $0$ | mmol/l | concentration |
@@ -704,7 +704,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z12\_cell}}$ | `suc_z12_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z12}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z12\_cell}}$ | `fa_z12_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z12}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z13\_cell}}$ | `glc_z13_cell` | glucose (cells) | $V_{\mathrm{cell\_z13}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z13\_cell}}$ | `glyc_z13_cell` | glycogen (cells) | $V_{\mathrm{cell\_z13}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z13\_cell}}$ | `glyc_z13_cell` | glycogen (cells) | $V_{\mathrm{cell\_z13}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z13\_cell}}$ | `o2_z13_cell` | oxygen (cells) | $V_{\mathrm{cell\_z13}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z13\_cell}}$ | `pyr_z13_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z13}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z13\_cell}}$ | `lac_z13_cell` | lactate (cells) | $V_{\mathrm{cell\_z13}}$ | $1$ | mmol/l | concentration |
@@ -718,9 +718,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z13\_cell}}$ | `gsh_z13_cell` | glutathione (cells) | $V_{\mathrm{cell\_z13}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z13\_cell}}$ | `gssg_z13_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z13}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z13\_cell}}$ | `k_z13_cell` | potassium (cells) | $V_{\mathrm{cell\_z13}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z13\_cell}}$ | `alt_z13_cell` | ALT (cells) | $V_{\mathrm{cell\_z13}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z13\_cell}}$ | `ast_z13_cell` | AST (cells) | $V_{\mathrm{cell\_z13}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z13\_cell}}$ | `ldh_z13_cell` | LDH (cells) | $V_{\mathrm{cell\_z13}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z13\_cell}}$ | `alt_z13_cell` | ALT (cells) | $V_{\mathrm{cell\_z13}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z13\_cell}}$ | `ast_z13_cell` | AST (cells) | $V_{\mathrm{cell\_z13}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z13\_cell}}$ | `ldh_z13_cell` | LDH (cells) | $V_{\mathrm{cell\_z13}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z13\_dead}}$ | `alt_z13_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z13}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z13\_dead}}$ | `ast_z13_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z13}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z13\_dead}}$ | `ldh_z13_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z13}}$ | $0$ | mmol/l | concentration |
@@ -731,7 +731,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z13\_cell}}$ | `suc_z13_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z13}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z13\_cell}}$ | `fa_z13_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z13}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z14\_cell}}$ | `glc_z14_cell` | glucose (cells) | $V_{\mathrm{cell\_z14}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z14\_cell}}$ | `glyc_z14_cell` | glycogen (cells) | $V_{\mathrm{cell\_z14}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z14\_cell}}$ | `glyc_z14_cell` | glycogen (cells) | $V_{\mathrm{cell\_z14}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z14\_cell}}$ | `o2_z14_cell` | oxygen (cells) | $V_{\mathrm{cell\_z14}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z14\_cell}}$ | `pyr_z14_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z14}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z14\_cell}}$ | `lac_z14_cell` | lactate (cells) | $V_{\mathrm{cell\_z14}}$ | $1$ | mmol/l | concentration |
@@ -745,9 +745,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z14\_cell}}$ | `gsh_z14_cell` | glutathione (cells) | $V_{\mathrm{cell\_z14}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z14\_cell}}$ | `gssg_z14_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z14}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z14\_cell}}$ | `k_z14_cell` | potassium (cells) | $V_{\mathrm{cell\_z14}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z14\_cell}}$ | `alt_z14_cell` | ALT (cells) | $V_{\mathrm{cell\_z14}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z14\_cell}}$ | `ast_z14_cell` | AST (cells) | $V_{\mathrm{cell\_z14}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z14\_cell}}$ | `ldh_z14_cell` | LDH (cells) | $V_{\mathrm{cell\_z14}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z14\_cell}}$ | `alt_z14_cell` | ALT (cells) | $V_{\mathrm{cell\_z14}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z14\_cell}}$ | `ast_z14_cell` | AST (cells) | $V_{\mathrm{cell\_z14}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z14\_cell}}$ | `ldh_z14_cell` | LDH (cells) | $V_{\mathrm{cell\_z14}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z14\_dead}}$ | `alt_z14_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z14}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z14\_dead}}$ | `ast_z14_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z14}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z14\_dead}}$ | `ldh_z14_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z14}}$ | $0$ | mmol/l | concentration |
@@ -758,7 +758,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z14\_cell}}$ | `suc_z14_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z14}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z14\_cell}}$ | `fa_z14_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z14}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z15\_cell}}$ | `glc_z15_cell` | glucose (cells) | $V_{\mathrm{cell\_z15}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z15\_cell}}$ | `glyc_z15_cell` | glycogen (cells) | $V_{\mathrm{cell\_z15}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z15\_cell}}$ | `glyc_z15_cell` | glycogen (cells) | $V_{\mathrm{cell\_z15}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z15\_cell}}$ | `o2_z15_cell` | oxygen (cells) | $V_{\mathrm{cell\_z15}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z15\_cell}}$ | `pyr_z15_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z15}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z15\_cell}}$ | `lac_z15_cell` | lactate (cells) | $V_{\mathrm{cell\_z15}}$ | $1$ | mmol/l | concentration |
@@ -772,9 +772,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z15\_cell}}$ | `gsh_z15_cell` | glutathione (cells) | $V_{\mathrm{cell\_z15}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z15\_cell}}$ | `gssg_z15_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z15}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z15\_cell}}$ | `k_z15_cell` | potassium (cells) | $V_{\mathrm{cell\_z15}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z15\_cell}}$ | `alt_z15_cell` | ALT (cells) | $V_{\mathrm{cell\_z15}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z15\_cell}}$ | `ast_z15_cell` | AST (cells) | $V_{\mathrm{cell\_z15}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z15\_cell}}$ | `ldh_z15_cell` | LDH (cells) | $V_{\mathrm{cell\_z15}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z15\_cell}}$ | `alt_z15_cell` | ALT (cells) | $V_{\mathrm{cell\_z15}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z15\_cell}}$ | `ast_z15_cell` | AST (cells) | $V_{\mathrm{cell\_z15}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z15\_cell}}$ | `ldh_z15_cell` | LDH (cells) | $V_{\mathrm{cell\_z15}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z15\_dead}}$ | `alt_z15_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z15}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z15\_dead}}$ | `ast_z15_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z15}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z15\_dead}}$ | `ldh_z15_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z15}}$ | $0$ | mmol/l | concentration |
@@ -785,7 +785,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z15\_cell}}$ | `suc_z15_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z15}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z15\_cell}}$ | `fa_z15_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z15}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z16\_cell}}$ | `glc_z16_cell` | glucose (cells) | $V_{\mathrm{cell\_z16}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z16\_cell}}$ | `glyc_z16_cell` | glycogen (cells) | $V_{\mathrm{cell\_z16}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z16\_cell}}$ | `glyc_z16_cell` | glycogen (cells) | $V_{\mathrm{cell\_z16}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z16\_cell}}$ | `o2_z16_cell` | oxygen (cells) | $V_{\mathrm{cell\_z16}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z16\_cell}}$ | `pyr_z16_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z16}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z16\_cell}}$ | `lac_z16_cell` | lactate (cells) | $V_{\mathrm{cell\_z16}}$ | $1$ | mmol/l | concentration |
@@ -799,9 +799,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z16\_cell}}$ | `gsh_z16_cell` | glutathione (cells) | $V_{\mathrm{cell\_z16}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z16\_cell}}$ | `gssg_z16_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z16}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z16\_cell}}$ | `k_z16_cell` | potassium (cells) | $V_{\mathrm{cell\_z16}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z16\_cell}}$ | `alt_z16_cell` | ALT (cells) | $V_{\mathrm{cell\_z16}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z16\_cell}}$ | `ast_z16_cell` | AST (cells) | $V_{\mathrm{cell\_z16}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z16\_cell}}$ | `ldh_z16_cell` | LDH (cells) | $V_{\mathrm{cell\_z16}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z16\_cell}}$ | `alt_z16_cell` | ALT (cells) | $V_{\mathrm{cell\_z16}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z16\_cell}}$ | `ast_z16_cell` | AST (cells) | $V_{\mathrm{cell\_z16}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z16\_cell}}$ | `ldh_z16_cell` | LDH (cells) | $V_{\mathrm{cell\_z16}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z16\_dead}}$ | `alt_z16_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z16}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z16\_dead}}$ | `ast_z16_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z16}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z16\_dead}}$ | `ldh_z16_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z16}}$ | $0$ | mmol/l | concentration |
@@ -812,7 +812,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z16\_cell}}$ | `suc_z16_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z16}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z16\_cell}}$ | `fa_z16_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z16}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z17\_cell}}$ | `glc_z17_cell` | glucose (cells) | $V_{\mathrm{cell\_z17}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z17\_cell}}$ | `glyc_z17_cell` | glycogen (cells) | $V_{\mathrm{cell\_z17}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z17\_cell}}$ | `glyc_z17_cell` | glycogen (cells) | $V_{\mathrm{cell\_z17}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z17\_cell}}$ | `o2_z17_cell` | oxygen (cells) | $V_{\mathrm{cell\_z17}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z17\_cell}}$ | `pyr_z17_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z17}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z17\_cell}}$ | `lac_z17_cell` | lactate (cells) | $V_{\mathrm{cell\_z17}}$ | $1$ | mmol/l | concentration |
@@ -826,9 +826,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z17\_cell}}$ | `gsh_z17_cell` | glutathione (cells) | $V_{\mathrm{cell\_z17}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z17\_cell}}$ | `gssg_z17_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z17}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z17\_cell}}$ | `k_z17_cell` | potassium (cells) | $V_{\mathrm{cell\_z17}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z17\_cell}}$ | `alt_z17_cell` | ALT (cells) | $V_{\mathrm{cell\_z17}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z17\_cell}}$ | `ast_z17_cell` | AST (cells) | $V_{\mathrm{cell\_z17}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z17\_cell}}$ | `ldh_z17_cell` | LDH (cells) | $V_{\mathrm{cell\_z17}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z17\_cell}}$ | `alt_z17_cell` | ALT (cells) | $V_{\mathrm{cell\_z17}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z17\_cell}}$ | `ast_z17_cell` | AST (cells) | $V_{\mathrm{cell\_z17}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z17\_cell}}$ | `ldh_z17_cell` | LDH (cells) | $V_{\mathrm{cell\_z17}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z17\_dead}}$ | `alt_z17_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z17}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z17\_dead}}$ | `ast_z17_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z17}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z17\_dead}}$ | `ldh_z17_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z17}}$ | $0$ | mmol/l | concentration |
@@ -839,7 +839,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z17\_cell}}$ | `suc_z17_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z17}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z17\_cell}}$ | `fa_z17_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z17}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z18\_cell}}$ | `glc_z18_cell` | glucose (cells) | $V_{\mathrm{cell\_z18}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z18\_cell}}$ | `glyc_z18_cell` | glycogen (cells) | $V_{\mathrm{cell\_z18}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z18\_cell}}$ | `glyc_z18_cell` | glycogen (cells) | $V_{\mathrm{cell\_z18}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z18\_cell}}$ | `o2_z18_cell` | oxygen (cells) | $V_{\mathrm{cell\_z18}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z18\_cell}}$ | `pyr_z18_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z18}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z18\_cell}}$ | `lac_z18_cell` | lactate (cells) | $V_{\mathrm{cell\_z18}}$ | $1$ | mmol/l | concentration |
@@ -853,9 +853,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z18\_cell}}$ | `gsh_z18_cell` | glutathione (cells) | $V_{\mathrm{cell\_z18}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z18\_cell}}$ | `gssg_z18_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z18}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z18\_cell}}$ | `k_z18_cell` | potassium (cells) | $V_{\mathrm{cell\_z18}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z18\_cell}}$ | `alt_z18_cell` | ALT (cells) | $V_{\mathrm{cell\_z18}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z18\_cell}}$ | `ast_z18_cell` | AST (cells) | $V_{\mathrm{cell\_z18}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z18\_cell}}$ | `ldh_z18_cell` | LDH (cells) | $V_{\mathrm{cell\_z18}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z18\_cell}}$ | `alt_z18_cell` | ALT (cells) | $V_{\mathrm{cell\_z18}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z18\_cell}}$ | `ast_z18_cell` | AST (cells) | $V_{\mathrm{cell\_z18}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z18\_cell}}$ | `ldh_z18_cell` | LDH (cells) | $V_{\mathrm{cell\_z18}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z18\_dead}}$ | `alt_z18_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z18}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z18\_dead}}$ | `ast_z18_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z18}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z18\_dead}}$ | `ldh_z18_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z18}}$ | $0$ | mmol/l | concentration |
@@ -866,7 +866,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z18\_cell}}$ | `suc_z18_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z18}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z18\_cell}}$ | `fa_z18_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z18}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z19\_cell}}$ | `glc_z19_cell` | glucose (cells) | $V_{\mathrm{cell\_z19}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z19\_cell}}$ | `glyc_z19_cell` | glycogen (cells) | $V_{\mathrm{cell\_z19}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z19\_cell}}$ | `glyc_z19_cell` | glycogen (cells) | $V_{\mathrm{cell\_z19}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z19\_cell}}$ | `o2_z19_cell` | oxygen (cells) | $V_{\mathrm{cell\_z19}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z19\_cell}}$ | `pyr_z19_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z19}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z19\_cell}}$ | `lac_z19_cell` | lactate (cells) | $V_{\mathrm{cell\_z19}}$ | $1$ | mmol/l | concentration |
@@ -880,9 +880,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z19\_cell}}$ | `gsh_z19_cell` | glutathione (cells) | $V_{\mathrm{cell\_z19}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z19\_cell}}$ | `gssg_z19_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z19}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z19\_cell}}$ | `k_z19_cell` | potassium (cells) | $V_{\mathrm{cell\_z19}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z19\_cell}}$ | `alt_z19_cell` | ALT (cells) | $V_{\mathrm{cell\_z19}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z19\_cell}}$ | `ast_z19_cell` | AST (cells) | $V_{\mathrm{cell\_z19}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z19\_cell}}$ | `ldh_z19_cell` | LDH (cells) | $V_{\mathrm{cell\_z19}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z19\_cell}}$ | `alt_z19_cell` | ALT (cells) | $V_{\mathrm{cell\_z19}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z19\_cell}}$ | `ast_z19_cell` | AST (cells) | $V_{\mathrm{cell\_z19}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z19\_cell}}$ | `ldh_z19_cell` | LDH (cells) | $V_{\mathrm{cell\_z19}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z19\_dead}}$ | `alt_z19_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z19}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z19\_dead}}$ | `ast_z19_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z19}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z19\_dead}}$ | `ldh_z19_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z19}}$ | $0$ | mmol/l | concentration |
@@ -893,7 +893,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{suc}_{\mathrm{z19\_cell}}$ | `suc_z19_cell` | succinate of the ischemia (cells) | $V_{\mathrm{cell\_z19}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{fa}_{\mathrm{z19\_cell}}$ | `fa_z19_cell` | fatty acids (cells) | $V_{\mathrm{cell\_z19}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{glc}_{\mathrm{z20\_cell}}$ | `glc_z20_cell` | glucose (cells) | $V_{\mathrm{cell\_z20}}$ | $5$ | mmol/l | concentration |
-| $\mathrm{glyc}_{\mathrm{z20\_cell}}$ | `glyc_z20_cell` | glycogen (cells) | $V_{\mathrm{cell\_z20}}$ | $289.940704183874$ | mmol/l | concentration |
+| $\mathrm{glyc}_{\mathrm{z20\_cell}}$ | `glyc_z20_cell` | glycogen (cells) | $V_{\mathrm{cell\_z20}}$ | $291.972104569388$ | mmol/l | concentration |
 | $\mathrm{o2}_{\mathrm{z20\_cell}}$ | `o2_z20_cell` | oxygen (cells) | $V_{\mathrm{cell\_z20}}$ | $0.085$ | mmol/l | concentration |
 | $\mathrm{pyr}_{\mathrm{z20\_cell}}$ | `pyr_z20_cell` | pyruvate (cells) | $V_{\mathrm{cell\_z20}}$ | $0.8$ | mmol/l | concentration |
 | $\mathrm{lac}_{\mathrm{z20\_cell}}$ | `lac_z20_cell` | lactate (cells) | $V_{\mathrm{cell\_z20}}$ | $1$ | mmol/l | concentration |
@@ -907,9 +907,9 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{gsh}_{\mathrm{z20\_cell}}$ | `gsh_z20_cell` | glutathione (cells) | $V_{\mathrm{cell\_z20}}$ | $1$ | mmol/l | concentration |
 | $\mathrm{gssg}_{\mathrm{z20\_cell}}$ | `gssg_z20_cell` | glutathione disulfide (cells) | $V_{\mathrm{cell\_z20}}$ | $0$ | mmol/l | concentration |
 | $k_{\mathrm{z20\_cell}}$ | `k_z20_cell` | potassium (cells) | $V_{\mathrm{cell\_z20}}$ | $140$ | mmol/l | concentration |
-| $\mathrm{alt}_{\mathrm{z20\_cell}}$ | `alt_z20_cell` | ALT (cells) | $V_{\mathrm{cell\_z20}}$ | $1512.6686483253$ | mmol/l | concentration |
-| $\mathrm{ast}_{\mathrm{z20\_cell}}$ | `ast_z20_cell` | AST (cells) | $V_{\mathrm{cell\_z20}}$ | $2040.40217038217$ | mmol/l | concentration |
-| $\mathrm{ldh}_{\mathrm{z20\_cell}}$ | `ldh_z20_cell` | LDH (cells) | $V_{\mathrm{cell\_z20}}$ | $1834.19717547844$ | mmol/l | concentration |
+| $\mathrm{alt}_{\mathrm{z20\_cell}}$ | `alt_z20_cell` | ALT (cells) | $V_{\mathrm{cell\_z20}}$ | $1516.41272407661$ | mmol/l | concentration |
+| $\mathrm{ast}_{\mathrm{z20\_cell}}$ | `ast_z20_cell` | AST (cells) | $V_{\mathrm{cell\_z20}}$ | $2047.26510124219$ | mmol/l | concentration |
+| $\mathrm{ldh}_{\mathrm{z20\_cell}}$ | `ldh_z20_cell` | LDH (cells) | $V_{\mathrm{cell\_z20}}$ | $1847.11187644981$ | mmol/l | concentration |
 | $\mathrm{alt}_{\mathrm{z20\_dead}}$ | `alt_z20_dead` | ALT (necrotic cells) | $V_{\mathrm{cell\_z20}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ast}_{\mathrm{z20\_dead}}$ | `ast_z20_dead` | AST (necrotic cells) | $V_{\mathrm{cell\_z20}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{ldh}_{\mathrm{z20\_dead}}$ | `ldh_z20_dead` | LDH (necrotic cells) | $V_{\mathrm{cell\_z20}}$ | $0$ | mmol/l | concentration |
@@ -950,7 +950,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{co2}_{\mathrm{fresh}}$ | `co2_fresh` | CO2 (fresh) | $0$ | mmol/l | ✓ |
 | $\mathrm{o2}_{\mathrm{fresh}}$ | `o2_fresh` | oxygen (fresh) | $0$ | mmol/l | ✓ |
 | $Q_{\mathrm{pump}}$ | `Q_pump` | total flow of the pump | $0.003$ | l/min | ✓ |
-| $k_{\mathrm{oxy}}$ | `k_oxy` | rate constant of the oxygenator (oxygen) | $35.1789908104511$ | 1/min | ✓ |
+| $k_{\mathrm{oxy}}$ | `k_oxy` | rate constant of the oxygenator (oxygen) | $36.2527569846034$ | 1/min | ✓ |
 | $k_{\mathrm{oxy\_co2}}$ | `k_oxy_co2` | rate constant of the oxygenator (CO2) | $2$ | 1/min | ✓ |
 | $\mathrm{pCO2}_{\mathrm{gas}}$ | `pCO2_gas` | partial pressure of CO2 of the sweep gas | $5.066$ | kPa | ✓ |
 | $\mathrm{pH}_{\mathrm{res}}$ | `pH_res` | pH (res) |  | \- |  |
@@ -983,18 +983,18 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{position}_{\mathrm{z19}}$ | `position_z19` | lobular position of zone 19 (0 periportal, 1 pericentral) | $0.925$ | \- | ✓ |
 | $\mathrm{position}_{\mathrm{z20}}$ | `position_z20` | lobular position of zone 20 (0 periportal, 1 pericentral) | $0.975$ | \- | ✓ |
 | $V_{\mathrm{li}}$ | `V_li` | volume of the liver | $0.007229$ | l | ✓ |
-| $\mathrm{GLCIM}_{\mathrm{Vmax}}$ | `GLCIM_Vmax` | Vmax glucose import | $0.911564905554798$ | mmol/min/l | ✓ |
+| $\mathrm{GLCIM}_{\mathrm{Vmax}}$ | `GLCIM_Vmax` | Vmax glucose import | $0.966974187401089$ | mmol/min/l | ✓ |
 | $\mathrm{GLCIM}_{\mathrm{Km\_glc}}$ | `GLCIM_Km_glc` | Km glucose of the glucose import | $0.1$ | mmol/l | ✓ |
 | $\mathrm{LACEX}_{\mathrm{Vmax}}$ | `LACEX_Vmax` | Vmax lactate export | $413$ | mmol/min/l | ✓ |
 | $\mathrm{LACEX}_{\mathrm{Km\_lac}}$ | `LACEX_Km_lac` | Km lactate of the lactate export | $0.5$ | mmol/l | ✓ |
 | $\mathrm{LACEX}_{\mathrm{h\_cell}}$ | `LACEX_h_cell` | cytosolic protons of the lactate export | $6.30957 \times 10^{-5}$ | mmol/l | ✓ |
-| $\mathrm{GLGP}_{\mathrm{Vmax}}$ | `GLGP_Vmax` | Vmax glycogenolysis | $1.36191187860506$ | mmol/min/l | ✓ |
+| $\mathrm{GLGP}_{\mathrm{Vmax}}$ | `GLGP_Vmax` | Vmax glycogenolysis | $1.39850910424213$ | mmol/min/l | ✓ |
 | $\mathrm{GLGP}_{\mathrm{Km\_glyc}}$ | `GLGP_Km_glyc` | Km glycogen of the glycogenolysis | $10$ | mmol/l | ✓ |
-| $\mathrm{GLC2PYR}_{\mathrm{Vmax}}$ | `GLC2PYR_Vmax` | Vmax glycolysis | $6.04117325559272$ | mmol/min/l | ✓ |
+| $\mathrm{GLC2PYR}_{\mathrm{Vmax}}$ | `GLC2PYR_Vmax` | Vmax glycolysis | $6.15403109488581$ | mmol/min/l | ✓ |
 | $\mathrm{GLC2PYR}_{\mathrm{Km\_glc}}$ | `GLC2PYR_Km_glc` | Km glucose of the glycolysis | $0.5$ | mmol/l | ✓ |
 | $\mathrm{GLC2PYR}_{\mathrm{Km\_adp}}$ | `GLC2PYR_Km_adp` | Km ADP of the glycolysis | $0.01$ | mmol/l | ✓ |
 | $\mathrm{GLC2PYR}_{\mathrm{Km\_nad}}$ | `GLC2PYR_Km_nad` | Km NAD of the glycolysis | $0.01$ | mmol/l | ✓ |
-| $\mathrm{GLC2PYR}_{\mathrm{Ki\_atp}}$ | `GLC2PYR_Ki_atp` | Ki ATP of the glycolysis | $0.34125425875737$ | mmol/l | ✓ |
+| $\mathrm{GLC2PYR}_{\mathrm{Ki\_atp}}$ | `GLC2PYR_Ki_atp` | Ki ATP of the glycolysis | $0.336601350464608$ | mmol/l | ✓ |
 | $\mathrm{GLC2PYR}_{\mathrm{n\_atp}}$ | `GLC2PYR_n_atp` | Hill coefficient ATP of the glycolysis | $4$ | \- | ✓ |
 | $\mathrm{LDH}_{\mathrm{Vmax}}$ | `LDH_Vmax` | Vmax lactate dehydrogenase | $1$ | mmol/min/l | ✓ |
 | $\mathrm{LDH}_{\mathrm{Km\_pyr}}$ | `LDH_Km_pyr` | Km pyruvate of the lactate dehydrogenase | $1$ | mmol/l | ✓ |
@@ -1002,7 +1002,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{LDH}_{\mathrm{Km\_nadh}}$ | `LDH_Km_nadh` | Km NADH of the lactate dehydrogenase | $0.1$ | mmol/l | ✓ |
 | $\mathrm{LDH}_{\mathrm{Km\_nad}}$ | `LDH_Km_nad` | Km NAD of the lactate dehydrogenase | $0.1$ | mmol/l | ✓ |
 | $\mathrm{LDH}_{\mathrm{Keq}}$ | `LDH_Keq` | Keq lactate dehydrogenase | $1.5$ | \- | ✓ |
-| $\mathrm{ATPU}_{\mathrm{Vmax}}$ | `ATPU_Vmax` | Vmax ATP use | $19.4142662831868$ | mmol/min/l | ✓ |
+| $\mathrm{ATPU}_{\mathrm{Vmax}}$ | `ATPU_Vmax` | Vmax ATP use | $19.4033997807196$ | mmol/min/l | ✓ |
 | $\mathrm{ATPU}_{\mathrm{Km\_atp}}$ | `ATPU_Km_atp` | Km ATP of the ATP use | $0.01$ | mmol/l | ✓ |
 | $\mathrm{TCA}_{\mathrm{Vmax}}$ | `TCA_Vmax` | Vmax TCA cycle | $2.31884057971015$ | mmol/min/l | ✓ |
 | $\mathrm{TCA}_{\mathrm{Km\_pyr}}$ | `TCA_Km_pyr` | Km pyruvate of the TCA cycle | $0.1$ | mmol/l | ✓ |
@@ -1011,7 +1011,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{OXPHOS}_{\mathrm{Km\_nadh}}$ | `OXPHOS_Km_nadh` | Km NADH of the oxidative phosphorylation | $0.01$ | mmol/l | ✓ |
 | $\mathrm{OXPHOS}_{\mathrm{Km\_o2}}$ | `OXPHOS_Km_o2` | Km oxygen of the oxidative phosphorylation | $0.0186$ | mmol/l | ✓ |
 | $\mathrm{OXPHOS}_{\mathrm{Km\_adp}}$ | `OXPHOS_Km_adp` | Km ADP of the oxidative phosphorylation | $0.01$ | mmol/l | ✓ |
-| $\mathrm{ROSP}_{\mathrm{Vmax}}$ | `ROSP_Vmax` | Vmax ROS production | $4.65121686639015$ | mmol/min/l | ✓ |
+| $\mathrm{ROSP}_{\mathrm{Vmax}}$ | `ROSP_Vmax` | Vmax ROS production | $4.66500698556784$ | mmol/min/l | ✓ |
 | $\mathrm{ROSP}_{\mathrm{Km\_nadh}}$ | `ROSP_Km_nadh` | Km NADH of the ROS production | $0.01$ | mmol/l | ✓ |
 | $\mathrm{ROSP}_{\mathrm{Km\_o2}}$ | `ROSP_Km_o2` | Km oxygen of the ROS production | $0.131$ | mmol/l | ✓ |
 | $\mathrm{ROSDETOX}_{\mathrm{k}}$ | `ROSDETOX_k` | rate constant ROS detoxification | $0.005$ | 1/min | ✓ |
@@ -1021,18 +1021,18 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{PPP}_{\mathrm{Vmax}}$ | `PPP_Vmax` | Vmax pentose phosphate pathway | $0.005$ | mmol/min/l | ✓ |
 | $\mathrm{PPP}_{\mathrm{Km\_glc}}$ | `PPP_Km_glc` | Km glucose of the pentose phosphate pathway | $0.5$ | mmol/l | ✓ |
 | $\mathrm{PPP}_{\mathrm{Km\_nadp}}$ | `PPP_Km_nadp` | Km NADP of the pentose phosphate pathway | $0.01$ | mmol/l | ✓ |
-| $\mathrm{NEC}_{\mathrm{k}}$ | `NEC_k` | maximal rate of necrosis | $0.00793466285977333$ | 1/min | ✓ |
+| $\mathrm{NEC}_{\mathrm{k}}$ | `NEC_k` | maximal rate of necrosis | $0.0076209386478597$ | 1/min | ✓ |
 | $\mathrm{PROTEINR}_{\mathrm{k}}$ | `PROTEINR_k` | rate constant of the enzyme release of necrotic cells | $0.2$ | 1/min | ✓ |
 | $\mathrm{KR}_{\mathrm{k}}$ | `KR_k` | rate constant of the potassium release of necrotic cells | $1$ | 1/min | ✓ |
-| $\mathrm{ALT}_{\mathrm{content}}$ | `ALT_content` | ALT content of the cells | $1512.6686483253$ | mmol/l | ✓ |
-| $\mathrm{AST}_{\mathrm{content}}$ | `AST_content` | AST content of the cells | $2040.40217038217$ | mmol/l | ✓ |
-| $\mathrm{LDH}_{\mathrm{content}}$ | `LDH_content` | LDH content of the cells | $1834.19717547844$ | mmol/l | ✓ |
+| $\mathrm{ALT}_{\mathrm{content}}$ | `ALT_content` | ALT content of the cells | $1516.41272407661$ | mmol/l | ✓ |
+| $\mathrm{AST}_{\mathrm{content}}$ | `AST_content` | AST content of the cells | $2047.26510124219$ | mmol/l | ✓ |
+| $\mathrm{LDH}_{\mathrm{content}}$ | `LDH_content` | LDH content of the cells | $1847.11187644981$ | mmol/l | ✓ |
 | $K_{\mathrm{content}}$ | `K_content` | potassium content of the cells | $140$ | mmol/l | ✓ |
-| $\mathrm{BILE}_{\mathrm{Vmax}}$ | `BILE_Vmax` | maximal bile secretion per volume of cells | $0.0057992956929991$ | 1/min | ✓ |
-| $\mathrm{BILE}_{\mathrm{Km\_atp}}$ | `BILE_Km_atp` | Km ATP of the bile secretion | $4.22688794038106$ | mmol/l | ✓ |
+| $\mathrm{BILE}_{\mathrm{Vmax}}$ | `BILE_Vmax` | maximal bile secretion per volume of cells | $0.0059325525128687$ | 1/min | ✓ |
+| $\mathrm{BILE}_{\mathrm{Km\_atp}}$ | `BILE_Km_atp` | Km ATP of the bile secretion | $4.33684299135844$ | mmol/l | ✓ |
 | $f_{\mathrm{alive\_start}}$ | `f_alive_start` | living fraction of the cells at the start | $1$ | \- | ✓ |
 | $\mathrm{glc}_{\mathrm{start}}$ | `glc_start` | glucose (cells, start) | $5$ | mmol/l | ✓ |
-| $\mathrm{glyc}_{\mathrm{start}}$ | `glyc_start` | glycogen (cells, start) | $289.940704183874$ | mmol/l | ✓ |
+| $\mathrm{glyc}_{\mathrm{start}}$ | `glyc_start` | glycogen (cells, start) | $291.972104569388$ | mmol/l | ✓ |
 | $\mathrm{o2}_{\mathrm{start}}$ | `o2_start` | oxygen (cells, start) | $0.085$ | mmol/l | ✓ |
 | $\mathrm{pyr}_{\mathrm{start}}$ | `pyr_start` | pyruvate (cells, start) | $0.8$ | mmol/l | ✓ |
 | $\mathrm{lac}_{\mathrm{start}}$ | `lac_start` | lactate (cells, start) | $1$ | mmol/l | ✓ |
@@ -1245,49 +1245,49 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{VO}_{2}$ | `VO2` | oxygen uptake of the organ |  | mmol/min |  |
 | $\mathrm{HMGB1}_{\mathrm{content}}$ | `HMGB1_content` | nuclear HMGB1 of the cells at the start | $0.001$ | mmol/l | ✓ |
 | $\mathrm{HMGB1}_{\mathrm{area}}$ | `HMGB1_area` | positive area of the nuclear HMGB1 in a normal liver | $0.2$ | \- | ✓ |
-| $\mathrm{HMGB1R}_{\mathrm{k}}$ | `HMGB1R_k` | rate constant of the translocation of HMGB1 at a saturating drive | $0.00255548526267063$ | 1/min | ✓ |
-| $\mathrm{HMGB1X}_{\mathrm{k}}$ | `HMGB1X_k` | rate constant of the release of cytoplasmic HMGB1 into the sinusoid | $1.07105874058503 \times 10^{-6}$ | 1/min | ✓ |
-| $\mathrm{DAMP}_{\mathrm{content}}$ | `DAMP_content` | content of the signal released by a dying cell | $2.0770755189812$ | mmol/l | ✓ |
-| $\mathrm{HMGB1R}_{\mathrm{Km\_ros}}$ | `HMGB1R_Km_ros` | ROS of the half drive of the translocation of HMGB1 | $0.958828932417711$ | mmol/l | ✓ |
-| $\mathrm{DAMP}_{\mathrm{Km}}$ | `DAMP_Km` | signal of the half drive of the ROS production | $0.00559495101964376$ | mmol/l | ✓ |
-| $\mathrm{ROSP}_{\mathrm{o2}}$ | `ROSP_o2` | oxygen of half the hypoxia | $0.134264767987442$ | mmol/l | ✓ |
+| $\mathrm{HMGB1R}_{\mathrm{k}}$ | `HMGB1R_k` | rate constant of the translocation of HMGB1 at a saturating drive | $0.00255814501736783$ | 1/min | ✓ |
+| $\mathrm{HMGB1X}_{\mathrm{k}}$ | `HMGB1X_k` | rate constant of the release of cytoplasmic HMGB1 into the sinusoid | $1.07100723890047 \times 10^{-6}$ | 1/min | ✓ |
+| $\mathrm{DAMP}_{\mathrm{content}}$ | `DAMP_content` | content of the signal released by a dying cell | $2.11141174177798$ | mmol/l | ✓ |
+| $\mathrm{HMGB1R}_{\mathrm{Km\_ros}}$ | `HMGB1R_Km_ros` | ROS of the half drive of the translocation of HMGB1 | $0.955884637664208$ | mmol/l | ✓ |
+| $\mathrm{DAMP}_{\mathrm{Km}}$ | `DAMP_Km` | signal of the half drive of the ROS production | $0.00559314420992636$ | mmol/l | ✓ |
+| $\mathrm{ROSP}_{\mathrm{o2}}$ | `ROSP_o2` | oxygen of half the hypoxia | $0.134056932105766$ | mmol/l | ✓ |
 | $\mathrm{ROSP}_{\mathrm{n\_o2}}$ | `ROSP_n_o2` | Hill coefficient of the hypoxia | $4$ | \- | ✓ |
 | $\mathrm{Hb}_{\mathrm{T}}$ | `Hb_T` | heme of the perfusate | $0$ | mmol/l | ✓ |
 | $\mathrm{HB}_{\mathrm{P50}}$ | `HB_P50` | partial pressure of the half saturation of the hemoglobin | $4.63$ | kPa | ✓ |
 | $\mathrm{HB}_{\mathrm{n}}$ | `HB_n` | Hill coefficient of the hemoglobin | $2.88$ | \- | ✓ |
 | $\mathrm{HB}_{\mathrm{k}}$ | `HB_k` | rate constant of the equilibration of the bound oxygen | $1000$ | 1/min | ✓ |
-| $\mathrm{PS}_{\mathrm{O2}}$ | `PS_O2` | permeability of the exchange of oxygen between sinusoid and cells | $7.926144393547$ | 1/min | ✓ |
-| $\mathrm{PS}_{\mathrm{HB}}$ | `PS_HB` | permeability of the uptake of the oxygen of the carrier | $1.28959397678222$ | 1/min | ✓ |
-| $\mathrm{NEC}_{\mathrm{f\_sig}}$ | `NEC_f_sig` | trigger of necrosis by the signal alone | $0.0159438952158833$ | \- | ✓ |
+| $\mathrm{PS}_{\mathrm{O2}}$ | `PS_O2` | permeability of the exchange of oxygen between sinusoid and cells | $7.83408522734243$ | 1/min | ✓ |
+| $\mathrm{PS}_{\mathrm{HB}}$ | `PS_HB` | permeability of the uptake of the oxygen of the carrier | $1.29567184736913$ | 1/min | ✓ |
+| $\mathrm{NEC}_{\mathrm{f\_sig}}$ | `NEC_f_sig` | trigger of necrosis by the signal alone | $0.0159363871470167$ | \- | ✓ |
 | $K_{\mathrm{O2}}$ | `K_O2` | partition of oxygen between cells and plasma | $2.62$ | \- | ✓ |
 | $k_{\mathrm{D\_O2}}$ | `k_D_O2` | temperature coefficient of the diffusion of oxygen | $0.0225$ | 1/K | ✓ |
 | $\mathrm{WIT}$ | `WIT` | warm ischemia time of the donor | $30$ | min | ✓ |
 | $f_{\mathrm{bile\_donor}}$ | `f_bile_donor` | factor of the donor on the bile secretion (BILE\_Vmax and BSEP\_Vmax) | $1$ | \- | ✓ |
 | $f_{\mathrm{nec\_donor}}$ | `f_nec_donor` | factor of the donor on the rate of the necrosis (NEC\_k) | $1$ | \- | ✓ |
 | $\mathrm{WI}_{\mathrm{ref}}$ | `WI_ref` | warm ischemia time of the full ischemic injury | $60$ | min | ✓ |
-| $\mathrm{WI}_{\mathrm{k}}$ | `WI_k` | rate constant of the recovery from the ischemic injury | $0.00764635020081843$ | 1/min | ✓ |
-| $\mathrm{WI}_{\mathrm{ox}}$ | `WI_ox` | suppression of the TCA cycle and the oxidative phosphorylation by the full ischemic injury | $0.979959547025$ | \- | ✓ |
-| $\mathrm{WI}_{\mathrm{nec}}$ | `WI_nec` | rate constant of the death of cells by the full ischemic injury | $5.32684033886885 \times 10^{-5}$ | 1/min | ✓ |
+| $\mathrm{WI}_{\mathrm{k}}$ | `WI_k` | rate constant of the recovery from the ischemic injury | $0.00709833654832466$ | 1/min | ✓ |
+| $\mathrm{WI}_{\mathrm{ox}}$ | `WI_ox` | suppression of the TCA cycle and the oxidative phosphorylation by the full ischemic injury | $0.97996600081639$ | \- | ✓ |
+| $\mathrm{WI}_{\mathrm{nec}}$ | `WI_nec` | rate constant of the death of cells by the full ischemic injury | $4.82674210364521 \times 10^{-5}$ | 1/min | ✓ |
 | $\mathrm{tca}_{\mathrm{fresh}}$ | `tca_fresh` | bile acids of the fresh perfusate | $0.002$ | mmol/l | ✓ |
 | $\mathrm{NTCP}_{\mathrm{Vmax}}$ | `NTCP_Vmax` | maximal uptake of bile acids into the cells (NTCP) | $1.81$ | mmol/min/l | ✓ |
 | $\mathrm{NTCP}_{\mathrm{Km}}$ | `NTCP_Km` | Michaelis constant of the uptake of bile acids | $0.046$ | mmol/l | ✓ |
-| $\mathrm{BSEP}_{\mathrm{Vmax}}$ | `BSEP_Vmax` | maximal secretion of bile salts into the bile (BSEP) | $0.059455727268554$ | mmol/min/l | ✓ |
+| $\mathrm{BSEP}_{\mathrm{Vmax}}$ | `BSEP_Vmax` | maximal secretion of bile salts into the bile (BSEP) | $0.0594103424113933$ | mmol/min/l | ✓ |
 | $\mathrm{BSEP}_{\mathrm{Km}}$ | `BSEP_Km` | Michaelis constant of the secretion of bile salts | $0.05$ | mmol/l | ✓ |
 | $\mathrm{BS}_{\mathrm{chol}}$ | `BS_chol` | bile volume per amount of secreted bile salts | $0.0106$ | l/mmol | ✓ |
 | $\mathrm{BS}_{\mathrm{cell0}}$ | `BS_cell0` | bile salts of the cells at the start | $0.05$ | mmol/l | ✓ |
-| $\mathrm{REP}_{\mathrm{Vmax}}$ | `REP_Vmax` | maximal ATP use of the restoration after the ischemia | $16.2411476302621$ | mmol/min/l | ✓ |
-| $\mathrm{REP}_{\mathrm{cap}}$ | `REP_cap` | ATP of the restoration after the procurement | $138.998348724826$ | mmol/l | ✓ |
-| $\mathrm{REP}_{\mathrm{wi}}$ | `REP_wi` | additional restoration per reference time of warm ischemia | $1.98511865411948$ | \- | ✓ |
+| $\mathrm{REP}_{\mathrm{Vmax}}$ | `REP_Vmax` | maximal ATP use of the restoration after the ischemia | $16.9616184745821$ | mmol/min/l | ✓ |
+| $\mathrm{REP}_{\mathrm{cap}}$ | `REP_cap` | ATP of the restoration after the procurement | $146.305294000966$ | mmol/l | ✓ |
+| $\mathrm{REP}_{\mathrm{wi}}$ | `REP_wi` | additional restoration per reference time of warm ischemia | $1.90775312438931$ | \- | ✓ |
 | $\mathrm{SUC}_{\mathrm{wi}}$ | `SUC_wi` | succinate accumulated per minute of warm ischemia | $0.05$ | mmol/l/min | ✓ |
 | $\mathrm{SDH}_{\mathrm{k}}$ | `SDH_k` | rate constant of the oxidation of the succinate | $0.5$ | 1/min | ✓ |
-| $\mathrm{RET}_{\mathrm{f}}$ | `RET_f` | ROS by the reverse electron transport per oxidized succinate | $0.000656392606203048$ | \- | ✓ |
+| $\mathrm{RET}_{\mathrm{f}}$ | `RET_f` | ROS by the reverse electron transport per oxidized succinate | $0.000656313568273889$ | \- | ✓ |
 | $\mathrm{FA}_{0}$ | `FA_0` | fatty acids of the cells at the start | $31.7$ | mmol/l | ✓ |
-| $\mathrm{FAO}_{\mathrm{Vmax}}$ | `FAO_Vmax` | maximal beta-oxidation of fatty acids | $0.480261960570243$ | mmol/min/l | ✓ |
+| $\mathrm{FAO}_{\mathrm{Vmax}}$ | `FAO_Vmax` | maximal beta-oxidation of fatty acids | $0.48288059596753$ | mmol/min/l | ✓ |
 | $\mathrm{FAO}_{\mathrm{Km\_fa}}$ | `FAO_Km_fa` | Michaelis constant of the fatty acids of the beta-oxidation | $5$ | mmol/l | ✓ |
-| $\mathrm{NEC}_{\mathrm{atp}}$ | `NEC_atp` | ATP of half the energy deficit of necrosis | $0.0513818512068217$ | mmol/l | ✓ |
+| $\mathrm{NEC}_{\mathrm{atp}}$ | `NEC_atp` | ATP of half the energy deficit of necrosis | $0.0513442116855562$ | mmol/l | ✓ |
 | $\mathrm{NEC}_{\mathrm{n\_atp}}$ | `NEC_n_atp` | Hill coefficient of the energy deficit | $4$ | \- | ✓ |
-| $\mathrm{Ea}$ | `Ea` | activation energy of the rates | $88637.9211718717$ | J/mol | ✓ |
-| $\mathrm{NEC}_{\mathrm{tau}}$ | `NEC_tau` | time constant of the injury of a cell before necrosis | $30.9679979479811$ | min | ✓ |
+| $\mathrm{Ea}$ | `Ea` | activation energy of the rates | $88921.0936901496$ | J/mol | ✓ |
+| $\mathrm{NEC}_{\mathrm{tau}}$ | `NEC_tau` | time constant of the injury of a cell before necrosis | $27.0379271733051$ | min | ✓ |
 | $f_{\mathrm{D\_o2}}$ | `f_D_o2` | temperature factor of the diffusion of oxygen |  | \- |  |
 | $\mathrm{DO}_{2}$ | `DO2` | oxygen delivery at the inflow |  | mmol/min |  |
 | $\mathrm{ATP}_{\mathrm{per\_mass}}$ | `ATP_per_mass` | ATP of the living cells per mass of liver |  | mmol/kg |  |
@@ -1775,7 +1775,6 @@ k_{\mathrm{vas\_z20}} &= k_{\mathrm{fresh}} \\[1ex]
 \mathrm{tca}_{\mathrm{vas\_z20}} &= \mathrm{tca}_{\mathrm{fresh}} \\[1ex]
 \mathrm{glc}_{\mathrm{z1\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z1\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z1\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z1\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z1\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z1\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -1802,7 +1801,6 @@ k_{\mathrm{z1\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z1\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z2\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z2\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z2\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z2\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z2\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z2\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -1829,7 +1827,6 @@ k_{\mathrm{z2\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z2\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z3\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z3\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z3\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z3\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z3\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z3\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -1856,7 +1853,6 @@ k_{\mathrm{z3\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z3\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z4\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z4\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z4\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z4\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z4\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z4\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -1883,7 +1879,6 @@ k_{\mathrm{z4\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z4\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z5\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z5\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z5\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z5\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z5\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z5\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -1910,7 +1905,6 @@ k_{\mathrm{z5\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z5\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z6\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z6\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z6\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z6\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z6\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z6\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -1937,7 +1931,6 @@ k_{\mathrm{z6\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z6\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z7\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z7\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z7\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z7\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z7\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z7\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -1964,7 +1957,6 @@ k_{\mathrm{z7\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z7\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z8\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z8\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z8\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z8\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z8\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z8\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -1991,7 +1983,6 @@ k_{\mathrm{z8\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z8\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z9\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z9\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z9\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z9\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z9\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z9\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -2018,7 +2009,6 @@ k_{\mathrm{z9\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z9\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z10\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z10\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z10\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z10\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z10\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z10\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -2045,7 +2035,6 @@ k_{\mathrm{z10\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z10\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z11\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z11\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z11\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z11\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z11\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z11\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -2072,7 +2061,6 @@ k_{\mathrm{z11\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z11\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z12\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z12\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z12\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z12\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z12\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z12\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -2099,7 +2087,6 @@ k_{\mathrm{z12\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z12\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z13\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z13\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z13\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z13\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z13\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z13\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -2126,7 +2113,6 @@ k_{\mathrm{z13\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z13\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z14\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z14\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z14\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z14\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z14\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z14\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -2153,7 +2139,6 @@ k_{\mathrm{z14\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z14\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z15\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z15\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z15\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z15\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z15\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z15\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -2180,7 +2165,6 @@ k_{\mathrm{z15\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z15\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z16\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z16\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z16\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z16\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z16\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z16\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -2207,7 +2191,6 @@ k_{\mathrm{z16\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z16\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z17\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z17\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z17\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z17\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z17\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z17\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -2234,7 +2217,6 @@ k_{\mathrm{z17\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z17\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z18\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z18\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z18\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z18\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z18\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z18\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -2261,7 +2243,6 @@ k_{\mathrm{z18\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z18\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z19\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z19\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z19\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z19\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z19\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z19\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -2288,7 +2269,6 @@ k_{\mathrm{z19\_dead}} &= 0 \\[1ex]
 \mathrm{fa}_{\mathrm{z19\_cell}} &= \mathrm{FA}_{0} \\[1ex]
 \mathrm{glc}_{\mathrm{z20\_cell}} &= \mathrm{glc}_{\mathrm{start}} \\[1ex]
 \mathrm{glyc}_{\mathrm{z20\_cell}} &= \mathrm{glyc}_{\mathrm{start}} \\[1ex]
-\mathrm{o2}_{\mathrm{z20\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{pyr}_{\mathrm{z20\_cell}} &= \mathrm{pyr}_{\mathrm{start}} \\[1ex]
 \mathrm{lac}_{\mathrm{z20\_cell}} &= \mathrm{lac}_{\mathrm{start}} \\[1ex]
 \mathrm{atp}_{\mathrm{z20\_cell}} &= \mathrm{atp}_{\mathrm{start}} \\[1ex]
@@ -2388,6 +2368,27 @@ h_{\mathrm{vas\_z20}} &= h_{\mathrm{fresh}} \\[1ex]
 \mathrm{o2}_{\mathrm{vas\_z19}} &= \mathrm{o2}_{\mathrm{fresh}} \\[1ex]
 \mathrm{o2}_{\mathrm{vas\_z20}} &= \mathrm{o2}_{\mathrm{fresh}} \\[1ex]
 V_{\mathrm{li}} &= \frac{M_{\mathrm{li}}}{\rho_{\mathrm{li}}} \\[1ex]
+\mathrm{o2}_{\mathrm{start}} &= K_{\mathrm{O2}} \cdot \mathrm{o2}_{\mathrm{fresh}} \\[1ex]
+\mathrm{o2}_{\mathrm{z1\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z2\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z3\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z4\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z5\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z6\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z7\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z8\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z9\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z10\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z11\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z12\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z13\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z14\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z15\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z16\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z17\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z18\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z19\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
+\mathrm{o2}_{\mathrm{z20\_cell}} &= \mathrm{o2}_{\mathrm{start}} \\[1ex]
 \mathrm{M01}_{\mathrm{\_f\_T}} &= \exp\mathopen{}\left(\frac{\mathrm{Ea}}{R_{\mathrm{gas}}} \cdot \mathopen{}\left(\frac{1}{T_{\mathrm{ref}} + 273.15} - \frac{1}{T + 273.15}\right)\right) \\[1ex]
 f_{\mathrm{alive\_z1}} &= f_{\mathrm{alive\_start}} \\[1ex]
 \mathrm{Vbile}_{\mathrm{z1}} &= 0 \\[1ex]

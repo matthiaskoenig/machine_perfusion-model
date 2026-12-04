@@ -24,7 +24,7 @@
   {
    "id": "rep_z1",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -48,7 +48,7 @@
   {
    "id": "rep_z2",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -72,7 +72,7 @@
   {
    "id": "rep_z3",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -96,7 +96,7 @@
   {
    "id": "rep_z4",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -120,7 +120,7 @@
   {
    "id": "rep_z5",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -144,7 +144,7 @@
   {
    "id": "rep_z6",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -168,7 +168,7 @@
   {
    "id": "rep_z7",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -192,7 +192,7 @@
   {
    "id": "rep_z8",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -216,7 +216,7 @@
   {
    "id": "rep_z9",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -240,7 +240,7 @@
   {
    "id": "rep_z10",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -264,7 +264,7 @@
   {
    "id": "rep_z11",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -288,7 +288,7 @@
   {
    "id": "rep_z12",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -312,7 +312,7 @@
   {
    "id": "rep_z13",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -336,7 +336,7 @@
   {
    "id": "rep_z14",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -360,7 +360,7 @@
   {
    "id": "rep_z15",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -384,7 +384,7 @@
   {
    "id": "rep_z16",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -408,7 +408,7 @@
   {
    "id": "rep_z17",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -432,7 +432,7 @@
   {
    "id": "rep_z18",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -456,7 +456,7 @@
   {
    "id": "rep_z19",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -480,7 +480,7 @@
   {
    "id": "rep_z20",
    "kind": "parameter",
-   "initial": 1.9925593270597401,
+   "initial": 1.953876562194655,
    "settable": true
   },
   {
@@ -4092,7 +4092,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -4104,7 +4104,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -4260,7 +4260,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -4272,7 +4272,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -4284,7 +4284,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -4416,7 +4416,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -4428,7 +4428,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -4584,7 +4584,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -4596,7 +4596,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -4608,7 +4608,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -4740,7 +4740,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -4752,7 +4752,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -4908,7 +4908,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -4920,7 +4920,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -4932,7 +4932,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -5064,7 +5064,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -5076,7 +5076,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -5232,7 +5232,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -5244,7 +5244,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -5256,7 +5256,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -5388,7 +5388,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -5400,7 +5400,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -5556,7 +5556,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -5568,7 +5568,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -5580,7 +5580,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -5712,7 +5712,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -5724,7 +5724,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -5880,7 +5880,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -5892,7 +5892,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -5904,7 +5904,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -6036,7 +6036,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -6048,7 +6048,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -6204,7 +6204,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -6216,7 +6216,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -6228,7 +6228,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -6360,7 +6360,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -6372,7 +6372,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -6528,7 +6528,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -6540,7 +6540,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -6552,7 +6552,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -6684,7 +6684,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -6696,7 +6696,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -6852,7 +6852,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -6864,7 +6864,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -6876,7 +6876,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -7008,7 +7008,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -7020,7 +7020,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -7176,7 +7176,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -7188,7 +7188,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -7200,7 +7200,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -7332,7 +7332,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -7344,7 +7344,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -7500,7 +7500,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -7512,7 +7512,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -7524,7 +7524,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -7656,7 +7656,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -7668,7 +7668,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -7824,7 +7824,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -7836,7 +7836,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -7848,7 +7848,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -7980,7 +7980,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -7992,7 +7992,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -8148,7 +8148,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -8160,7 +8160,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -8172,7 +8172,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -8304,7 +8304,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -8316,7 +8316,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -8472,7 +8472,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -8484,7 +8484,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -8496,7 +8496,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -8628,7 +8628,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -8640,7 +8640,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -8796,7 +8796,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -8808,7 +8808,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -8820,7 +8820,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -8952,7 +8952,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -8964,7 +8964,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -9120,7 +9120,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -9132,7 +9132,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -9144,7 +9144,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -9276,7 +9276,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -9288,7 +9288,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -9444,7 +9444,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -9456,7 +9456,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -9468,7 +9468,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -9600,7 +9600,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -9612,7 +9612,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -9768,7 +9768,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -9780,7 +9780,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -9792,7 +9792,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -9924,7 +9924,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -9936,7 +9936,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -10092,7 +10092,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -10104,7 +10104,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -10116,7 +10116,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -10248,7 +10248,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.07231135659381026,
+   "initial": 0.07281798886565764,
    "settable": true
   },
   {
@@ -10260,7 +10260,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 2.1199042499999998e-05,
+   "initial": 0.00030920274949199994,
    "settable": true
   },
   {
@@ -10416,7 +10416,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.3772603172266539,
+   "initial": 0.3781940915910685,
    "settable": true
   },
   {
@@ -10428,7 +10428,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.5088773214943982,
+   "initial": 0.5105889398823527,
    "settable": true
   },
   {
@@ -10440,7 +10440,7 @@
      "stores_concentration": false
     }
    },
-   "initial": 0.4574496926629106,
+   "initial": 0.46067062554252075,
    "settable": true
   },
   {
@@ -10970,7 +10970,7 @@
   {
    "id": "k_oxy",
    "kind": "parameter",
-   "initial": 35.1789908104511,
+   "initial": 36.2527569846034,
    "settable": true
   },
   {
@@ -11168,7 +11168,7 @@
   {
    "id": "GLCIM_Vmax",
    "kind": "parameter",
-   "initial": 0.911564905554798,
+   "initial": 0.966974187401089,
    "settable": true
   },
   {
@@ -11198,7 +11198,7 @@
   {
    "id": "GLGP_Vmax",
    "kind": "parameter",
-   "initial": 1.36191187860506,
+   "initial": 1.39850910424213,
    "settable": true
   },
   {
@@ -11210,7 +11210,7 @@
   {
    "id": "GLC2PYR_Vmax",
    "kind": "parameter",
-   "initial": 6.04117325559272,
+   "initial": 6.15403109488581,
    "settable": true
   },
   {
@@ -11234,7 +11234,7 @@
   {
    "id": "GLC2PYR_Ki_atp",
    "kind": "parameter",
-   "initial": 0.34125425875737,
+   "initial": 0.336601350464608,
    "settable": true
   },
   {
@@ -11282,7 +11282,7 @@
   {
    "id": "ATPU_Vmax",
    "kind": "parameter",
-   "initial": 19.4142662831868,
+   "initial": 19.4033997807196,
    "settable": true
   },
   {
@@ -11336,7 +11336,7 @@
   {
    "id": "ROSP_Vmax",
    "kind": "parameter",
-   "initial": 4.65121686639015,
+   "initial": 4.66500698556784,
    "settable": true
   },
   {
@@ -11396,7 +11396,7 @@
   {
    "id": "NEC_k",
    "kind": "parameter",
-   "initial": 0.00793466285977333,
+   "initial": 0.0076209386478597,
    "settable": true
   },
   {
@@ -11414,19 +11414,19 @@
   {
    "id": "ALT_content",
    "kind": "parameter",
-   "initial": 1512.6686483253,
+   "initial": 1516.41272407661,
    "settable": true
   },
   {
    "id": "AST_content",
    "kind": "parameter",
-   "initial": 2040.40217038217,
+   "initial": 2047.26510124219,
    "settable": true
   },
   {
    "id": "LDH_content",
    "kind": "parameter",
-   "initial": 1834.19717547844,
+   "initial": 1847.11187644981,
    "settable": true
   },
   {
@@ -11438,13 +11438,13 @@
   {
    "id": "BILE_Vmax",
    "kind": "parameter",
-   "initial": 0.0057992956929991,
+   "initial": 0.0059325525128687,
    "settable": true
   },
   {
    "id": "BILE_Km_atp",
    "kind": "parameter",
-   "initial": 4.22688794038106,
+   "initial": 4.33684299135844,
    "settable": true
   },
   {
@@ -11462,13 +11462,13 @@
   {
    "id": "glyc_start",
    "kind": "parameter",
-   "initial": 289.940704183874,
+   "initial": 291.972104569388,
    "settable": true
   },
   {
    "id": "o2_start",
    "kind": "parameter",
-   "initial": 0.085,
+   "initial": 1.239784,
    "settable": true
   },
   {
@@ -12332,13 +12332,13 @@
   {
    "id": "glyc_pp_cell",
    "kind": "parameter",
-   "initial": 289.940704183874,
+   "initial": 291.972104569388,
    "settable": false
   },
   {
    "id": "o2_pp_cell",
    "kind": "parameter",
-   "initial": 0.08499999999999999,
+   "initial": 1.2397839999999998,
    "settable": false
   },
   {
@@ -12416,19 +12416,19 @@
   {
    "id": "alt_pp_cell",
    "kind": "parameter",
-   "initial": 1512.6686483253,
+   "initial": 1516.41272407661,
    "settable": false
   },
   {
    "id": "ast_pp_cell",
    "kind": "parameter",
-   "initial": 2040.4021703821697,
+   "initial": 2047.2651012421895,
    "settable": false
   },
   {
    "id": "ldh_pp_cell",
    "kind": "parameter",
-   "initial": 1834.1971754784395,
+   "initial": 1847.1118764498103,
    "settable": false
   },
   {
@@ -12560,13 +12560,13 @@
   {
    "id": "glyc_pc_cell",
    "kind": "parameter",
-   "initial": 289.940704183874,
+   "initial": 291.97210456938797,
    "settable": false
   },
   {
    "id": "o2_pc_cell",
    "kind": "parameter",
-   "initial": 0.08499999999999999,
+   "initial": 1.2397839999999998,
    "settable": false
   },
   {
@@ -12644,19 +12644,19 @@
   {
    "id": "alt_pc_cell",
    "kind": "parameter",
-   "initial": 1512.6686483252997,
+   "initial": 1516.41272407661,
    "settable": false
   },
   {
    "id": "ast_pc_cell",
    "kind": "parameter",
-   "initial": 2040.40217038217,
+   "initial": 2047.2651012421893,
    "settable": false
   },
   {
    "id": "ldh_pc_cell",
    "kind": "parameter",
-   "initial": 1834.1971754784395,
+   "initial": 1847.11187644981,
    "settable": false
   },
   {
@@ -12704,7 +12704,7 @@
   {
    "id": "bile_rate",
    "kind": "parameter",
-   "initial": 12.660529830027055,
+   "initial": 12.74208676182279,
    "settable": false
   },
   {
@@ -12722,7 +12722,7 @@
   {
    "id": "VO2",
    "kind": "parameter",
-   "initial": 0.04565517934990786,
+   "initial": 0.0,
    "settable": false
   },
   {
@@ -12740,37 +12740,37 @@
   {
    "id": "HMGB1R_k",
    "kind": "parameter",
-   "initial": 0.00255548526267063,
+   "initial": 0.00255814501736783,
    "settable": true
   },
   {
    "id": "HMGB1X_k",
    "kind": "parameter",
-   "initial": 1.07105874058503e-06,
+   "initial": 1.07100723890047e-06,
    "settable": true
   },
   {
    "id": "DAMP_content",
    "kind": "parameter",
-   "initial": 2.0770755189812,
+   "initial": 2.11141174177798,
    "settable": true
   },
   {
    "id": "HMGB1R_Km_ros",
    "kind": "parameter",
-   "initial": 0.958828932417711,
+   "initial": 0.955884637664208,
    "settable": true
   },
   {
    "id": "DAMP_Km",
    "kind": "parameter",
-   "initial": 0.00559495101964376,
+   "initial": 0.00559314420992636,
    "settable": true
   },
   {
    "id": "ROSP_o2",
    "kind": "parameter",
-   "initial": 0.134264767987442,
+   "initial": 0.134056932105766,
    "settable": true
   },
   {
@@ -12806,19 +12806,19 @@
   {
    "id": "PS_O2",
    "kind": "parameter",
-   "initial": 7.926144393547,
+   "initial": 7.83408522734243,
    "settable": true
   },
   {
    "id": "PS_HB",
    "kind": "parameter",
-   "initial": 1.28959397678222,
+   "initial": 1.29567184736913,
    "settable": true
   },
   {
    "id": "NEC_f_sig",
    "kind": "parameter",
-   "initial": 0.0159438952158833,
+   "initial": 0.0159363871470167,
    "settable": true
   },
   {
@@ -12860,19 +12860,19 @@
   {
    "id": "WI_k",
    "kind": "parameter",
-   "initial": 0.00764635020081843,
+   "initial": 0.00709833654832466,
    "settable": true
   },
   {
    "id": "WI_ox",
    "kind": "parameter",
-   "initial": 0.979959547025,
+   "initial": 0.97996600081639,
    "settable": true
   },
   {
    "id": "WI_nec",
    "kind": "parameter",
-   "initial": 5.32684033886885e-05,
+   "initial": 4.82674210364521e-05,
    "settable": true
   },
   {
@@ -12896,7 +12896,7 @@
   {
    "id": "BSEP_Vmax",
    "kind": "parameter",
-   "initial": 0.059455727268554,
+   "initial": 0.0594103424113933,
    "settable": true
   },
   {
@@ -12920,19 +12920,19 @@
   {
    "id": "REP_Vmax",
    "kind": "parameter",
-   "initial": 16.2411476302621,
+   "initial": 16.9616184745821,
    "settable": true
   },
   {
    "id": "REP_cap",
    "kind": "parameter",
-   "initial": 138.998348724826,
+   "initial": 146.305294000966,
    "settable": true
   },
   {
    "id": "REP_wi",
    "kind": "parameter",
-   "initial": 1.98511865411948,
+   "initial": 1.90775312438931,
    "settable": true
   },
   {
@@ -12950,7 +12950,7 @@
   {
    "id": "RET_f",
    "kind": "parameter",
-   "initial": 0.000656392606203048,
+   "initial": 0.000656313568273889,
    "settable": true
   },
   {
@@ -12962,7 +12962,7 @@
   {
    "id": "FAO_Vmax",
    "kind": "parameter",
-   "initial": 0.480261960570243,
+   "initial": 0.48288059596753,
    "settable": true
   },
   {
@@ -12974,7 +12974,7 @@
   {
    "id": "NEC_atp",
    "kind": "parameter",
-   "initial": 0.0513818512068217,
+   "initial": 0.0513442116855562,
    "settable": true
   },
   {
@@ -12986,13 +12986,13 @@
   {
    "id": "Ea",
    "kind": "parameter",
-   "initial": 88637.9211718717,
+   "initial": 88921.0936901496,
    "settable": true
   },
   {
    "id": "NEC_tau",
    "kind": "parameter",
-   "initial": 30.9679979479811,
+   "initial": 27.0379271733051,
    "settable": true
   },
   {
@@ -13022,13 +13022,13 @@
   {
    "id": "VO2_per_mass",
    "kind": "parameter",
-   "initial": 6.315559461876865,
+   "initial": 0.0,
    "settable": false
   },
   {
    "id": "bile_rate_per_mass",
    "kind": "parameter",
-   "initial": 1.751352860703701,
+   "initial": 1.762634771313154,
    "settable": false
   },
   {
@@ -13058,13 +13058,13 @@
   {
    "id": "v_nec_z1",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z1",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13076,7 +13076,7 @@
   {
    "id": "s_atp_z1",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13094,13 +13094,13 @@
   {
    "id": "v_nec_z2",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z2",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13112,7 +13112,7 @@
   {
    "id": "s_atp_z2",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13130,13 +13130,13 @@
   {
    "id": "v_nec_z3",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z3",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13148,7 +13148,7 @@
   {
    "id": "s_atp_z3",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13166,13 +13166,13 @@
   {
    "id": "v_nec_z4",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z4",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13184,7 +13184,7 @@
   {
    "id": "s_atp_z4",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13202,13 +13202,13 @@
   {
    "id": "v_nec_z5",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z5",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13220,7 +13220,7 @@
   {
    "id": "s_atp_z5",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13238,13 +13238,13 @@
   {
    "id": "v_nec_z6",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z6",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13256,7 +13256,7 @@
   {
    "id": "s_atp_z6",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13274,13 +13274,13 @@
   {
    "id": "v_nec_z7",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z7",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13292,7 +13292,7 @@
   {
    "id": "s_atp_z7",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13310,13 +13310,13 @@
   {
    "id": "v_nec_z8",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z8",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13328,7 +13328,7 @@
   {
    "id": "s_atp_z8",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13346,13 +13346,13 @@
   {
    "id": "v_nec_z9",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z9",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13364,7 +13364,7 @@
   {
    "id": "s_atp_z9",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13382,13 +13382,13 @@
   {
    "id": "v_nec_z10",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z10",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13400,7 +13400,7 @@
   {
    "id": "s_atp_z10",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13418,13 +13418,13 @@
   {
    "id": "v_nec_z11",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z11",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13436,7 +13436,7 @@
   {
    "id": "s_atp_z11",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13454,13 +13454,13 @@
   {
    "id": "v_nec_z12",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z12",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13472,7 +13472,7 @@
   {
    "id": "s_atp_z12",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13490,13 +13490,13 @@
   {
    "id": "v_nec_z13",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z13",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13508,7 +13508,7 @@
   {
    "id": "s_atp_z13",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13526,13 +13526,13 @@
   {
    "id": "v_nec_z14",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z14",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13544,7 +13544,7 @@
   {
    "id": "s_atp_z14",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13562,13 +13562,13 @@
   {
    "id": "v_nec_z15",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z15",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13580,7 +13580,7 @@
   {
    "id": "s_atp_z15",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13598,13 +13598,13 @@
   {
    "id": "v_nec_z16",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z16",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13616,7 +13616,7 @@
   {
    "id": "s_atp_z16",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13634,13 +13634,13 @@
   {
    "id": "v_nec_z17",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z17",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13652,7 +13652,7 @@
   {
    "id": "s_atp_z17",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13670,13 +13670,13 @@
   {
    "id": "v_nec_z18",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z18",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13688,7 +13688,7 @@
   {
    "id": "s_atp_z18",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13706,13 +13706,13 @@
   {
    "id": "v_nec_z19",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z19",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13724,7 +13724,7 @@
   {
    "id": "s_atp_z19",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   },
   {
@@ -13742,13 +13742,13 @@
   {
    "id": "v_nec_z20",
    "kind": "parameter",
-   "initial": 1.7756134462896164e-05,
+   "initial": 1.6089140345484032e-05,
    "settable": false
   },
   {
    "id": "s_hyp_z20",
    "kind": "parameter",
-   "initial": 0.861600812686628,
+   "initial": 0.0001366827259549186,
    "settable": false
   },
   {
@@ -13760,7 +13760,7 @@
   {
    "id": "s_atp_z20",
    "kind": "parameter",
-   "initial": 8.60506058486074e-08,
+   "initial": 8.579873901012946e-08,
    "settable": false
   }
  ],
@@ -46285,6 +46285,7 @@
   "co2_fresh",
   "o2_fresh",
   "V_li",
+  "o2_start",
   "M01__f_T",
   "M02__f_T",
   "M03__f_T",
