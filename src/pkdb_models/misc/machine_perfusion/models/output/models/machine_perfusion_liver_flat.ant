@@ -10179,8 +10179,8 @@ model *machine_perfusion_liver()
 
   model hasTaxon "https://identifiers.org/taxonomy:10116"
   model hasProperty "https://identifiers.org/mamo:MAMO_0000046"
-  model created "2026-12-04T06:36:23Z"
-  model modified "2026-12-04T06:36:23Z"
+  model created "2026-12-04T07:38:48Z"
+  model modified "2026-12-04T07:38:48Z"
   model creator1.givenName "Matthias"
   model creator1.familyName "König"
   model creator1.organization "University of Lübeck, Lübeck, Germany; University Hospital Schleswig-Holstein, Campus Lübeck, First Department of Medicine, Lübeck, Germany; Humboldt-Universität zu Berlin, Faculty of Life Sciences, Department of Biology, Institute of Theoretical Biology, Berlin, Germany"

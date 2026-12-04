@@ -1,6 +1,6 @@
 # rat liver in a normothermic machine perfusion
 
-Model `machine_perfusion_liver`, SBML Level 3 Version 2, read from machine\_perfusion\_liver\_flat.xml, written by sbmlsim-core 0.67.0.
+Model `machine_perfusion_liver`, SBML Level 3 Version 2, read from machine\_perfusion\_liver\_flat.xml, written by sbmlsim-core 0.67.1.
 
 Machine perfusion of the liver (li) of the rat with 20 zone(s) in a circuit (pkpdsim.perfusion).
 

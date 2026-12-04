@@ -1,9 +1,9 @@
 {
   "experiment_id": "OxygenUptake",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/machine_perfusion-model-release-0.4.1/repository/src/pkdb_models/misc/machine_perfusion",
+  "base_path": "/home/mkoenig/git/machine_perfusion-model-release-0.4.2/repository/src/pkdb_models/misc/machine_perfusion",
   "data_path": [
-    "/home/mkoenig/git/machine_perfusion-model-release-0.4.1/repository/src/pkdb_models/misc/machine_perfusion/data"
+    "/home/mkoenig/git/machine_perfusion-model-release-0.4.2/repository/src/pkdb_models/misc/machine_perfusion/data"
   ],
   "models": {
     "model": {
@@ -12,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/machine_perfusion-model-release-0.4.1/repository/src/pkdb_models/misc/machine_perfusion/models/output/models/machine_perfusion_liver_flat.xml",
-        "path": "/home/mkoenig/git/machine_perfusion-model-release-0.4.1/repository/src/pkdb_models/misc/machine_perfusion/models/output/models/machine_perfusion_liver_flat.xml",
+        "source": "/home/mkoenig/git/machine_perfusion-model-release-0.4.2/repository/src/pkdb_models/misc/machine_perfusion/models/output/models/machine_perfusion_liver_flat.xml",
+        "path": "/home/mkoenig/git/machine_perfusion-model-release-0.4.2/repository/src/pkdb_models/misc/machine_perfusion/models/output/models/machine_perfusion_liver_flat.xml",
         "content": null
       },
       "base_path": null,

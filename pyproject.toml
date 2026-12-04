@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "machine_perfusion-model"
-version = "0.4.1"
+version = "0.4.2"
 description = "This repository provides the model of the rat liver in normothermic machine perfusion, a zonated liver of function and injury in the perfusion circuit of the NMP flow study."
 readme = "README.md"
 requires-python = ">=3.14"
@@ -28,8 +28,8 @@ classifiers = [
 dependencies = [
     "pymetadata>=0.9.2",
     "sbmlutils>=0.20.0",
-    "sbmlsim-core>=0.67.0",
-    "sbmlsim>=0.69.3",
+    "sbmlsim-core>=0.67.1",
+    "sbmlsim>=0.69.4",
     "pkpdutils>=2.0.2",
     "pkpdsim>=0.62.2",
     "python-libsbml>=5.22.0",
@@ -153,8 +153,8 @@ constraint-dependencies = [
     "rpds-py==2026.9.1",
     "ruff==0.17.6",
     "sbmlmath==0.4.1",
-    "sbmlsim==0.69.3",
-    "sbmlsim-core==0.67.0",
+    "sbmlsim==0.69.4",
+    "sbmlsim-core==0.67.1",
     "sbmlutils==0.20.0",
     "scikit-learn==1.9.1",
     "scipy==1.18.1",

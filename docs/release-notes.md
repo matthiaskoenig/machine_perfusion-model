@@ -1,5 +1,59 @@
 # Release notes
 
+## Release notes for machine_perfusion-model 0.4.2
+
+Made from pkdb_models f412eb9755 with pkpdsim 0.62.2.
+
+App: <https://matthiaskoenig.github.io/machine_perfusion-model/machine_perfusion_app.html>
+
+The changes since 0.4.1.
+
+### Core libraries
+
+sbmlsim 0.69.3 → 0.69.4:
+
+- **sbmlsim-core 0.67.1** ([#870](https://github.com/matthiaskoenig/sbmlsim/pull/870), sbmlsim-core#306).
+- **sbmlsim-web 0.14.3 is vendored** ([#870](https://github.com/matthiaskoenig/sbmlsim/pull/870)).
+- Figures whose curves start at 0, every timecourse of a concentration after a dose, have a y axis from 0, where they had a margin of 5 % of the span below 0; the docs outputs are written again.
+- Run the factory again (or `sbmlsim.webapp.assets.write_assets`) to update the committed web apps and browser exports.
+
+### Libraries
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `sbmlsim` | 0.69.3 | 0.69.4 |
+| `sbmlsim-core` | 0.67.0 | 0.67.1 |
+
+<details>
+<summary>All changed packages</summary>
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `sbmlsim` | 0.69.3 | 0.69.4 |
+| `sbmlsim-core` | 0.67.0 | 0.67.1 |
+
+</details>
+
+### Data
+
+No changes.
+
+### Analysis
+
+#### Models
+
+- `machine_perfusion_liver.xml`: changed, with the same species, reactions and parameter values
+- `machine_perfusion_liver_core.xml`: changed, with the same species, reactions and parameter values
+- `machine_perfusion_liver_flat.xml`: changed, with the same species, reactions and parameter values
+
+#### Experiments
+
+No changes.
+
+#### Fits
+
+No changes.
+
 ## Release notes for machine_perfusion-model 0.4.1
 
 Made from pkdb_models 6292fa57a0 with pkpdsim 0.62.2.
