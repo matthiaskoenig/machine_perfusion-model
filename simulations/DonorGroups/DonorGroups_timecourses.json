@@ -43,6 +43,7 @@
       "y": {
         "label": "ALT (outflow) [\u03bckat/l]",
         "scale": "linear",
+        "min": 0.0,
         "reverse": false,
         "grid": false,
         "label_visible": true,
@@ -1303,6 +1304,7 @@
       "y": {
         "label": "LDH (outflow) [\u03bckat/l]",
         "scale": "linear",
+        "min": 0.0,
         "reverse": false,
         "grid": false,
         "label_visible": true,

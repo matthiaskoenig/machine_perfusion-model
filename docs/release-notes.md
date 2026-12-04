@@ -1,5 +1,57 @@
 # Release notes
 
+## Release notes for machine_perfusion-model 0.4.1
+
+Made from pkdb_models 6292fa57a0 with pkpdsim 0.62.2.
+
+App: <https://matthiaskoenig.github.io/machine_perfusion-model/machine_perfusion_app.html>
+
+The changes since 0.4.0.
+
+### Core libraries
+
+sbmlsim 0.69.2 → 0.69.3:
+
+- **A y axis whose error bars reach below 0 starts at 0** ([#866](https://github.com/matthiaskoenig/sbmlsim/pull/866)).
+- **sbmlsim-web 0.14.2 is vendored** ([#867](https://github.com/matthiaskoenig/sbmlsim/pull/867)).
+- Experiment figures whose error bars reach below 0 have a y axis from 0.
+- Run the factory again (or `sbmlsim.webapp.assets.write_assets`) to update the committed web apps and browser exports.
+
+### Libraries
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `sbmlsim` | 0.69.2 | 0.69.3 |
+
+<details>
+<summary>All changed packages</summary>
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `sbmlsim` | 0.69.2 | 0.69.3 |
+
+</details>
+
+### Data
+
+No changes.
+
+### Analysis
+
+#### Models
+
+- `machine_perfusion_liver.xml`: changed, with the same species, reactions and parameter values
+- `machine_perfusion_liver_core.xml`: changed, with the same species, reactions and parameter values
+- `machine_perfusion_liver_flat.xml`: changed, with the same species, reactions and parameter values
+
+#### Experiments
+
+No changes.
+
+#### Fits
+
+No changes.
+
 ## Release notes for machine_perfusion-model 0.4.0
 
 Made from pkdb_models a94c154849 with pkpdsim 0.62.2.
